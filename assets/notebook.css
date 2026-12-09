@@ -496,6 +496,7 @@ main:focus { outline: none; }
         transition: transform .45s cubic-bezier(.22,.8,.26,1), opacity .15s ease;
     }
     .pj-wrap { position: relative; }
+    .pj-wrap > a.group { position: relative; z-index: 1; }   /* la tarjeta queda por encima de su nota: la nota sale desde atrás */
     .pj-wrap:hover, .pj-wrap:focus-within { z-index: 20; }   /* la nota de papel pasa por encima de la tarjeta anterior */
     .pj-clip { position: absolute; left: 20px; top: -13px; filter: drop-shadow(0 1px 1px rgba(16,24,40,.25)); }
     .pj-paper__id { display: block; margin-bottom: 5px; font-size: 10px; font-weight: 700; letter-spacing: .15em; color: #315CFF; }
