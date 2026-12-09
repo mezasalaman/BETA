@@ -8,7 +8,7 @@
   // Contenido y assets reales de cada proyecto (los mismos que ya usan los overview y los casos)
   var DATA = {
     'food-delivery-case.html': {
-      gal: '#galeria', cta: ['#C75F14', '#A84E0D', '#fff'], num: '01', name: 'FoodDelivery', cat: 'Web · E-commerce',
+      gal: '#galeria', cta: ['#F26B1D', '#DB5A0F', '#fff'], num: '01', name: 'FoodDelivery', cat: 'Web · E-commerce',
       lead: 'Rediseñé el onboarding de comercios para que más tiendas lleguen a publicarse.',
       ctx: 'Solo el 48% de los comercios que iniciaban el onboarding lograba publicar su tienda; la mayor caída ocurría entre el registro y el contexto del comercio.',
       metric: '48% → 63%', cap: 'Activation Rate tras el lanzamiento (+15 pp). Observado: no demuestra por sí solo que el rediseño causara toda la mejora.',
@@ -20,7 +20,7 @@
         { s: A + 'food/sol-05-producto.webp', w: 2000, h: 965, a: 'Pantalla de alta de producto' }]
     },
     'satelock-case.html': {
-      gal: '#galeria', cta: ['#2B5DB5', '#1F4A98', '#fff'], num: '02', name: 'Satelock', cat: 'Logística · Seguridad',
+      gal: '#galeria', cta: ['#3C74D2', '#2E62BA', '#fff'], num: '03', name: 'Satelock', cat: 'Logística · Seguridad',
       lead: 'Rediseñé el monitoreo de flotas para que el operador identifique qué requiere atención y actúe con menos navegación.',
       ctx: 'La información crítica estaba dispersa entre vistas y evaluar una incidencia exigía demasiado esfuerzo, con carga cognitiva alta en jornadas prolongadas.',
       metric: '−25%', cap: 'Tiempo de reacción ante alertas, de 15 a 11,25 min. Documentado en el caso; el modelo económico asociado es una estimación.',
@@ -33,7 +33,7 @@
         { s: A + 'satelock/sol-06-detalle-entrega.webp', w: 2000, h: 1060, a: 'Detalle de una entrega' }]
     },
     'conduzko-case.html': {
-      gal: '#galeria', cta: ['#F7D154', '#E8BC33', '#14215C'], num: '03', name: 'ConDuzko', cat: 'IA conversacional · Marketplace',
+      gal: '#galeria', cta: ['#F7D154', '#E8BC33', '#14215C'], num: '02', name: 'ConDuzko', cat: 'IA conversacional · Marketplace',
       lead: 'Definí y diseñé un marketplace de autos usados (comprador, vendedor y administración) con IA donde mejora una decisión.',
       ctx: 'Publicar, buscar y negociar un auto ocurría en canales separados, con poca confianza en cada etapa.',
       metric: '248 → 41', cap: 'Autos publicados → vendidos. Resultado documentado en el caso.',
@@ -46,7 +46,7 @@
         { s: C + 'dashboard.webp', w: 1766, h: 1050, a: 'Panel de administración' }]
     },
     'Seller-case.html': {
-      gal: '#galeria', cta: ['#3A8056', '#2C6845', '#fff'], num: '04', name: 'Seller Center', cat: 'Marketplace · Mobile App',
+      gal: '#galeria', cta: ['#3FA06A', '#2F8A57', '#fff'], num: '04', name: 'Seller Center', cat: 'Marketplace · Mobile App',
       lead: 'Diseñé un marketplace que conecta conductores con talleres y vendedores: servicios por contrato y productos con comisión.',
       ctx: 'Los conductores no encontraban ni comparaban con facilidad talleres y productos, y los proveedores no tenían cómo digitalizar su oferta.',
       metric: '+22%', cap: 'Conversión búsqueda → reserva. Estimado en el case study; no es una validación en producción.',
@@ -154,7 +154,7 @@
     if (!ov) build();
     d.file = key(a);
     st = { a: a, d: d, onClose: opts && opts.onClose, closing: false };
-    render(d, getComputedStyle(a).getPropertyValue('--c').trim() || '#F28A3C');
+    render(d, (opts && opts.color) || getComputedStyle(a).getPropertyValue('--c').trim() || '#F28A3C');
     lockBehind(true);
     ov.hidden = false;
     void ov.offsetWidth;

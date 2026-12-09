@@ -1,0 +1,23 @@
+/* Ficha de proyecto en el estilo azul de cuaderno */
+.pcard-ov{--font-title:"Poppins",system-ui,sans-serif;--font-mono:"Poppins",system-ui,sans-serif;background:rgba(16,24,40,.55)}
+.pcard{--ink:#101828;--blue:#315CFF;font-family:"Poppins",system-ui,sans-serif;background:#fff !important;background-blend-mode:normal;border:1.5px solid #101828;border-radius:16px;box-shadow:6px 8px 0 #101828}
+.pcard::before{height:8px;border-radius:14px 14px 0 0}
+.pcard-title{font-weight:700;letter-spacing:-.03em}
+.pcard-kicker{font-weight:600;letter-spacing:.1em}
+.pcard-kicker b{border:1.5px solid #101828;border-radius:6px;font-weight:700;color:#101828}
+.pcard-blk dt{font-weight:600;letter-spacing:.1em}
+.pcard-blk dd,.pcard-how li{color:#475569}
+.pcard-lead{color:#475569}
+.pcard-metric{font-weight:700;color:#101828}
+.pcard-note{font-family:"Poppins",sans-serif;font-weight:600}
+.pcard-cta{font-family:"Poppins",sans-serif;font-weight:600;border:1.5px solid #101828;box-shadow:3px 4px 0 #101828}
+.pcard-cta:hover,.pcard-cta:focus-visible{box-shadow:5px 7px 0 #101828}
+.pcard-more b{font-family:"Poppins",sans-serif;font-weight:600}
+.pcard-x{background:#f1f5f9}
+
+/* Fondos de las fotos y del tile «Ver más fotos»: blanco */
+.pcard-frame,
+.pcard-thumb span,
+.pcard-more span { background-color: #ffffff; }
+.pcard-more:hover span,
+.pcard-more:focus-visible span { background-color: #F4F7FF; }

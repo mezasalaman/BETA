@@ -18,23 +18,15 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 
-        <link rel="stylesheet" href="../assets/portfolio.css" />
+        <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/tw-config.js"></script>
+    <link rel="stylesheet" href="../assets/portfolio.css" />
     <link rel="stylesheet" href="../assets/notebook.css" />
-    <link rel="stylesheet" href="../assets/desk-tokens.css" />
-    <link rel="stylesheet" href="../assets/dossier.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=Patrick+Hand&family=Kalam:wght@300;400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <script defer src="../assets/analytics.js"></script>
-    <link rel="stylesheet" href="../assets/transitions.css" />
-    <script defer src="../assets/transitions.js"></script>
-    <script defer src="../assets/sfx.js"></script>
-    <script defer src="../assets/ov-more.js"></script>
-    <link rel="stylesheet" href="../assets/tw/satelock.css" />
 </head>
 
-<body class="dk nb nb-ov nb-satelock bg-ink font-sans text-[#101828] antialiased">
+<body class="nb nb-ov nb-satelock bg-ink font-sans text-[#101828] antialiased">
     <a href="#main" class="skip-link">Saltar al contenido</a>
-    <div class="dk-strip" aria-hidden="true"><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span></div>
-    <div class="dk-bar"><div class="dk-bar-in"><a class="dk-back" href="../index.html">← Volver al escritorio</a><span class="dk-run">Expediente 02 · Satelock</span></div></div>
 
     <!-- ================= NAVBAR ================= -->
     <nav class="sticky top-0 z-[9999] w-full bg-ink">
@@ -47,26 +39,22 @@
                 <ul class="hidden items-center gap-10 md:flex">
                     <li class="dropdown-trigger relative py-2.5">
                         <a href="../index.html#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
-                        <div class="dropdown-menu absolute left-1/2 top-full flex min-w-[180px] flex-col items-start gap-4 rounded-xl bg-white p-5 shadow-drop">
-                            <a href="food-delivery.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">FoodDelivery</a>
-                            <a href="satelock.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Satelock</a>
-                            <a href="SellerCenter.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Seller Center</a>
-                            <a href="conduzko.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">ConDuzko</a>
-                        </div>
                     </li>
                     <li><a href="about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
                 </ul>
                 <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
                     <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
                 </button>
             </div>
             <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
-                <span class="block px-2 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-[#94a3b8]">Proyectos</span>
-                <a href="food-delivery.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">FoodDelivery</a>
-                <a href="satelock.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Satelock</a>
-                <a href="SellerCenter.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Seller Center</a>
-                <a href="conduzko.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">ConDuzko</a>
+                <a href="../index.html#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
                 <a href="about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
             </div>
         </div>
     </nav>
@@ -100,7 +88,7 @@
         </header>
 
         <!-- ================= PROBLEMA Y SOLUCIÓN ================= -->
-        <section id="problema-solucion" class="ps nb-host mx-auto w-[90%] max-w-grid py-14" aria-labelledby="problema-solucion-title">
+        <section id="problema-solucion" class="ps nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="problema-solucion-title">
             <div class="ps-head">
                 <div>
                     <p class="ps-eyebrow">Problema y solución</p>
@@ -111,13 +99,13 @@
                 <article class="ps-col">
                     <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>01 / El problema</p>
                     <h3>Operación saturada, decisiones lentas.</h3>
-                    <p>La información crítica estaba dispersa entre vistas y evaluar una incidencia exigía demasiado esfuerzo, con carga cognitiva alta en jornadas prolongadas.</p>
+                    <p>La información crítica estaba dispersa entre vistas y evaluar una incidencia exigía demasiado esfuerzo.</p>
                     <div class="ps-foot"><div class="ps-metric"><b>&gt;15 min</b><span>Tiempo promedio hasta la primera acción ante una incidencia (línea base)</span></div></div>
                 </article>
                 <article class="ps-col">
                     <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg>02 / La solución</p>
                     <h3>Información priorizada, acción rápida.</h3>
-                    <p>Estado de activos, alertas y acciones críticas en un mismo flujo, con el contexto necesario para evaluar sin cambiar de vista.</p>
+                    <p>Estado de activos, alertas y acciones críticas en un mismo flujo, sin cambiar de vista.</p>
                     <div class="ps-foot"><div class="ps-metric"><b>−25%</b><span>Tiempo de reacción ante alertas · de 15 a 11,25 min</span></div><p class="ps-note">Resultado documentado en el caso. El modelo económico asociado es una estimación.</p></div>
                 </article>
             </div>
@@ -126,7 +114,7 @@
 
         <!-- ================= ECOSISTEMA DE PRODUCTO ================= -->
         <div class="ov-content">
-<section class="nb-host mx-auto w-[90%] max-w-grid py-14">
+<section class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <span class="nbp nbp-chart" style="top:246px;left:2px;width:64px;height:46px" aria-hidden="true"></span>
             <div class="grid grid-cols-1 gap-6 lg:grid-cols-[26%_1fr] lg:items-start">
                 <!-- Intro -->
@@ -135,7 +123,7 @@
                         <span class="h-1.5 w-1.5 rounded-full bg-electric"></span>
                         <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-electric">Ecosistema de producto</span>
                     </div>
-                    <h2 class="mb-3 text-[26px] font-bold leading-[1.15] text-[#101828] sm:text-[30px]">De la ruta<br /><span class="text-electric">a la operación.</span></h2>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">De la ruta<br /><span class="text-electric">a la operación.</span></h2>
                     <p class="text-[13.5px] leading-[1.55] text-[#64748b]">Conductor, plataforma y dispositivo: cada solicitud se valida antes de ejecutarse.</p>
                 </div>
 
@@ -207,12 +195,11 @@
                     </div>
                 </div>
                 <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
-                <p class="text-[12.5px] leading-[1.4] text-[#64748b]">Una misma lógica de producto conectando personas, plataforma y dispositivo.</p>
             </div>
         </section>
 
         <!-- ================= PASEO COGNITIVO ================= -->
-        <section id="paseo-cognitivo-resumen" class="nb-host mx-auto w-[90%] max-w-grid py-14">
+        <section id="paseo-cognitivo-resumen" class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <span class="nbp nbp-cursor" style="top:44px;right:6px;width:34px;height:36px" aria-hidden="true"></span>
             <style>
             /* Paseo cognitivo — vista previa compacta, scoped a esta página */
@@ -279,10 +266,10 @@
         </style>
             <span class="mb-2 block text-[10.5px] font-bold uppercase tracking-[0.15em] text-electric">Satelock</span>
             <div class="mb-4">
-                <h2 class="mb-3 text-[24px] font-bold text-[#101828] sm:text-[28px]">Paseo cognitivo</h2>
+                <h2 class="mb-3 text-[24px] font-bold text-[#101828] sm:text-[30px]">Paseo cognitivo</h2>
                 <div class="h-1 w-16 rounded bg-electric"></div>
             </div>
-            <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Evaluamos cómo distintos perfiles operativos detectan una alerta, ven dónde está el vehículo y deciden qué hacer.</p>
+            <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Evaluamos cómo distintos perfiles detectan una alerta, ven dónde está el vehículo y deciden qué hacer.</p>
             <p class="pc-task"><b>Tarea evaluada</b><span>Identificar un vehículo con alerta, revisar su ubicación y recorrido, y decidir qué acción tomar.</span></p>
             <p class="pc-illus"><i aria-hidden="true"></i>Escenario ilustrativo basado en el caso de estudio. Los perfiles y las respuestas son hipotéticos: no corresponden a participantes ni a entrevistas reales.</p>
 
@@ -394,12 +381,12 @@
         </section>
 
         <!-- ================= DOCUMENTACIÓN DE PRODUCTO · ANÁLISIS OPERATIVO ================= -->
-        <section id="documentacion-proceso" class="nb-host mx-auto w-[90%] max-w-grid py-14" aria-labelledby="doc-proceso-title">
+        <section id="documentacion-proceso" class="nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="doc-proceso-title">
             <div class="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_300px] lg:items-end">
                 <div>
                     <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#667085]">Documentación de producto · Análisis operativo</p>
-                    <h2 id="doc-proceso-title" class="mb-5 max-w-[760px] text-[30px] font-bold leading-[1.1] text-[#101828] sm:text-[44px]">Del monitoreo a una <span class="rounded-[8px] bg-[#315CFF]/10 px-2 text-[#315CFF]">decisión</span> con contexto.</h2>
-                    <p class="max-w-[680px] text-[16px] leading-[1.6] text-[#475569] md:text-[18px]">Organicé el recorrido de atención de una incidencia para identificar qué información necesita el operador y qué escenarios requieren una respuesta diferente.</p>
+                    <h2 id="doc-proceso-title" class="mb-5 max-w-[760px] text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">Del monitoreo a una <span class="rounded-[8px] bg-[#315CFF]/10 px-2 text-[#315CFF]">decisión</span> con contexto.</h2>
+                    <p class="max-w-[680px] text-[16px] leading-[1.6] text-[#475569] md:text-[18px]">Organicé el recorrido de atención de una incidencia para identificar qué información necesita el operador.</p>
                 </div>
                 <div class="border-t-[3px] border-[#315CFF] pt-4 lg:w-[300px]" style="border-top-width:3px">
                     <h3 class="mb-2 text-[18px] font-semibold text-[#101828]">Mi aporte</h3>
@@ -457,7 +444,7 @@
         </section>
 
         <!-- ================= SISTEMA DE DISEÑO ================= -->
-        <section class="nb-host mx-auto w-[90%] max-w-grid py-14">
+        <section class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <span class="nbp nbp-wire" style="top:4px;right:6px;width:56px;height:43px" aria-hidden="true"></span>
             <div class="grid grid-cols-1 gap-6 lg:grid-cols-[260px_1fr] lg:items-start">
                 <!-- Introducción -->
@@ -466,8 +453,8 @@
                         <span class="h-1.5 w-1.5 rounded-full bg-electric"></span>
                         <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-electric">Sistema de diseño</span>
                     </div>
-                    <h2 class="mb-3 text-[22px] font-bold leading-[1.2] sm:text-[24px]">Una base visual clara para <span class="text-electric">la operación.</span></h2>
-                    <p class="mb-4 text-[13px] leading-[1.55] text-[#64748b]">Diseñamos un sistema visual pensado para entornos operativos, priorizando la claridad, la consistencia y la rápida identificación de estados críticos.</p>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Una base visual clara para <span class="text-electric">la operación.</span></h2>
+                    <p class="mb-4 text-[13px] leading-[1.55] text-[#64748b]">Una base visual clara y consistente.</p>
                     <ul class="space-y-2">
                         <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-electric/10"><span class="ic" data-icon="success" style="font-size:11px;color:#315CFF"></span></span>Componentes consistentes</li>
                         <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-electric/10"><span class="ic" data-icon="success" style="font-size:11px;color:#315CFF"></span></span>Estados visuales claros</li>
@@ -481,7 +468,6 @@
                         <!-- Colores -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Colores</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Paleta funcional que comunica estados y jerarquía.</p>
                             <div class="mb-2.5 grid grid-cols-4 gap-1.5">
                                 <div class="flex flex-col items-center gap-1">
                                     <span class="h-6 w-6 rounded-full bg-electric"></span>
@@ -524,7 +510,6 @@
                         <!-- Tipografía -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Tipografía</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Poppins, para una lectura clara en entornos operativos.</p>
                             <div class="mb-2 text-[28px] font-bold leading-none text-[#101828]">Aa</div>
                             <p class="mb-2.5 text-[11px] font-semibold text-[#64748b]">Poppins</p>
                             <div class="space-y-1 border-t border-[#eef1f5] pt-2">
@@ -539,7 +524,6 @@
                         <!-- Componentes -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Componentes</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Elementos reutilizables para mantener consistencia.</p>
                             <div class="space-y-1.5">
                                 <div class="flex items-center justify-center gap-1.5 rounded-full bg-electric px-3 py-1.5 text-[10.5px] font-semibold text-white">Botón principal <span class="ic" data-icon="arrow-up-right" style="font-size:10px"></span></div>
                                 <div class="flex items-center justify-center rounded-full border border-[#e4e8ee] px-3 py-1.5 text-[10.5px] font-semibold text-[#101828]">Botón secundario</div>
@@ -553,7 +537,6 @@
                         <!-- Estados operativos -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4 sm:col-span-2">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Estados operativos</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Señales visuales para identificar rápidamente el estado de los activos.</p>
                             <div class="flex flex-wrap gap-2">
                                 <span class="inline-flex items-center gap-1.5 rounded-full bg-[#16a34a]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#16a34a]"><span class="h-1.5 w-1.5 rounded-full bg-[#16a34a]"></span>Normal</span>
                                 <span class="inline-flex items-center gap-1.5 rounded-full bg-[#d97706]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#d97706]"><span class="h-1.5 w-1.5 rounded-full bg-[#d97706]"></span>Advertencia</span>
@@ -565,7 +548,6 @@
                         <!-- Iconografía -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Iconografía</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Íconos simples y consistentes para facilitar la comprensión.</p>
                             <div class="flex flex-wrap gap-1.5">
                                 <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="delivery" style="font-size:13px;color:#101828"></span></span>
                                 <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="location" style="font-size:13px;color:#101828"></span></span>
@@ -586,7 +568,6 @@
                     <span class="text-[12.5px] font-bold text-[#101828]">Un sistema visual al servicio de las interfaces del caso.</span>
                 </div>
                 <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
-                <p class="text-[12.5px] leading-[1.4] text-[#64748b]">Componentes, colores y patrones diseñados para facilitar la gestión de activos, mejorar la legibilidad y mantener consistencia entre las interfaces presentadas en este caso.</p>
             </div>
         </section>
         </div>
@@ -601,7 +582,7 @@
             GALERÍA DE IMÁGENES
         </span>
 
-        <h2 class="mb-8 text-[32px] font-bold leading-[1.1] text-[#101828] sm:text-[48px]">
+        <h2 class="mb-6 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">
             Del monitoreo a la acción, con menos navegación.
         </h2>
 
@@ -1458,13 +1439,9 @@
     </main>
 
     <!-- ================= NAV PROYECTOS ================= -->
-    <section class="dk-end" aria-label="Fin del expediente">
-        <p>Fin del expediente 02</p>
-        <div class="dk-end-links"><a class="dk-endlink" href="food-delivery.html"><span aria-hidden="true">← </span>Anterior: FoodDelivery</a><a class="dk-endlink" href="conduzko.html">Siguiente: ConDuzko<span aria-hidden="true"> →</span></a><a class="dk-endlink" href="../index.html#proyectos">Todos los proyectos</a><a class="dk-endbtn" href="../index.html">← Volver al escritorio</a></div>
-    </section>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="w-full border-t border-[#e9edf2] bg-card py-20">
+    <footer class="w-full border-t border-[#e9edf2] bg-card py-14">
         <div class="mx-auto flex w-[90%] max-w-grid flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
             <div>
                 <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">

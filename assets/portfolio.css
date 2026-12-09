@@ -792,7 +792,7 @@ html.nav-lock, html.nav-lock body { overflow: hidden; }
 .ps { background: transparent; }
 .ps-head { margin-bottom: 32px; }
 .ps-eyebrow { margin: 0 0 12px; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #315CFF; }
-.ps-title { margin: 0; font-size: clamp(22px, 3.1vw, 38px); font-weight: 700; line-height: 1.12; color: #101828; }
+.ps-title { margin: 0; font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.12; color: #101828; }
 .ps-lead { margin: 0; font-size: 15px; line-height: 1.6; color: #475569; }
 .ps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid rgba(16,24,40,.16); border-radius: 16px; background: transparent; }
 .ps-col { display: flex; flex-direction: column; padding: 32px; background: transparent; }
@@ -821,3 +821,7 @@ html.nav-lock, html.nav-lock body { overflow: hidden; }
 /* Sin el marco azul pulsante: el botón conserva solo su respiración */
 .cta-explore::before,
 .cta-explore::after { display: none; }
+
+/* Navegación a #proyectos: desplazamiento suave y sin quedar bajo la barra */
+html{scroll-behavior:smooth}
+#proyectos{scroll-margin-top:90px}

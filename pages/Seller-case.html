@@ -18,24 +18,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 
-        <link rel="stylesheet" href="../assets/portfolio.css" />
+        <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/tw-config.js"></script>
+    <link rel="stylesheet" href="../assets/portfolio.css" />
     <link rel="stylesheet" href="../assets/notebook.css" />
-    <link rel="stylesheet" href="../assets/desk-tokens.css" />
-    <link rel="stylesheet" href="../assets/dossier.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=Patrick+Hand&family=Kalam:wght@300;400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <script defer src="../assets/analytics.js"></script>
-    <link rel="stylesheet" href="../assets/transitions.css" />
-    <script defer src="../assets/transitions.js"></script>
-    <script defer src="../assets/sfx.js"></script>
-    <link rel="stylesheet" href="../assets/tw/SellerCenter.css" />
-    <link rel="stylesheet" href="../assets/tw/Seller-case.css" />
     <link rel="stylesheet" href="../assets/tw/gallery-Seller-case.css" />
 </head>
 
-<body class="dk nb nb-case nb-seller bg-ink font-sans text-[#101828] antialiased">
+<body class="nb nb-case nb-seller bg-ink font-sans text-[#101828] antialiased">
     <a href="#main" class="skip-link">Saltar al contenido</a>
-    <div class="dk-strip" aria-hidden="true"><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span></div>
-    <div class="dk-bar"><div class="dk-bar-in"><a class="dk-back" href="../index.html">← Volver al escritorio</a><span class="dk-run">Expediente 04 · Seller Center · Caso de estudio</span></div></div>
 
     <!-- ================= NAVBAR ================= -->
     <nav class="sticky top-0 z-[9999] w-full bg-ink">
@@ -48,26 +40,22 @@
                 <ul class="hidden items-center gap-10 md:flex">
                     <li class="dropdown-trigger relative py-2.5">
                         <a href="../index.html#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
-                        <div class="dropdown-menu absolute left-1/2 top-full flex min-w-[180px] flex-col items-start gap-4 rounded-xl bg-white p-5 shadow-drop">
-                            <a href="food-delivery.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">FoodDelivery</a>
-                            <a href="satelock.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Satelock</a>
-                            <a href="SellerCenter.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Seller Center</a>
-                            <a href="conduzko.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">ConDuzko</a>
-                        </div>
                     </li>
                     <li><a href="about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
                 </ul>
                 <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
                     <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
                 </button>
             </div>
             <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
-                <span class="block px-2 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-[#94a3b8]">Proyectos</span>
-                <a href="food-delivery.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">FoodDelivery</a>
-                <a href="satelock.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Satelock</a>
-                <a href="SellerCenter.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Seller Center</a>
-                <a href="conduzko.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">ConDuzko</a>
+                <a href="../index.html#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
                 <a href="about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
             </div>
         </div>
     </nav>
@@ -75,7 +63,7 @@
     <main id="main" tabindex="-1" class="pt-8">
 
         <!-- ================= HERO ================= -->
-        <header class="mx-auto w-[90%] max-w-grid py-10 sm:py-14">
+        <header class="mx-auto w-[90%] max-w-grid py-10 sm:py-10">
             <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 reveal-img">
                 <!-- Izquierda: narrativa -->
                 <div class="reveal reveal-text-fade">
@@ -119,7 +107,7 @@
                 </div>
             </div>
         </header>
-        <aside class="ev-scope mx-auto w-[90%] max-w-grid" aria-label="Alcance de este caso"><p class="ev-scope__t">Alcance de este caso</p><p>Diseñé el flujo de búsqueda y reserva de talleres para conductores y proveedores. Propuesto o estimado: los indicadores de resultado, la priorización y las proyecciones de ingresos. Ilustrativo: el paseo cognitivo. No hay resultados observados en producción documentados en este caso.</p></aside>
+        <aside class="ev-scope mx-auto w-[90%] max-w-grid" aria-label="Alcance de este caso"><p class="ev-scope__t">Alcance de este caso</p><p>Diseñé el flujo de búsqueda y reserva de talleres. Propuesto o estimado: indicadores, priorización y proyecciones. Ilustrativo: el paseo cognitivo. Sin resultados observados en producción.</p></aside>
 
 
         <!-- ================= PROJECT INFO ================= -->
@@ -159,10 +147,8 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">01 — Contexto</span>
-                    <h2 class="mb-3 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Dos lados del mercado, una sola plataforma.</h2>
-                    <p class="mb-7 max-w-[720px] text-[14px] leading-[1.6] text-[#475569]">
-                        Seller Center conecta a propietarios de vehículos con talleres, técnicos independientes y pequeños proveedores: mantenimiento preventivo y correctivo, y productos para el cuidado del vehículo.
-                    </p>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Dos lados del mercado, una sola plataforma.</h2>
+                    <p class="mb-7 max-w-[720px] text-[14px] leading-[1.6] text-[#475569]">Seller Center conecta a propietarios de vehículos con talleres y proveedores: mantenimiento y productos para el vehículo.</p>
 
                     <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
                         <div class="flex items-start gap-3">
@@ -201,7 +187,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">02 — Business Goals</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Más talleres, más compradores, más transacciones.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Más talleres, más compradores, más transacciones.</h2>
 
                     <div class="mb-6 grid grid-cols-1 gap-5 sm:grid-cols-3">
                         <div class="flex items-start gap-3">
@@ -248,7 +234,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">03 — Modelo de negocio</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Dos formas de generar valor, un mismo ecosistema.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Dos formas de generar valor, un mismo ecosistema.</h2>
 
                     <div class="grid grid-cols-1 gap-5 lg:grid-cols-2">
                         <div class="rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] p-5">
@@ -297,7 +283,7 @@
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">04 — Economía del producto</span>
                     <div class="mb-4 flex flex-wrap items-center gap-3">
-                        <h2 class="text-[22px] font-bold leading-[1.2] sm:text-[26px]">150 talleres y 1,200 ventas al mes: S/26,640 mensuales.</h2>
+                        <h2 class="text-[24px] font-bold leading-[1.2] sm:text-[30px]">150 talleres y 1,200 ventas al mes: S/26,640 mensuales.</h2>
                         <span class="inline-flex items-center gap-1.5 rounded-full border border-[#fbbf24] bg-[#fffbeb] px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-[#d97706]">⚠ Modelo Económico Estimado</span>
                     </div>
 
@@ -365,7 +351,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">05 — Product Goals &amp; métricas</span>
-                    <h2 class="mb-8 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Traducimos la visión de negocio en métricas de producto.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Traducimos la visión de negocio en métricas de producto.</h2>
 
                     <div class="grid grid-cols-1 gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-14">
                         <div class="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-4">
@@ -415,7 +401,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">06 — Research y descubrimiento</span>
-                    <h2 class="mb-8 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Escuchamos a compradores y talleres, dentro y fuera de la plataforma.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Escuchamos a compradores y talleres, dentro y fuera de la plataforma.</h2>
 
                     <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch">
                         <div class="grid flex-[3] grid-cols-2 gap-x-6 gap-y-7 sm:grid-cols-4">
@@ -462,7 +448,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">07 — User Journey</span>
-                    <h2 class="mb-7 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Dos journeys, un mismo punto de encuentro.</h2>
+                    <h2 class="mb-7 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Dos journeys, un mismo punto de encuentro.</h2>
 
                     <div class="mb-5 rounded-[16px] border border-[#e9edf2] px-5 py-5 sm:px-6">
                         <div class="mb-3 text-[10px] font-bold uppercase tracking-wide text-electric">Journey del comprador</div>
@@ -599,7 +585,7 @@
                 </div>
                 <div class="sc-body">
                     <h2 class="sc-h2">Paseo cognitivo: dónde se complica encontrar y reservar</h2>
-                    <p class="mb-5 max-w-[720px] text-[14px] leading-[1.6] text-[#64748b]">Analizamos cómo los conductores encuentran un taller y reservan una cita desde la experiencia móvil de Seller Center. Partimos del problema del journey —<strong class="font-semibold text-[#101828]">oferta fragmentada y decisión difícil</strong>— para ver qué dificultades explican las decisiones que vienen.</p>
+                    <p class="mb-5 max-w-[720px] text-[14px] leading-[1.6] text-[#64748b]">Analizamos cómo los conductores encuentran un taller y reservan una cita desde la app móvil, partiendo de un journey con oferta fragmentada y decisión difícil.</p>
                     <ol class="sc-chain" aria-label="Del problema a la solución">
                         <li><a href="#sc-journey">Problema identificado</a></li>
                         <li><span class="on" aria-current="step">Evaluación cognitiva</span></li>
@@ -609,7 +595,7 @@
                     </ol>
                     <p class="pc-task"><b>Tarea evaluada</b><span>Encontrar un taller de mantenimiento, revisar su información y reservar una cita.</span></p>
                     <p class="pc-illus"><i aria-hidden="true"></i>Escenario ilustrativo basado en el caso de estudio. Los perfiles y las respuestas son hipotéticos: no corresponden a participantes ni a entrevistas reales.</p>
-                    <p class="sc-meth"><b>Ampliación metodológica:</b> escenario ilustrativo, no entrevistas ni pruebas ejecutadas. Sigue el flujo documentado: búsqueda → detalle → reserva → confirmación.</p>
+                    <p class="sc-meth">Escenario ilustrativo, no entrevistas ni pruebas ejecutadas. Sigue el flujo: búsqueda → detalle → reserva → confirmación.</p>
 
                     <div class="pc-board">
                         <span class="pc-tape" style="top:-12px;left:7%;rotate:-5deg" aria-hidden="true"></span>
@@ -726,7 +712,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">09 — Oportunidades</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Seis oportunidades, una prioridad.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Seis oportunidades, una prioridad.</h2>
 
                     <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
                         <div class="rounded-[14px] border border-[#e9edf2] bg-[#f6f7f9] p-4">
@@ -768,7 +754,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">10 — Priorización RICE</span>
-                    <h2 class="mb-5 text-[22px] font-bold leading-[1.2] sm:text-[26px]">La búsqueda ganó por alcance e impacto.</h2>
+                    <h2 class="mb-5 text-[24px] font-bold leading-[1.2] sm:text-[30px]">La búsqueda ganó por alcance e impacto.</h2>
 
                     <div class="mb-5 overflow-x-auto rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] p-5">
                         <div class="min-w-[520px]">
@@ -842,10 +828,10 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">11 — Documentación</span>
-                    <h2 class="mb-2 text-[22px] font-bold leading-[1.2] sm:text-[26px]">De encontrar opciones a reservar con confianza.</h2>
+                    <h2 class="mb-2 text-[24px] font-bold leading-[1.2] sm:text-[30px]">De encontrar opciones a reservar con confianza.</h2>
                     <div id="cs-flujo">
                         <p class="mb-2 text-[10px] font-bold uppercase tracking-[0.12em] text-[#667085]">Documentación de producto · Análisis del marketplace</p>
-                        <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Documenté el recorrido de búsqueda y reserva para identificar qué información necesita el conductor antes de elegir un taller y qué escenarios pueden interrumpir el proceso.</p>
+                        <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Documenté el recorrido de búsqueda y reserva para identificar qué información necesita el conductor antes de elegir y qué escenarios interrumpen el proceso.</p>
                         <div class="rounded-[12px] border border-[#e4e9f2] p-4 sm:p-5">
                             <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
                                 <h3 class="text-[17px] font-semibold text-[#101828]">Proceso de búsqueda y reserva de taller</h3>
@@ -902,7 +888,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">12 — Decisión</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Priorizamos la experiencia de descubrimiento.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Priorizamos la experiencia de descubrimiento.</h2>
 
                     <div class="mb-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
                         <div class="rounded-[16px] border border-[#e9edf2] bg-panel2 p-5">
@@ -939,7 +925,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">13 — Hipótesis</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Si mejoramos la búsqueda, más usuarios reservan.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Si mejoramos la búsqueda, más usuarios reservan.</h2>
 
                     <div class="rounded-[18px] border-2 border-electric bg-electric/5 p-6 sm:p-7">
                         <div class="grid grid-cols-1 gap-5 sm:grid-cols-3">
@@ -972,7 +958,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">14 — Solución</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Del descubrimiento a la reserva, en un solo flujo.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Del descubrimiento a la reserva, en un solo flujo.</h2>
 
                     <div class="flex flex-col gap-8 lg:flex-row lg:items-center">
                         <!-- Carrusel -->
@@ -1055,7 +1041,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">15 — Validación</span>
-                    <h2 class="mb-8 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Qué medimos para saber si funcionó.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Qué medimos para saber si funcionó.</h2>
 
                     <div class="flex flex-col gap-8 lg:flex-row lg:items-start">
                         <!-- Comparación -->
@@ -1111,7 +1097,7 @@
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">16 — Outcomes</span>
                     <div class="mb-6 flex flex-wrap items-center gap-3">
-                        <h2 class="text-[22px] font-bold leading-[1.2] sm:text-[26px]">Resultados estimados del rediseño.</h2>
+                        <h2 class="text-[24px] font-bold leading-[1.2] sm:text-[30px]">Resultados estimados del rediseño.</h2>
                         <span class="inline-flex items-center gap-1.5 rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-[#64748b]">Indicadores estimados del caso: son objetivos de referencia sin método de medición documentado, no resultados observados. La calificación de 4.8 es hipotética</span>
                     </div>
 
@@ -1155,7 +1141,7 @@
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">17 — Impacto económico</span>
                     <div class="mb-6 flex flex-wrap items-center gap-3">
-                        <h2 class="text-[22px] font-bold leading-[1.2] sm:text-[26px]">S/319,680 al año en el escenario estimado.</h2>
+                        <h2 class="text-[24px] font-bold leading-[1.2] sm:text-[30px]">S/319,680 al año en el escenario estimado.</h2>
                         <span class="inline-flex items-center gap-1.5 rounded-full border border-[#fbbf24] bg-[#fffbeb] px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-[#d97706]">⚠ Modelo Económico Estimado</span>
                     </div>
 
@@ -1206,7 +1192,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">18 — Aprendizajes</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Lo que me llevo de este proyecto.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Lo que me llevo de este proyecto.</h2>
 
                     <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         <div class="rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] p-5">
@@ -1321,7 +1307,7 @@
 
         <!-- ================= SISTEMA DE DISEÑO + GALERÍA (desde el overview) ================= -->
         <!-- ================= SISTEMA DE DISEÑO ================= -->
-        <section id="sistema-diseno" class="nb-host mx-auto w-[90%] max-w-grid py-14">
+        <section id="sistema-diseno" class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px"><div class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric text-[11px] font-bold text-white">19</div><span style="font-size:11.5px;font-weight:700;color:#101828">Sistema de diseño</span></div>
             <span class="nbp nbp-ui" style="bottom:4px;left:2px" aria-hidden="true"></span>
             <div class="grid grid-cols-1 gap-6 lg:grid-cols-[260px_1fr] lg:items-start">
@@ -1331,8 +1317,8 @@
                         <span class="h-1.5 w-1.5 rounded-full" style="background:#00aeef"></span>
                         <span class="text-[10.5px] font-bold uppercase tracking-[0.15em]" style="color:#00aeef">Sistema de diseño</span>
                     </div>
-                    <h2 class="mb-3 text-[22px] font-bold leading-[1.2] sm:text-[24px]">Una experiencia consistente para <span style="color:#00aeef">conductores y proveedores.</span></h2>
-                    <p class="mb-4 text-[13px] leading-[1.55] text-[#64748b]">Una base visual compartida para mantener consistencia entre conductores y proveedores, como punto de partida para nuevas pantallas del marketplace.</p>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Una experiencia consistente para <span style="color:#00aeef">conductores y proveedores.</span></h2>
+                    <p class="mb-4 text-[13px] leading-[1.55] text-[#64748b]">Una base visual compartida entre conductores y proveedores.</p>
                     <ul class="space-y-2">
                         <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full" style="background:#00aeef1a"><span class="ic" data-icon="success" style="font-size:11px;color:#00aeef"></span></span>Componentes reutilizables</li>
                         <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full" style="background:#00aeef1a"><span class="ic" data-icon="success" style="font-size:11px;color:#00aeef"></span></span>Patrones consistentes</li>
@@ -1346,7 +1332,6 @@
                         <!-- Colores -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Colores</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Paleta funcional que comunica acción, estado de órdenes y jerarquía.</p>
                             <div class="mb-2.5 grid grid-cols-4 gap-1.5">
                                 <div class="flex flex-col items-center gap-1">
                                     <span class="h-6 w-6 rounded-full" style="background:#00aeef"></span>
@@ -1389,7 +1374,6 @@
                         <!-- Tipografía -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Tipografía</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Poppins, para una lectura clara en todo el marketplace.</p>
                             <div class="mb-2 text-[28px] font-bold leading-none text-[#101828]">Aa</div>
                             <p class="mb-2.5 text-[11px] font-semibold text-[#64748b]">Poppins</p>
                             <div class="space-y-1 border-t border-[#eef1f5] pt-2">
@@ -1404,7 +1388,6 @@
                         <!-- Componentes -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Componentes</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Elementos reutilizables para mantener consistencia.</p>
                             <div class="space-y-1.5">
                                 <div class="flex items-center justify-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold text-white" style="background:#00aeef">Publicar oferta <span class="ic" data-icon="arrow-up-right" style="font-size:10px"></span></div>
                                 <div class="flex items-center justify-center rounded-full border border-[#e4e8ee] px-3 py-1.5 text-[10.5px] font-semibold text-[#101828]">Ver detalles</div>
@@ -1418,7 +1401,6 @@
                         <!-- Estados operativos -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4 sm:col-span-2">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Estados operativos</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Señales visuales para identificar rápidamente el estado de órdenes y servicios.</p>
                             <div class="flex flex-wrap gap-2">
                                 <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold" style="background:#16a34a1a;color:#16a34a"><span class="h-1.5 w-1.5 rounded-full" style="background:#16a34a"></span>Completada</span>
                                 <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold" style="background:#d977061a;color:#d97706"><span class="h-1.5 w-1.5 rounded-full" style="background:#d97706"></span>En revisión</span>
@@ -1430,7 +1412,6 @@
                         <!-- Iconografía -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Iconografía</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Íconos simples y consistentes para facilitar la comprensión.</p>
                             <div class="flex flex-wrap gap-1.5">
                                 <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="seller" style="font-size:13px;color:#101828"></span></span>
                                 <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="process" style="font-size:13px;color:#101828"></span></span>
@@ -1451,7 +1432,6 @@
                     <span class="text-[12.5px] font-bold text-[#101828]">Un sistema visual al servicio de las interfaces del caso.</span>
                 </div>
                 <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
-                <p class="text-[12.5px] leading-[1.4] text-[#64748b]">Componentes, colores y patrones diseñados para conectar a conductores y proveedores y mantener consistencia entre las interfaces presentadas en este caso.</p>
             </div>
         </section>
 
@@ -1465,7 +1445,7 @@
             GALERÍA DE IMÁGENES
         </span>
 
-        <h2 class="mb-8 text-[32px] font-bold leading-[1.1] text-[#101828] sm:text-[48px]">
+        <h2 class="mb-6 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">
             Del descubrimiento a la reserva o compra.
         </h2>
 
@@ -2274,21 +2254,17 @@
 </script>
 
         <!-- ================= CTA FINAL ================= -->
-        <div class="mx-auto w-[90%] max-w-grid border-t border-[#e9edf2] py-20 text-center">
-            <h2 class="mb-8 text-[26px] font-bold leading-[1.25] sm:text-[36px]">Donde la oferta y la demanda <br class="hidden sm:block" />hablan el mismo <span class="text-electric">idioma</span>.</h2>
+        <div class="mx-auto w-[90%] max-w-grid border-t border-[#e9edf2] py-14 text-center">
+            <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Donde la oferta y la demanda <br class="hidden sm:block" />hablan el mismo <span class="text-electric">idioma</span>.</h2>
             <a href="https://wa.me/51934865894?text=Hola%20Carlos%2C%20vi%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 rounded-full bg-primary px-9 py-3.5 text-[14.5px] font-semibold text-[#ffffff] transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.717zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>Conversemos por WhatsApp</a>
         </div>
 
     </main>
 
     <!-- ================= NAV PROYECTOS ================= -->
-    <section class="dk-end" aria-label="Fin del expediente">
-        <p>Fin del expediente 04</p>
-        <div class="dk-end-links"><a class="dk-endlink" href="conduzko-case.html"><span aria-hidden="true">← </span>Ver caso de estudio de ConDuzko</a><a class="dk-endlink" href="food-delivery-case.html">Ver caso de estudio de FoodDelivery<span aria-hidden="true"> →</span></a><a class="dk-endlink" href="../index.html#proyectos">Todos los proyectos</a><a class="dk-endbtn" href="../index.html">← Volver al escritorio</a></div>
-    </section>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="w-full border-t border-[#e9edf2] bg-card py-20">
+    <footer class="w-full border-t border-[#e9edf2] bg-card py-14">
         <div class="mx-auto flex w-[90%] max-w-grid flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
             <div>
                 <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">

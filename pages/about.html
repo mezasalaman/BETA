@@ -18,21 +18,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 
-        <link rel="stylesheet" href="../assets/portfolio.css" />
+        <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/tw-config.js"></script>
+    <link rel="stylesheet" href="../assets/portfolio.css" />
     <link rel="stylesheet" href="../assets/notebook.css" />
-    <link rel="stylesheet" href="../assets/desk-tokens.css" />
-    <link rel="stylesheet" href="../assets/dossier.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=Patrick+Hand&family=Kalam:wght@300;400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/extra-pages.css" />
     <script defer src="../assets/analytics.js"></script>
-    <link rel="stylesheet" href="../assets/transitions.css" />
-    <script defer src="../assets/transitions.js"></script>
-    <link rel="stylesheet" href="../assets/tw/about.css" />
 </head>
 
-<body class="dk nb nb-about bg-ink font-sans text-[#101828] antialiased">
+<body class="nb nb-about bg-ink font-sans text-[#101828] antialiased">
     <a href="#main" class="skip-link">Saltar al contenido</a>
-    <div class="dk-strip" aria-hidden="true"><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span></div>
-    <div class="dk-bar"><div class="dk-bar-in"><a class="dk-back" href="../index.html">← Volver al escritorio</a><span class="dk-run">Índice · Sobre mí</span></div></div>
 
     <!-- ================= NAVBAR ================= -->
     <nav class="sticky top-0 z-[9999] w-full bg-ink">
@@ -45,26 +40,22 @@
                 <ul class="hidden items-center gap-10 md:flex">
                     <li class="dropdown-trigger relative py-2.5">
                         <a href="../index.html#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
-                        <div class="dropdown-menu absolute left-1/2 top-full flex min-w-[180px] flex-col items-start gap-4 rounded-xl bg-white p-5 shadow-drop">
-                            <a href="food-delivery.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">FoodDelivery</a>
-                            <a href="satelock.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Satelock</a>
-                            <a href="SellerCenter.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Seller Center</a>
-                            <a href="conduzko.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">ConDuzko</a>
-                        </div>
                     </li>
                     <li><a href="about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
                 </ul>
                 <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
                     <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
                 </button>
             </div>
             <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
-                <span class="block px-2 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-[#94a3b8]">Proyectos</span>
-                <a href="food-delivery.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">FoodDelivery</a>
-                <a href="satelock.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Satelock</a>
-                <a href="SellerCenter.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Seller Center</a>
-                <a href="conduzko.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">ConDuzko</a>
+                <a href="../index.html#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
                 <a href="about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
             </div>
         </div>
     </nav>
@@ -72,20 +63,19 @@
     <main id="main" tabindex="-1" class="mx-auto max-w-[1150px] px-5 md:px-10">
         <!-- ================= HERO ================= -->
         <section class="pb-10 pt-2 md:pb-14 md:pt-4">
-            <div class="relative mx-auto max-w-[960px] px-4 pb-12 pt-6 text-center sm:px-12 md:pb-16 md:pt-8">
+            <div class="relative mx-auto max-w-[1120px] px-4 pb-14 pt-6 text-center sm:px-12 md:pb-20 md:pt-8">
                 <div class="mb-5"><span class="nb-sticker nb-sticker--sun nb-cover">The Product Design Notebook</span></div>
-                <span class="nbp nbp-chart" style="top:46%;right:2%" aria-hidden="true"></span>
+                <span class="nbp nbp-chart" style="top:80%;right:6%" aria-hidden="true"></span>
                 <span class="nbp nbp-cursor" style="bottom:30px;right:14%" aria-hidden="true"></span>
                 <svg class="nb-doodle" style="right:3%;top:8%;width:42px;height:42px" viewBox="0 0 46 46" aria-hidden="true"><path d="M23 3 L28 18 L43 23 L28 28 L23 43 L18 28 L3 23 L18 18 Z" fill="#FFD34E" stroke="#171717" stroke-width="2.5" stroke-linejoin="round"/></svg>
-                <svg class="nb-doodle nb-doodle--lg" style="left:2%;top:46%;width:78px;height:17px" viewBox="0 0 84 18" aria-hidden="true"><path d="M2 9 Q 12 0 22 9 T 42 9 T 62 9 T 82 9" fill="none" stroke="#315CFF" stroke-width="3.5" stroke-linecap="round"/></svg>
                 <span class="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/[0.08] px-4 py-1.5 text-[11px] font-semibold tracking-wider text-primary"><span class="pulse-dot h-1.5 w-1.5 rounded-full bg-primary"></span>DISPONIBLE PARA NUEVOS RETOS</span>
-                <h1 class="mb-5 text-[clamp(19px,6.2vw,26px)] font-bold uppercase leading-[1.12] tracking-[-0.01em] sm:text-[36px] md:text-[42px] lg:text-[52px]">Product <span class="text-primary">Designer</span><br />UX/UI <span class="text-primary">Semi Senior</span></h1>
-                <p class="mx-auto mb-9 max-w-[520px] text-[16px] leading-[1.6] text-dim md:text-[18px]">
-                    Diseño experiencias de producto a partir de <strong class="font-semibold text-[#101828]">research, datos</strong> y objetivos de negocio, en e-commerce, delivery, monitoreo de flotas y asistentes conversacionales.
+                <h1 class="mb-8 text-[clamp(19px,6.2vw,26px)] font-bold uppercase leading-[1.25] tracking-[0.01em] sm:text-[36px] md:mb-10 md:text-[44px] lg:text-[56px]">Product <span class="text-primary">Design</span> UX/UI<br /><span class="text-primary">Semi Senior</span></h1>
+                <p class="mx-auto mb-10 max-w-[900px] text-[16px] leading-[1.7] text-dim md:mb-14 md:text-[19px]">
+                    Diseño experiencias de producto a partir de <strong class="font-semibold text-[#101828]">research, datos</strong> y objetivos de negocio, en e‑commerce, delivery, monitoreo de flotas y asistentes conversacionales.
                 </p>
 
                 <!-- Key points -->
-                <div class="mb-10 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:justify-center sm:gap-2.5">
+                <div class="mb-10 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:justify-center sm:gap-4 md:mb-12">
                     <span class="inline-flex items-center justify-center gap-1.5 rounded-full border border-hairline bg-white px-2.5 py-2 text-[12px] font-medium leading-tight text-[#1a2840] sm:gap-2 sm:px-4 sm:text-[13px]"><span class="h-1.5 w-1.5 flex-shrink-0 rounded-full bg-primary"></span>Product Strategy</span>
                     <span class="inline-flex items-center justify-center gap-1.5 rounded-full border border-hairline bg-white px-2.5 py-2 text-[12px] font-medium leading-tight text-[#1a2840] sm:gap-2 sm:px-4 sm:text-[13px]"><span class="h-1.5 w-1.5 flex-shrink-0 rounded-full bg-primary"></span>Experience Design</span>
                     <span class="inline-flex items-center justify-center gap-1.5 rounded-full border border-hairline bg-white px-2.5 py-2 text-[12px] font-medium leading-tight text-[#1a2840] sm:gap-2 sm:px-4 sm:text-[13px]"><span class="h-1.5 w-1.5 flex-shrink-0 rounded-full bg-primary"></span>Research</span>
@@ -94,7 +84,7 @@
                 </div>
 
                 <!-- CTAs -->
-                <div class="flex flex-col items-center justify-center gap-3 sm:flex-row">
+                <div class="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
                     <a href="cv.html" class="group inline-flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-8 py-3.5 font-semibold text-[#ffffff] transition-transform hover:-translate-y-0.5 sm:w-auto">Ver CV <span class="transition-transform group-hover:translate-x-1">→</span>
                     </a>
                     <a href="contacto.html" class="group inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#cfd8e3] bg-white px-8 py-3.5 font-semibold text-[#1a2840] transition-colors hover:border-primary hover:text-primary sm:w-auto">Contactar
@@ -103,43 +93,17 @@
             </div>
         </section>
 
-        <!-- ================= TRAYECTORIA (resumen; detalle en Experiencia) ================= -->
-        <section class="about-path mx-auto max-w-[960px] pb-14" aria-labelledby="path-title">
-            <h2 id="path-title" class="nb-h2 mb-6 block border-b border-hairline pb-3 text-[13px] font-semibold uppercase tracking-[2px] text-[#101828]">Trayectoria</h2>
-            <p class="mb-6 text-[16px] leading-[1.65] text-dim md:text-[17px]">He diseñado experiencias de extremo a extremo para e-commerce, telecomunicaciones, food delivery, marketplaces y plataformas de monitoreo. Mi trabajo va del research y el análisis de datos a prototipos, documentación y seguimiento posterior al lanzamiento.</p>
-            <ul class="about-roles">
-                <li><b>Solera | Integratel (Movistar)</b><span>Analista de Experiencia de Usuario / Product Designer · jul–oct 2026</span></li>
-                <li><b>Grupo HNG</b><span>Data-Driven Product Designer · dic 2025–jul 2026 · FoodDelivery y ConDuzko</span></li>
-                <li><b>Geosatelital</b><span>UX/UI Designer &amp; Service Designer · jun 2024–oct 2025 · Satelock y Seller Center</span></li>
-                <li><b>KusKana</b><span>UX/UI Designer · ene–feb 2025 · proyecto independiente</span></li>
-                <li><b>Level Tour</b><span>UX/UI Designer · jun 2023–mar 2024</span></li>
-            </ul>
-            <a class="about-more" href="experiencia.html">Ver experiencia completa <span aria-hidden="true">→</span></a>
-            <div class="about-cols">
-                <div><h3>Qué aporto a un equipo</h3><p>Research cualitativo y cuantitativo (recorridos cognitivos, entrevistas, evaluación heurística), análisis de comportamiento con GA4 y Clarity, flujos y prototipos con escenarios alternativos y de error, y criterios de accesibilidad.</p></div>
-                <div><h3>Con quién colaboro</h3><p>Producto, Negocio, Desarrollo, Comercial y QA.</p></div>
-                <div><h3>Qué busco</h3><p>Oportunidades como Product Designer / UX UI Designer.</p></div>
-            </div>
-        </section>
-
-
         <!-- ================= GRID PRINCIPAL ================= -->
         <div class="grid grid-cols-1 gap-16 pb-28 lg:grid-cols-[400px_1fr] lg:gap-20">
             <!-- IZQUIERDA: Educación -->
             <aside class="relative lg:sticky lg:top-[120px] lg:self-start">
                 <span class="nbp nbp-check" style="top:-4px;right:18px" aria-hidden="true"></span>
-                <h2 class="nb-h2 mb-10 block border-b border-hairline pb-3 text-[13px] font-semibold uppercase tracking-[2px] text-[#101828]">Formación</h2>
+                <h2 class="nb-h2 mb-6 block border-b border-hairline pb-3 text-[28px] font-semibold sm:text-[32px] text-[#101828]">Formación</h2>
 
                 <div class="mb-11 border-l border-hairline pl-5">
                     <span class="mb-2 block text-[12px] font-bold text-primary">Nov 2025</span>
                     <h3 class="mb-1.5 text-[19px] text-[#101828]">Capacitación de Inteligencia Artificial y Gestión Empresarial</h3>
                     <p class="mb-4 text-[14px] text-dim">UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS (UPC)</p>
-                    <p class="mb-4 text-[13.5px] leading-[1.6] text-dim">
-                        Análisis del <strong class="font-medium text-[#101828]">impacto de la IA</strong> en modelos de negocio modernos,
-                        integrando <strong class="font-medium text-[#101828]">ciberseguridad</strong> y optimización de la <strong class="font-medium text-[#101828]">experiencia de usuario</strong>
-                        potenciada por IA. Enfoque en identificar <strong class="font-medium text-[#101828]">oportunidades de mejora</strong> y
-                        estrategias para maximizar la <strong class="font-medium text-[#101828]">conversión económica</strong>.
-                    </p>
                     <div class="flex flex-wrap gap-2">
                         <span class="rounded-md bg-[#eef1f5] px-3 py-1 text-[11px]">AI Impact</span>
                         <span class="rounded-md bg-[#eef1f5] px-3 py-1 text-[11px]">Cybersecurity</span>
@@ -152,10 +116,6 @@
                     <span class="mb-2 block text-[12px] font-bold text-primary">Dic 2023</span>
                     <h3 class="mb-1.5 text-[19px] text-[#101828]">Graphic Designer Technician</h3>
                     <p class="mb-4 text-[14px] text-dim">CIBERTEC</p>
-                    <p class="mb-4 text-[13.5px] leading-[1.6] text-dim">
-                        Especializado en Diseño de Planes de Negocio, Costos, Fundamentos de Programación,
-                        UX Research, Psicología del Usuario y Fundamentos Visuales para la creación de productos digitales.
-                    </p>
                     <div class="flex flex-wrap gap-2">
                         <span class="rounded-md bg-[#eef1f5] px-3 py-1 text-[11px]">Visual Design</span>
                         <span class="rounded-md bg-[#eef1f5] px-3 py-1 text-[11px]">UX Research</span>
@@ -178,10 +138,6 @@
                     <span class="mb-2 block text-[12px] font-bold text-primary">MAY 2024</span>
                     <h3 class="mb-1.5 text-[19px] text-[#101828]">Analítica Digital</h3>
                     <p class="mb-4 text-[14px] text-dim">UDEMY</p>
-                    <p class="mb-4 text-[13.5px] leading-[1.6] text-dim">
-                        Enfoque en la medición de métricas clave, análisis del comportamiento del usuario
-                        en plataformas digitales y estrategias de optimización de embudos de conversión.
-                    </p>
                     <div class="flex flex-wrap gap-2">
                         <span class="rounded-md bg-[#eef1f5] px-3 py-1 text-[11px]">Data Analytics</span>
                         <span class="rounded-md bg-[#eef1f5] px-3 py-1 text-[11px]">Conversion Rate</span>
@@ -192,40 +148,40 @@
             <!-- DERECHA: Expertise + Tech Stack -->
             <section class="relative">
                 <span class="nbp nbp-nodes" style="top:-8px;right:4px" aria-hidden="true"></span>
-                <h2 class="nb-h2 nb-h2--mint mb-10 block border-b border-hairline pb-3 text-[13px] font-semibold uppercase tracking-[2px] text-[#101828]">Especialidades</h2>
+                <h2 class="nb-h2 nb-h2--mint mb-6 block border-b border-hairline pb-3 text-[28px] font-semibold sm:text-[32px] text-[#101828]">Especialidades</h2>
                 <div class="mb-16 grid grid-cols-1 gap-5 sm:grid-cols-2">
                     <div class="group rounded-2xl border border-hairline bg-card p-[30px] transition-all duration-300 hover:-translate-y-1.5 hover:border-primary hover:bg-[#eaf0fb]">
                         <div class="mb-5 flex h-10 w-10 items-center justify-center rounded-full border border-[#dbe4f5] bg-[#eaf0fb] transition-colors duration-300 group-hover:bg-primary">
                             <span class="text-primary transition-colors duration-300 group-hover:text-[#ffffff]"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1.5" fill="currentColor"></circle></svg></span>
                         </div>
                         <h4 class="mb-2 mt-4 text-[17px] text-[#101828]">Product Strategy</h4>
-                        <p class="text-[13.5px] leading-[1.5] text-dim">Definición de problemas, oportunidades, hipótesis y prioridades conectando necesidades de usuario con objetivos de negocio.</p>
+                        <p class="text-[13.5px] leading-[1.5] text-dim">Problemas, hipótesis y prioridades alineados al negocio.</p>
                     </div>
                     <div class="group rounded-2xl border border-hairline bg-card p-[30px] transition-all duration-300 hover:-translate-y-1.5 hover:border-primary hover:bg-[#eaf0fb]">
                         <div class="mb-5 flex h-10 w-10 items-center justify-center rounded-full border border-[#dbe4f5] bg-[#eaf0fb] transition-colors duration-300 group-hover:bg-primary">
                             <span class="text-primary transition-colors duration-300 group-hover:text-[#ffffff]"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg></span>
                         </div>
                         <h4 class="mb-2 mt-4 text-[17px] text-[#101828]">Experience Direction</h4>
-                        <p class="text-[13.5px] leading-[1.5] text-dim">Dirección y evolución de journeys, flujos y experiencias para mantener coherencia de extremo a extremo.</p>
+                        <p class="text-[13.5px] leading-[1.5] text-dim">Journeys y flujos coherentes de extremo a extremo.</p>
                     </div>
                     <div class="group rounded-2xl border border-hairline bg-card p-[30px] transition-all duration-300 hover:-translate-y-1.5 hover:border-primary hover:bg-[#eaf0fb]">
                         <div class="mb-5 flex h-10 w-10 items-center justify-center rounded-full border border-[#dbe4f5] bg-[#eaf0fb] transition-colors duration-300 group-hover:bg-primary">
                             <span class="text-primary transition-colors duration-300 group-hover:text-[#ffffff]"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg></span>
                         </div>
                         <h4 class="mb-2 mt-4 text-[17px] text-[#101828]">Research &amp; Product Analytics</h4>
-                        <p class="text-[13.5px] leading-[1.5] text-dim">Research cualitativo y cuantitativo, funnels y comportamiento para detectar fricciones y tomar decisiones basadas en evidencia.</p>
+                        <p class="text-[13.5px] leading-[1.5] text-dim">Research y funnels para decidir con evidencia.</p>
                     </div>
                     <div class="group rounded-2xl border border-hairline bg-card p-[30px] transition-all duration-300 hover:-translate-y-1.5 hover:border-primary hover:bg-[#eaf0fb]">
                         <div class="mb-5 flex h-10 w-10 items-center justify-center rounded-full border border-[#dbe4f5] bg-[#eaf0fb] transition-colors duration-300 group-hover:bg-primary">
                             <span class="text-primary transition-colors duration-300 group-hover:text-[#ffffff]"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"></path><circle cx="12" cy="12" r="3.2"></circle></svg></span>
                         </div>
                         <h4 class="mb-2 mt-4 text-[17px] text-[#101828]">Experimentation &amp; AI</h4>
-                        <p class="text-[13.5px] leading-[1.5] text-dim">Validación de hipótesis, experimentación e integración de IA para acelerar procesos y explorar nuevas experiencias de producto.</p>
+                        <p class="text-[13.5px] leading-[1.5] text-dim">Experimentación e IA para validar más rápido.</p>
                     </div>
                 </div>
 
                 <div class="nbp-anchor" aria-hidden="true"><span class="nbp nbp-ui" style="top:-2px;right:4px" aria-hidden="true"></span></div>
-                <h2 class="nb-h2 nb-h2--pink mb-10 block border-b border-hairline pb-3 text-[13px] font-semibold uppercase tracking-[2px] text-[#101828]">Herramientas</h2>
+                <h2 class="nb-h2 nb-h2--pink mb-6 block border-b border-hairline pb-3 text-[28px] font-semibold sm:text-[32px] text-[#101828]">Herramientas</h2>
                 <div class="grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2">
                     <div>
                         <h3 class="mb-3.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-primary">Design &amp; Research</h3>
@@ -273,7 +229,7 @@
     </main>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="w-full border-t border-[#e9edf2] bg-card py-20">
+    <footer class="w-full border-t border-[#e9edf2] bg-card py-14">
         <div class="mx-auto flex w-[90%] max-w-grid flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
             <div>
                 <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">

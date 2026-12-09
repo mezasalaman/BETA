@@ -17,23 +17,15 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 
-        <link rel="stylesheet" href="../assets/portfolio.css" />
+        <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/tw-config.js"></script>
+    <link rel="stylesheet" href="../assets/portfolio.css" />
     <link rel="stylesheet" href="../assets/notebook.css" />
-    <link rel="stylesheet" href="../assets/desk-tokens.css" />
-    <link rel="stylesheet" href="../assets/dossier.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=Patrick+Hand&family=Kalam:wght@300;400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <script defer src="../assets/analytics.js"></script>
-    <link rel="stylesheet" href="../assets/transitions.css" />
-    <script defer src="../assets/transitions.js"></script>
-    <script defer src="../assets/sfx.js"></script>
-    <script defer src="../assets/ov-more.js"></script>
-    <link rel="stylesheet" href="../assets/tw/conduzko.css" />
 </head>
 
-<body class="dk nb nb-ov nb-conduzko bg-ink font-sans text-[#101828] antialiased">
+<body class="nb nb-ov nb-conduzko bg-ink font-sans text-[#101828] antialiased">
     <a href="#main" class="skip-link">Saltar al contenido</a>
-    <div class="dk-strip" aria-hidden="true"><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span><span>Portafolio · José Carlos Meza · Product Design · UX · Data · Growth</span></div>
-    <div class="dk-bar"><div class="dk-bar-in"><a class="dk-back" href="../index.html">← Volver al escritorio</a><span class="dk-run">Expediente 03 · ConDuzko</span></div></div>
 
     <!-- ================= NAVBAR ================= -->
     <nav class="sticky top-0 z-[9999] w-full bg-ink">
@@ -46,26 +38,22 @@
                 <ul class="hidden items-center gap-10 md:flex">
                     <li class="dropdown-trigger relative py-2.5">
                         <a href="../index.html#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
-                        <div class="dropdown-menu absolute left-1/2 top-full flex min-w-[180px] flex-col items-start gap-4 rounded-xl bg-white p-5 shadow-drop">
-                            <a href="food-delivery.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">FoodDelivery</a>
-                            <a href="satelock.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Satelock</a>
-                            <a href="SellerCenter.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Seller Center</a>
-                            <a href="conduzko.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">ConDuzko</a>
-                        </div>
                     </li>
                     <li><a href="about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
                 </ul>
                 <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
                     <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
                 </button>
             </div>
             <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
-                <span class="block px-2 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-[#94a3b8]">Proyectos</span>
-                <a href="food-delivery.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">FoodDelivery</a>
-                <a href="satelock.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Satelock</a>
-                <a href="SellerCenter.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Seller Center</a>
-                <a href="conduzko.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">ConDuzko</a>
+                <a href="../index.html#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
                 <a href="about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
             </div>
         </div>
     </nav>
@@ -99,7 +87,7 @@
         </header>
 
         <!-- ================= PROBLEMA Y SOLUCIÓN ================= -->
-        <section id="problema-solucion" class="ps nb-host mx-auto w-[90%] max-w-grid py-14" aria-labelledby="problema-solucion-title">
+        <section id="problema-solucion" class="ps nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="problema-solucion-title">
             <div class="ps-head">
                 <div>
                     <p class="ps-eyebrow">Problema y solución</p>
@@ -116,7 +104,7 @@
                 <article class="ps-col">
                     <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg>02 / La solución</p>
                     <h3>Tres experiencias, un solo producto.</h3>
-                    <p>Una plataforma web y mobile para comprador, vendedor y administración, con IA en puntos específicos que apoyan la decisión.</p>
+                    <p>Una plataforma web y mobile para comprador, vendedor y administración, con IA en puntos que apoyan la decisión.</p>
                     <div class="ps-foot"><div class="ps-metric"><b>248 → 41</b><span>Autos publicados → vendidos · resultado documentado en el caso</span></div></div>
                 </article>
             </div>
@@ -125,7 +113,7 @@
 
         <!-- ================= CONVERSACIÓN INTELIGENTE ================= -->
         <div class="ov-content">
-<section id="arquitectura-conversacional-resumen" class="nb-host mx-auto w-[90%] max-w-grid py-14">
+<section id="arquitectura-conversacional-resumen" class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <span class="nbp nbp-nodes" style="top:44px;right:6px" aria-hidden="true"></span>
             <style>
             /* Cómo diseñamos una conversación inteligente — diagrama conectado, scoped a esta página */
@@ -193,8 +181,8 @@
             @media (prefers-reduced-motion: reduce) { .cvx-tag, .cvx-n, .cvx-b { transition: none !important; } .cvx-tag:hover, .cvx-tag:focus-visible, .cvx-n:hover, .cvx-b:hover { translate: none !important; } }
         </style>
             <span class="cvx-eyebrow">Conversation Design / AI Experience</span>
-            <h2 class="mb-3 text-[26px] font-semibold leading-[1.15] sm:text-[32px]">Cómo diseñamos una conversación inteligente</h2>
-            <p class="cvx-sub">De la intención del comprador a una experiencia conversacional que comprende necesidades, gestiona decisiones y facilita la exploración de vehículos.</p>
+            <h2 class="mb-3 text-[24px] font-semibold leading-[1.2] sm:text-[30px]">Cómo diseñamos una conversación inteligente</h2>
+            <p class="cvx-sub">De la intención del comprador a una experiencia conversacional que comprende necesidades y facilita la exploración de vehículos.</p>
 
             <div class="cvx" role="group" aria-label="Diagrama conectado de tres capas: intenciones, arquitectura de diálogo y comportamiento del asistente">
                 <span class="cvx-tape" style="left:7%;rotate:-5deg" aria-hidden="true"></span>
@@ -263,7 +251,7 @@
 
                 <div class="cvx-key" aria-label="Cómo leer el diagrama"><span><i></i>Documentado en el caso</span><span><i class="p"></i>Modelado propuesto</span></div>
             </div>
-            <p class="cvx-note">La plataforma es Bot Tasker, integrada por API. El diseño conversacional es modelado propuesto: sin configuraciones ni resultados medidos. Detalle en el caso.</p>
+            <p class="cvx-note">La plataforma es Bot Tasker, integrada por API. El diseño conversacional es propuesto, sin resultados medidos. Detalle en el caso.</p>
 
             <div class="cvx-cta">
                 <a href="conduzko-case.html#arquitectura-conversacional" class="cvx-tag">
@@ -274,7 +262,7 @@
         </section>
 
         <!-- ================= SISTEMA DE DISEÑO ================= -->
-        <section class="nb-host mx-auto w-[90%] max-w-grid py-14">
+        <section class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <span class="nbp nbp-symbols" style="top:4px;right:6px" aria-hidden="true"></span>
             <div class="grid grid-cols-1 gap-6 lg:grid-cols-[30%_1fr] lg:items-start">
                 <!-- Columna izquierda -->
@@ -283,8 +271,8 @@
                         <span class="h-1.5 w-1.5 rounded-full bg-[#1f3a8a]"></span>
                         <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-[#1f3a8a]">Sistema de diseño</span>
                     </div>
-                    <h2 class="mb-3 text-[26px] font-bold leading-[1.15] text-[#101828] sm:text-[30px]">Una experiencia consistente para<br /><span class="text-[#1f3a8a]">el mundo automotriz.</span></h2>
-                    <p class="mb-4 text-[13.5px] leading-[1.55] text-[#6b7280]">Diseñamos un sistema visual pensado para ConDuzko, facilitando la navegación y manteniendo consistencia entre compradores, vendedores y administración.</p>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">Una experiencia consistente para<br /><span class="text-[#1f3a8a]">el mundo automotriz.</span></h2>
+                    <p class="mb-4 text-[13.5px] leading-[1.55] text-[#6b7280]">Un sistema visual consistente para compradores, vendedores y administración.</p>
                     <ul class="space-y-2">
                         <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#1f3a8a]/10"><span class="ic" data-icon="success" style="font-size:11px;color:#1f3a8a"></span></span>Componentes reutilizables</li>
                         <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#1f3a8a]/10"><span class="ic" data-icon="success" style="font-size:11px;color:#1f3a8a"></span></span>Estados visuales claros</li>
@@ -298,7 +286,6 @@
                         <!-- Colores -->
                         <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Colores</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#6b7280]">Paleta funcional que comunica confianza, movilidad y claridad.</p>
                             <div class="mb-2.5 grid grid-cols-4 gap-1.5">
                                 <div class="flex flex-col items-center gap-1">
                                     <span class="h-6 w-6 rounded-full bg-[#1f3a8a]"></span>
@@ -341,7 +328,6 @@
                         <!-- Tipografía -->
                         <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Tipografía</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#6b7280]">Poppins, para una lectura clara y moderna en todos los entornos.</p>
                             <div class="mb-2 text-[28px] font-bold leading-none text-[#101828]">Aa</div>
                             <p class="mb-2.5 text-[11px] font-semibold text-[#1f3a8a]">Poppins</p>
                             <div class="space-y-1 border-t border-[#eef1f5] pt-2">
@@ -356,7 +342,6 @@
                         <!-- Componentes -->
                         <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Componentes</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#6b7280]">Elementos reutilizables para una experiencia consistente.</p>
                             <div class="space-y-1.5">
                                 <div class="flex items-center justify-center gap-1.5 rounded-full bg-[#1f3a8a] px-3 py-1.5 text-[10.5px] font-semibold text-white">Ver vehículos <span class="ic" data-icon="arrow-up-right" style="font-size:10px"></span></div>
                                 <div class="flex items-center justify-center rounded-full border border-[#1f3a8a] px-3 py-1.5 text-[10.5px] font-semibold text-[#1f3a8a]">Publicar vehículo</div>
@@ -379,7 +364,6 @@
                         <!-- Estados operativos -->
                         <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4 sm:col-span-2">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Estados operativos</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#6b7280]">Señales visuales para identificar rápidamente el estado de vehículos, publicaciones y procesos.</p>
                             <div class="flex flex-wrap gap-2">
                                 <span class="inline-flex items-center gap-1.5 rounded-full bg-[#16a34a]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#16a34a]"><span class="h-1.5 w-1.5 rounded-full bg-[#16a34a]"></span>Disponible</span>
                                 <span class="inline-flex items-center gap-1.5 rounded-full bg-[#f59e0b]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#f59e0b]"><span class="h-1.5 w-1.5 rounded-full bg-[#f59e0b]"></span>En negociación</span>
@@ -391,7 +375,6 @@
                         <!-- Iconografía -->
                         <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Iconografía</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#6b7280]">Íconos simples y consistentes para los principales módulos del producto.</p>
                             <div class="flex flex-wrap gap-1.5">
                                 <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f5f7fa]"><span class="ic" data-icon="delivery" style="font-size:13px;color:#101828"></span></span>
                                 <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f5f7fa]"><span class="ic" data-icon="profile" style="font-size:13px;color:#101828"></span></span>
@@ -412,7 +395,6 @@
                     <span class="text-[12.5px] font-bold text-[#101828]">Un sistema visual al servicio del ecosistema <span class="text-[#1f3a8a]">ConDuzko.</span></span>
                 </div>
                 <div class="hidden h-8 w-px bg-[#e5e7eb] sm:block"></div>
-                <p class="text-[12.5px] leading-[1.4] text-[#6b7280]">Componentes, colores y patrones diseñados para facilitar la experiencia de compradores, vendedores y administración, manteniendo consistencia en todo el producto.</p>
             </div>
         </section>
         </div>
@@ -426,7 +408,7 @@
             GALERÍA DE IMÁGENES
         </span>
 
-        <h2 class="mb-8 text-[32px] font-bold leading-[1.1] text-[#101828] sm:text-[48px]">
+        <h2 class="mb-6 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">
             De la búsqueda a la decisión, en web y mobile.
         </h2>
 
@@ -1146,13 +1128,9 @@
     </main>
 
     <!-- ================= NAV PROYECTOS ================= -->
-    <section class="dk-end" aria-label="Fin del expediente">
-        <p>Fin del expediente 03</p>
-        <div class="dk-end-links"><a class="dk-endlink" href="satelock.html"><span aria-hidden="true">← </span>Anterior: Satelock</a><a class="dk-endlink" href="SellerCenter.html">Siguiente: Seller Center<span aria-hidden="true"> →</span></a><a class="dk-endlink" href="../index.html#proyectos">Todos los proyectos</a><a class="dk-endbtn" href="../index.html">← Volver al escritorio</a></div>
-    </section>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="w-full border-t border-[#e9edf2] bg-card py-20">
+    <footer class="w-full border-t border-[#e9edf2] bg-card py-14">
         <div class="mx-auto flex w-[90%] max-w-grid flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
             <div>
                 <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">
