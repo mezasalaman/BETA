@@ -24,22 +24,10 @@
         if (!nav || nav.getAttribute("data-mobile-nav") === "ready") return;
 
         var brand = nav.querySelector('a[href$="index.html"]');
-        var aboutLink = nav.querySelector('a[href$="about.html"]');
-        var dropdownLinks = nav.querySelectorAll(".dropdown-menu a");
-        if (!brand || !aboutLink || !dropdownLinks.length) return;
+        var navLinks = nav.querySelectorAll("ul a");
+        if (!brand || !navLinks.length) return;
 
-        // Ruta correcta de cada proyecto (raíz o /pages/), tomada del navbar de la página
-        function hrefFor(file) {
-            for (var i = 0; i < dropdownLinks.length; i++) {
-                var h = dropdownLinks[i].getAttribute("href") || "";
-                if (h.toLowerCase().indexOf(file) > -1) return h;
-            }
-            return null;
-        }
-
-        // Página actual (también reconoce los case studies de cada proyecto)
         var path = decodeURIComponent(location.pathname).toLowerCase().split("/").pop().replace(/\.html$/, "");
-        var onAbout = path === "about";
 
         // ---- Botón hamburguesa: cuadrado azul a la derecha (el logo no se toca) ----
         var burger = document.createElement("button");
@@ -62,16 +50,16 @@
         if (oldMenu) oldMenu.remove();
 
         // ---- Drawer ----
-        var items = NAV_PROJECTS.map(function (p, i) {
-            var href = hrefFor(p.file);
-            if (!href) return "";
-            var isCurrent = path.indexOf(p.current) === 0;
-            return '<a class="nav-drawer__item" style="--i:' + i + '" href="' + escAttr(href) + '"' +
+        // Enlaces del navbar para el drawer móvil (sin Proyectos)
+        var items = Array.prototype.filter.call(navLinks, function (l) {
+            return (l.getAttribute("href") || "").indexOf("#proyectos") === -1; // sin «Proyectos» en el menú móvil
+        }).map(function (l, i) {
+            var href = l.getAttribute("href") || "#";
+            var file = href.split("#")[0].split("/").pop().replace(/\.html$/, "").toLowerCase();
+            var isCurrent = file !== "" && file !== "index" && path === file;
+            return '<a class="nav-drawer__about" style="--i:' + i + '" href="' + escAttr(href) + '"' +
                 (isCurrent ? ' aria-current="page"' : "") + ">" +
-                '<span class="nav-drawer__num">' + p.num + "</span>" +
-                '<span class="nav-drawer__text"><span class="nav-drawer__name">' + p.name + '</span>' +
-                '<span class="nav-drawer__desc">' + p.desc + "</span></span>" +
-                '<span class="nav-drawer__end" aria-hidden="true">' +
+                "<span>" + l.textContent.trim() + '</span><span class="nav-drawer__end" aria-hidden="true">' +
                 (isCurrent ? '<span class="nav-drawer__dot"></span>' : ARROW_SVG) + "</span></a>";
         }).join("");
 
@@ -93,12 +81,7 @@
                 '<button type="button" class="nav-drawer__close" aria-label="Cerrar menú">' + CLOSE_SVG + "</button>" +
             "</div>" +
             '<nav class="nav-drawer__nav" aria-label="Principal">' +
-                '<p class="nav-drawer__eyebrow">Proyectos</p>' +
-                '<div class="nav-drawer__list">' + items + "</div>" +
-                '<a class="nav-drawer__about" style="--i:4" href="' + escAttr(aboutLink.getAttribute("href")) + '"' +
-                    (onAbout ? ' aria-current="page"' : "") + ">" +
-                    '<span>Sobre mí</span><span class="nav-drawer__end" aria-hidden="true">' +
-                    (onAbout ? '<span class="nav-drawer__dot"></span>' : ARROW_SVG) + "</span></a>" +
+                items +
             "</nav>";
 
         document.body.appendChild(overlay);

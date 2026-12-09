@@ -17,11 +17,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 
-    <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.tailwindcss.com"></script>
     <script src="../assets/tw-config.js"></script>
     <link rel="stylesheet" href="../assets/portfolio.css" />
     <link rel="stylesheet" href="../assets/notebook.css" />
     <script defer src="../assets/analytics.js"></script>
+    <link rel="stylesheet" href="../assets/tw/gallery-conduzko-case.css" />
 </head>
 
 <body class="nb nb-case nb-conduzko bg-ink font-sans text-[#101828] antialiased">
@@ -37,27 +38,23 @@
                 </a>
                 <ul class="hidden items-center gap-10 md:flex">
                     <li class="dropdown-trigger relative py-2.5">
-                        <a href="#" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
-                        <div class="dropdown-menu absolute left-1/2 top-full flex min-w-[180px] flex-col items-start gap-4 rounded-xl bg-white p-5 shadow-drop">
-                            <a href="food-delivery.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">FoodDelivery</a>
-                            <a href="satelock.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Satelock</a>
-                            <a href="SellerCenter.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Seller Center</a>
-                            <a href="conduzko.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">ConDuzko</a>
-                        </div>
+                        <a href="../index.html#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
                     </li>
                     <li><a href="about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
                 </ul>
                 <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
                     <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
                 </button>
             </div>
             <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
-                <span class="block px-2 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-[#94a3b8]">Proyectos</span>
-                <a href="food-delivery.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">FoodDelivery</a>
-                <a href="satelock.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Satelock</a>
-                <a href="SellerCenter.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Seller Center</a>
-                <a href="conduzko.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">ConDuzko</a>
+                <a href="../index.html#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
                 <a href="about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
             </div>
         </div>
     </nav>
@@ -65,7 +62,7 @@
     <main id="main" tabindex="-1" class="pt-8">
 
         <!-- ================= HERO ================= -->
-        <header class="mx-auto w-[90%] max-w-grid py-10 sm:py-14">
+        <header class="mx-auto w-[90%] max-w-grid py-10 sm:py-10">
             <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 reveal-img">
                 <!-- Izquierda: narrativa -->
                 <div class="reveal reveal-text-fade">
@@ -73,9 +70,7 @@
                     <h1 class="mt-4 mb-5 text-[30px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[38px] lg:text-[44px]">
                         ConDuzko: <span class="text-electric">confianza diseñada</span> en cada flujo.
                     </h1>
-                    <p class="mb-7 max-w-[500px] text-[14.5px] leading-[1.65] text-[#475569]">
-                        Cómo definí el producto de un marketplace de autos sin base de UX: tres perfiles, un asistente con IA para decidir la compra y una experiencia end-to-end.
-                    </p>
+                    <p class="mb-7 max-w-[500px] text-[14.5px] leading-[1.65] text-[#475569]">Cómo definí un marketplace de autos sin base de UX: tres perfiles y un asistente con IA para decidir la compra.</p>
                     <div class="mb-8 flex flex-wrap gap-2">
                         <span class="rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-4 py-1.5 text-[11.5px] font-medium text-[#101828]">Product Strategy</span>
                         <span class="rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-4 py-1.5 text-[11.5px] font-medium text-[#101828]">AI UX</span>
@@ -83,8 +78,8 @@
                         <span class="rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-4 py-1.5 text-[11.5px] font-medium text-[#101828]">Product Design</span>
                         <span class="rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-4 py-1.5 text-[11.5px] font-medium text-[#101828]">Data &amp; Analytics</span>
                     </div>
-                    <a href="conduzko.html" class="group inline-flex items-center gap-2 rounded-xl border-2 border-primary px-5 py-2.5 text-[13.5px] font-semibold text-primary transition-all hover:bg-primary hover:text-white">
-                        <span class="transition-transform group-hover:-translate-x-1">←</span> Ver Project Overview
+                    <a href="../index.html#resumen=conduzko-case.html" class="group inline-flex items-center gap-2 rounded-xl border-2 border-primary px-5 py-2.5 text-[13.5px] font-semibold text-primary transition-all hover:bg-primary hover:text-white">
+                        <span class="transition-transform group-hover:-translate-x-1">←</span> Ver resumen del proyecto
                     </a>
                 </div>
 
@@ -110,13 +105,15 @@
                 </div>
             </div>
         </header>
+        <aside class="ev-scope mx-auto w-[90%] max-w-grid" aria-label="Alcance de este caso"><p class="ev-scope__t">Alcance de este caso</p><p>Diseñé la experiencia conversacional; no desarrollé la API ni la integración. Documentado: integración con Bot Tasker y embudo de resultados. Propuesto: diseño conversacional detallado y plan de validación, sin resultados medidos.</p></aside>
+
 
         <!-- ================= PROJECT INFO ================= -->
         <section class="mx-auto w-[90%] max-w-grid border-y border-[#e9edf2] py-6">
             <div class="grid grid-cols-2 gap-6 sm:grid-cols-4">
                 <div>
                     <span class="mb-1.5 block text-[9.5px] font-bold uppercase tracking-[0.12em] text-electric">Mi Rol</span>
-                    <p class="text-[13.5px] font-semibold text-[#101828]">Product Design Conversacional</p>
+                    <p class="text-[13.5px] font-semibold text-[#101828]">Product Designer · foco en diseño conversacional</p>
                     <p class="text-[11.5px] text-dim">Product Strategy · AI UX · Product Design · Data</p>
                 </div>
                 <div>
@@ -149,10 +146,8 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">01 — Contexto</span>
-                    <h2 class="mb-3 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Un mercado con fricción para todos.</h2>
-                    <p class="mb-7 max-w-[720px] text-[14px] leading-[1.6] text-[#475569]">
-                        Comprar o vender un auto era lento, poco transparente y con información dispersa. ConDuzko debía conectar oferta y demanda, y ayudar a decidir mejor.
-                    </p>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Un mercado con fricción para todos.</h2>
+                    <p class="mb-7 max-w-[720px] text-[14px] leading-[1.6] text-[#475569]">Comprar o vender un auto era lento y poco transparente. ConDuzko debía conectar oferta y demanda y ayudar a decidir mejor.</p>
 
                     <div class="rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] p-6">
                         <div class="flex flex-col items-center gap-4">
@@ -199,7 +194,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">02 — Objetivos</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Construir confianza para hacer crecer el marketplace.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Construir confianza para hacer crecer el marketplace.</h2>
 
                     <div class="mb-6 grid grid-cols-1 gap-5 sm:grid-cols-3">
                         <div class="flex items-start gap-3">
@@ -284,7 +279,7 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">03 — Descubrimiento</span>
-                    <h2 class="mb-8 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Antes de diseñar, entendimos cómo se compra y vende un auto.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Antes de diseñar, entendimos cómo se compra y vende un auto.</h2>
 
                     <div class="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
                         <div>
@@ -358,7 +353,7 @@
                 <div class="cvs-head relative z-10"><div class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric text-[11px] font-bold text-white">04</div><span class="whitespace-nowrap text-[11.5px] font-bold text-[#101828]">Del problema al sistema</span><span class="cvs-st">Del problema a la conversación · 1 de 6</span></div>
                 <div class="cvs-body">
                     <h2 class="cvs-h2">Del problema al sistema: cómo se conectan usuario, interfaz, asistente y servicios</h2>
-                    <p class="cvs-p">El research mostró que el comprador <b>sabe qué necesita, pero no qué filtro elegir</b>. Antes de diseñar diálogos, modelamos qué ocurre en pantalla, qué responde el asistente y qué sistemas lo sostienen.</p>
+                    <p class="cvs-p">El comprador sabe qué necesita, pero no qué filtro elegir. Antes de diseñar diálogos modelamos pantalla, asistente y sistemas.</p>
                     <article class="cv-art2">
                         <div class="cv-art2__h"><h3>Service Blueprint</h3><span class="cv-tag cv-tag--prop">Modelado propuesto</span></div>
                         <p class="cv-why"><b>Qué resuelve</b>Muestra cómo se conectan lo que ve el comprador, lo que responde el asistente y los sistemas que lo sostienen.</p>
@@ -397,8 +392,8 @@
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">05 — Decisión</span>
-                    <h2 class="mb-2 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Seis oportunidades, una prioridad.</h2>
-                    <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Evaluamos seis oportunidades para reducir la fricción de decidir y priorizamos <strong class="font-semibold text-[#101828]">ayudar a decidir: convertir una necesidad en alternativas, no mostrar más autos.</strong></p>
+                    <h2 class="mb-2 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Seis oportunidades, una prioridad.</h2>
+                    <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Evaluamos seis oportunidades y priorizamos ayudar a decidir: convertir una necesidad en alternativas, no mostrar más autos.</p>
                     <ul class="mb-5 flex flex-wrap gap-2"><li class="inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[12px] font-semibold border-[#e4e8ee] bg-white/70 text-[#101828]"><span class="flex h-5 w-5 items-center justify-center rounded-full text-[10px] font-bold bg-electric/10 text-electric">A</span>Optimizar búsqueda y filtros</li><li class="inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[12px] font-semibold border-[#e4e8ee] bg-white/70 text-[#101828]"><span class="flex h-5 w-5 items-center justify-center rounded-full text-[10px] font-bold bg-electric/10 text-electric">B</span>Facilitar comparación</li><li class="inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[12px] font-semibold border-[#e4e8ee] bg-white/70 text-[#101828]"><span class="flex h-5 w-5 items-center justify-center rounded-full text-[10px] font-bold bg-electric/10 text-electric">C</span>Aumentar confianza</li><li class="inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[12px] font-semibold border-[#e4e8ee] bg-white/70 text-[#101828]"><span class="flex h-5 w-5 items-center justify-center rounded-full text-[10px] font-bold bg-electric/10 text-electric">D</span>Reducir fricción de contacto</li><li class="inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[12px] font-semibold border-electric bg-electric text-white"><span class="flex h-5 w-5 items-center justify-center rounded-full text-[10px] font-bold bg-white text-electric">E</span>Asistente conversacional con IA</li><li class="inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[12px] font-semibold border-[#e4e8ee] bg-white/70 text-[#101828]"><span class="flex h-5 w-5 items-center justify-center rounded-full text-[10px] font-bold bg-electric/10 text-electric">F</span>Mejorar herramientas para vendedores</li></ul>
                     <div class="mb-5 grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-5">
                         <p class="text-[12.5px] leading-[1.55] text-[#64748b]"><b class="block text-[13px] text-[#101828]">Alto impacto</b>Actúa donde el comprador debe traducir una necesidad ambigua en alternativas concretas.</p>
@@ -462,7 +457,7 @@
                         <div>
                             <div class="text-[10px] font-bold uppercase tracking-wide text-electric">Oportunidad priorizada</div>
                             <div class="text-[15px] font-bold text-[#101828]">Asistente conversacional con IA</div>
-                            <p class="mt-1 text-[12px] text-[#64748b]">Prioriza una de las fricciones más complejas del journey: transformar necesidades expresadas en lenguaje natural en alternativas relevantes y siguientes acciones dentro del marketplace.</p>
+                            <p class="mt-1 text-[12px] text-[#64748b]">Prioriza una fricción clave del journey: convertir necesidades en lenguaje natural en alternativas relevantes y siguientes acciones.</p>
                         </div>
                     </div>
                 </div>
@@ -725,8 +720,8 @@
                 <div class="cvs-body">
                     <span class="cv-eyebrow">Conversation Design / AI Experience Architecture</span>
                     <h2 class="cvs-h2" style="font-size:24px">Diseñando la inteligencia detrás de la conversación</h2>
-                    <p class="cv-sub">De las necesidades del comprador a una arquitectura conversacional capaz de comprender intenciones, gestionar decisiones y acompañar la exploración de vehículos.</p>
-                    <p class="cvs-p" style="margin-bottom:16px">Hasta aquí vimos <b>por qué</b> un asistente. Lo que sigue es <b>cómo se construyó</b>: seis pasos donde cada artefacto nace del anterior.</p>
+                    <p class="cv-sub">De las necesidades del comprador a una arquitectura conversacional que comprende intenciones y acompaña la exploración.</p>
+                    <p class="cvs-p" style="margin-bottom:16px">Hasta aquí, por qué un asistente. Ahora, cómo se construyó: seis pasos donde cada artefacto nace del anterior.</p>
                     <ol class="cvs-story" aria-label="Recorrido de la construcción">
                         <li><a href="#cs-problema"><i>1</i>Problema</a></li>
                         <li><a href="#cs-intenciones"><i>2</i>Intenciones</a></li>
@@ -749,7 +744,7 @@
                 <div class="cvs-head relative z-10"><div class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric text-[11px] font-bold text-white">06</div><span class="whitespace-nowrap text-[11.5px] font-bold text-[#101828]">Intenciones y contexto</span><span class="cvs-st">Del problema a la conversación · 2 de 6</span></div>
                 <div class="cvs-body">
                     <h2 class="cvs-h2">Definir qué debe comprender el asistente</h2>
-                    <p class="cvs-p">El comprador <b>sabe qué necesita, pero no cómo traducirlo a filtros</b>. Para ayudarlo, el asistente debe reconocer sus intenciones, pedir los datos justos y recordar lo ya dicho.</p><p class="cvs-scn"><b>Escenario conductor</b><q>Busco un SUV familiar, hasta $20,000.</q><span>(ejemplo ilustrativo)</span></p>
+                    <p class="cvs-p">El comprador sabe qué necesita, pero no cómo traducirlo a filtros. El asistente debe reconocer intenciones, pedir los datos justos y recordar lo ya dicho.</p><p class="cvs-scn"><b>Escenario conductor</b><q>Busco un SUV familiar, hasta $20,000.</q><span>(ejemplo ilustrativo)</span></p>
                     <article class="cv-art2">
                         <div class="cv-art2__h"><h3>Árbol de intenciones</h3><span class="cv-tag cv-tag--mix">Alcance documentado · detalle propuesto</span></div>
                         <p class="cv-why"><b>Qué resuelve</b>Separa lo que el comprador quiere lograr (intención) de los datos que hay que capturar (entidades).</p>
@@ -796,7 +791,7 @@
                 <div class="cvs-head relative z-10"><div class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric text-[11px] font-bold text-white">07</div><span class="whitespace-nowrap text-[11.5px] font-bold text-[#101828]">Lógica de conversación</span><span class="cvs-st">Del problema a la conversación · 3 de 6</span></div>
                 <div class="cvs-body">
                     <h2 class="cvs-h2">Diseñar la lógica de la conversación</h2>
-                    <p class="cvs-p">Una conversación se define por <b>niveles</b>: primero la intención, después la información que falta, luego las decisiones y, al final, las respuestas y rutas alternativas. Un mismo escenario las recorre.</p><p class="cvs-scn"><b>Escenario conductor</b><q>Busco un SUV familiar, hasta $20,000.</q><span>(ejemplo ilustrativo)</span></p>
+                    <p class="cvs-p">Una conversación se define por niveles: intención, información faltante, decisiones y respuestas alternativas.</p><p class="cvs-scn"><b>Escenario conductor</b><q>Busco un SUV familiar, hasta $20,000.</q><span>(ejemplo ilustrativo)</span></p>
                     <ol class="cv-lv" aria-label="Niveles de definición de la conversación">
                         <li><a href="#cs-intenciones"><b>Intención</b>Buscar vehículo · tipo familiar · presupuesto $20,000</a></li>
                         <li><a href="#cs-n2"><b>Árbol de diálogos</b>Turnos y ramas de la conversación</a></li>
@@ -887,7 +882,7 @@
                 <div class="cvs-head relative z-10"><div class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric text-[11px] font-bold text-white">08</div><span class="whitespace-nowrap text-[11.5px] font-bold text-[#101828]">Comportamiento del asistente</span><span class="cvs-st">Del problema a la conversación · 4 de 6</span></div>
                 <div class="cvs-body">
                     <h2 class="cvs-h2">Diseñar cómo responde el asistente</h2>
-                    <p class="cvs-p">Con la lógica definida, pasamos a las <b>reglas de respuesta</b>: cómo habla el asistente, qué confirma, qué no hace y qué hace cuando no sabe. Parte ya estaba <b>documentada como guardrails</b>; el resto es propuesta.</p>
+                    <p class="cvs-p">Con la lógica definida, pasamos a las reglas de respuesta: cómo habla el asistente, qué confirma y qué hace cuando no sabe. Parte estaba documentada como guardrails; el resto es propuesta.</p>
                     <div class="mb-2">                    <h3 class="mb-3 text-[18px] font-bold leading-[1.25] text-[#101828] sm:text-[20px]">Un asistente que traduce necesidades en alternativas.</h3>
 
                     <div class="mb-8 grid grid-cols-1 gap-x-6 gap-y-7 sm:grid-cols-3 lg:grid-cols-5">
@@ -1086,7 +1081,7 @@ Si no estás seguro, admítelo y pide aclaración.</code></pre>
                 <div class="cvs-head relative z-10"><div class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric text-[11px] font-bold text-white">10</div><span class="whitespace-nowrap text-[11.5px] font-bold text-[#101828]">Validación y mejora</span><span class="cvs-st">Del problema a la conversación · 6 de 6</span></div>
                 <div class="cvs-body">
                     <h2 class="cvs-h2">Validar y mejorar la experiencia conversacional</h2>
-                    <p class="cvs-p">Cerramos el ciclo comprobando que la experiencia funciona. Separamos <b>lo realizado</b> del <b>plan de validación propuesto</b>.</p>
+                    <p class="cvs-p">Definí cómo comprobar que la experiencia funciona; la validación está propuesta y aún sin resultados medidos.</p>
                     <div class="mb-2">                    <h3 class="mb-3 text-[18px] font-bold leading-[1.25] text-[#101828] sm:text-[20px]">Antes de escalar, validar que las recomendaciones se entiendan y lleven a una acción.</h3>
 
                     <div class="mb-6 rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] p-5">
@@ -1136,7 +1131,7 @@ Si no estás seguro, admítelo y pide aclaración.</code></pre>
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">11 — Resultados</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">Resultados del ecosistema: 248 publicados, 41 vendidos.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Resultados del ecosistema: 248 publicados, 41 vendidos.</h2>
 
                     <div class="overflow-x-auto rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] p-5 sm:p-7">
                         <div class="flex min-w-[520px] items-center justify-between gap-2 text-center">
@@ -1211,7 +1206,7 @@ Si no estás seguro, admítelo y pide aclaración.</code></pre>
                 </div>
                 <div class="min-w-0 flex-1">
                     <span class="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-electric sm:hidden">12 — Proceso y aprendizajes</span>
-                    <h2 class="mb-6 text-[22px] font-bold leading-[1.2] sm:text-[26px]">De la investigación a un producto funcional.</h2>
+                    <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">De la investigación a un producto funcional.</h2>
 
                     <div class="mb-5 overflow-x-auto rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] p-5">
                         <div class="flex min-w-[720px] flex-wrap items-center gap-x-2 gap-y-2 text-[12px] font-semibold text-[#101828]">
@@ -1260,30 +1255,886 @@ Si no estás seguro, admítelo y pide aclaración.</code></pre>
         </div>
         <!-- ================= /DEEP DIVE TIMELINE ================= -->
 
+
+        <!-- ================= SISTEMA DE DISEÑO + GALERÍA (desde el overview) ================= -->
+        <!-- ================= SISTEMA DE DISEÑO ================= -->
+        <section id="sistema-diseno" class="nb-host mx-auto w-[90%] max-w-grid py-10">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px"><div class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric text-[11px] font-bold text-white">13</div><span style="font-size:11.5px;font-weight:700;color:#101828">Sistema de diseño</span></div>
+            <span class="nbp nbp-symbols" style="top:4px;right:6px" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 gap-6 lg:grid-cols-[30%_1fr] lg:items-start">
+                <!-- Columna izquierda -->
+                <div>
+                    <div class="mb-3 flex items-center gap-2">
+                        <span class="h-1.5 w-1.5 rounded-full bg-[#1f3a8a]"></span>
+                        <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-[#1f3a8a]">Sistema de diseño</span>
+                    </div>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">Una experiencia consistente para<br /><span class="text-[#1f3a8a]">el mundo automotriz.</span></h2>
+                    <p class="mb-4 text-[13.5px] leading-[1.55] text-[#6b7280]">Diseñamos un sistema visual pensado para ConDuzko, facilitando la navegación y manteniendo consistencia entre compradores, vendedores y administración.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#1f3a8a]/10"><span class="ic" data-icon="success" style="font-size:11px;color:#1f3a8a"></span></span>Componentes reutilizables</li>
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#1f3a8a]/10"><span class="ic" data-icon="success" style="font-size:11px;color:#1f3a8a"></span></span>Estados visuales claros</li>
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#1f3a8a]/10"><span class="ic" data-icon="success" style="font-size:11px;color:#1f3a8a"></span></span>Escalable para web y mobile</li>
+                    </ul>
+                </div>
+
+                <!-- Contenedor Design System -->
+                <div class="rounded-[20px] border border-[#e5e7eb] bg-[#f8fafc] p-4">
+                    <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                        <!-- Colores -->
+                        <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Colores</h3>
+                            <div class="mb-2.5 grid grid-cols-4 gap-1.5">
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#1f3a8a]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Primario</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#101828]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Navy</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full border border-[#e5e7eb] bg-[#f5f7fa]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Superficie</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#6b7280]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Texto</span>
+                                </div>
+                            </div>
+                            <div class="mb-2 border-t border-[#eef1f5]"></div>
+                            <div class="grid grid-cols-4 gap-1.5">
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#16a34a]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Disp.</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#f59e0b]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Negoc.</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#ef4444]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Vendido</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#3b82f6]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Info.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tipografía -->
+                        <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Tipografía</h3>
+                            <div class="mb-2 text-[28px] font-bold leading-none text-[#101828]">Aa</div>
+                            <p class="mb-2.5 text-[11px] font-semibold text-[#1f3a8a]">Poppins</p>
+                            <div class="space-y-1 border-t border-[#eef1f5] pt-2">
+                                <div class="flex items-center justify-between text-[10px] text-[#6b7280]"><span class="font-bold text-[#101828]">H1</span><span>Bold · 32px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#6b7280]"><span class="font-bold text-[#101828]">H2</span><span>Bold · 24px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#6b7280]"><span class="font-semibold text-[#101828]">H3</span><span>Semibold · 18px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#6b7280]"><span class="text-[#101828]">Body</span><span>Regular · 16px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#6b7280]"><span class="text-[#101828]">Caption</span><span>Regular · 14px</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Componentes -->
+                        <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Componentes</h3>
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-center gap-1.5 rounded-full bg-[#1f3a8a] px-3 py-1.5 text-[10.5px] font-semibold text-white">Ver vehículos <span class="ic" data-icon="arrow-up-right" style="font-size:10px"></span></div>
+                                <div class="flex items-center justify-center rounded-full border border-[#1f3a8a] px-3 py-1.5 text-[10.5px] font-semibold text-[#1f3a8a]">Publicar vehículo</div>
+                                <div class="flex items-center gap-1.5 rounded-full border border-[#e5e7eb] bg-[#f8fafc] px-3 py-1.5 text-[10.5px] text-[#94a3b8]"><span class="ic" data-icon="research" style="font-size:11px;color:#94a3b8"></span>Buscar marca, modelo...</div>
+                                <div class="flex items-center justify-between rounded-full border border-[#e5e7eb] px-3 py-1.5 text-[10.5px] text-[#101828]">Seleccionar opción<span class="text-[#94a3b8]">▾</span></div>
+                                <div class="flex items-center justify-center gap-1 pt-0.5 text-[10px] font-semibold text-[#94a3b8]">
+                                    <span class="flex h-5 w-5 items-center justify-center">‹</span>
+                                    <span class="flex h-5 w-5 items-center justify-center rounded-full bg-[#1f3a8a] text-white">1</span>
+                                    <span class="flex h-5 w-5 items-center justify-center">2</span>
+                                    <span class="flex h-5 w-5 items-center justify-center">3</span>
+                                    <span class="flex h-5 w-5 items-center justify-center">…</span>
+                                    <span class="flex h-5 w-5 items-center justify-center">10</span>
+                                    <span class="flex h-5 w-5 items-center justify-center">›</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                        <!-- Estados operativos -->
+                        <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4 sm:col-span-2">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Estados operativos</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center gap-1.5 rounded-full bg-[#16a34a]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#16a34a]"><span class="h-1.5 w-1.5 rounded-full bg-[#16a34a]"></span>Disponible</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full bg-[#f59e0b]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#f59e0b]"><span class="h-1.5 w-1.5 rounded-full bg-[#f59e0b]"></span>En negociación</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full bg-[#ef4444]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#ef4444]"><span class="h-1.5 w-1.5 rounded-full bg-[#ef4444]"></span>Vendido</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full bg-[#3b82f6]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#3b82f6]"><span class="h-1.5 w-1.5 rounded-full bg-[#3b82f6]"></span>Reservado</span>
+                            </div>
+                        </div>
+
+                        <!-- Iconografía -->
+                        <div class="rounded-[14px] border border-[#e5e7eb] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Iconografía</h3>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f5f7fa]"><span class="ic" data-icon="delivery" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f5f7fa]"><span class="ic" data-icon="profile" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f5f7fa]"><span class="ic" data-icon="case-study" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f5f7fa]"><span class="ic" data-icon="mail" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f5f7fa]"><span class="ic" data-icon="trending-up" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f5f7fa]"><span class="ic" data-icon="process" style="font-size:13px;color:#101828"></span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra inferior -->
+            <div class="mt-4 flex flex-col gap-3 rounded-[16px] border border-[#e5e7eb] bg-[#f5f7fa] px-6 py-4 sm:flex-row sm:items-center sm:gap-6">
+                <div class="flex flex-shrink-0 items-center gap-3">
+                    <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-[#1f3a8a]/10"><span class="ic" data-icon="delivery" style="font-size:15px;color:#1f3a8a"></span></span>
+                    <span class="text-[12.5px] font-bold text-[#101828]">Un sistema visual al servicio del ecosistema <span class="text-[#1f3a8a]">ConDuzko.</span></span>
+                </div>
+                <div class="hidden h-8 w-px bg-[#e5e7eb] sm:block"></div>
+            </div>
+        </section>
+
+<!-- GALERÍA CONDUZKO -->
+<section id="galeria" style="scroll-margin-top:96px;display:flex;flex-direction:column;align-items:center" class="mx-auto w-[90%] max-w-grid px-0 pb-12 pt-20 text-center">
+
+    <!-- Encabezado -->
+    <div class="mb-12 max-w-[800px]">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px"><div class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric text-[11px] font-bold text-white">14</div><span style="font-size:11.5px;font-weight:700;color:#101828">Galería de imágenes</span></div>
+        <span class="mb-8 block text-[11px] font-bold uppercase tracking-[0.15em] text-royal">
+            GALERÍA DE IMÁGENES
+        </span>
+
+        <h2 class="mb-6 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">
+            De la búsqueda a la decisión, en web y mobile.
+        </h2>
+
+        <div class="flex flex-wrap justify-center gap-4">
+            <span class="rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569]">
+                Búsqueda y comparación
+            </span>
+
+            <span class="hidden rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569] md:block">
+                Panel de gestión
+            </span>
+
+            <span class="hidden rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569] md:block">
+                Experiencia mobile
+            </span>
+        </div>
+    </div>
+
+
+    <!-- GALERÍA -->
+    <div class="mx-auto w-full max-w-[1050px]">
+
+        <!-- FILA 01 -->
+        <div
+            class="
+                grid
+                grid-cols-1
+                items-center
+                gap-6
+                md:h-[320px]
+                md:grid-cols-[330fr_555fr_135fr]
+                md:gap-[15px]
+            "
+        >
+
+            <!-- 01 -->
+            <button
+                type="button"
+                class="conduzko-gallery-item flex h-full w-full items-center justify-center"
+                data-index="0"
+            >
+                <img width="2000" height="1416"
+                    loading="lazy"
+                    src="../assets/conduzko/1duzko.webp"
+                    alt="conDuzko — experiencia principal"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 02 -->
+            <button
+                type="button"
+                class="conduzko-gallery-item flex h-full w-full items-center justify-center"
+                data-index="1"
+            >
+                <img width="1536" height="1024"
+                    loading="lazy"
+                    src="../assets/conduzko/2duzko.webp"
+                    alt="conDuzko — panel de gestión"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 03 -->
+            <button
+                type="button"
+                class="conduzko-gallery-item flex h-full w-full items-center justify-center"
+                data-index="2"
+            >
+                <img width="1046" height="1503"
+                    loading="lazy"
+                    src="../assets/conduzko/3duzko.webp"
+                    alt="conDuzko — experiencia mobile"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+        </div>
+
+
+        <!-- FILA 02 -->
+        <div
+            class="
+                mt-10
+                grid
+                grid-cols-1
+                items-center
+                gap-6
+                md:h-[320px]
+                md:grid-cols-[510fr_390fr_120fr]
+                md:gap-[15px]
+            "
+        >
+
+            <!-- 04 -->
+            <button
+                type="button"
+                class="conduzko-gallery-item flex h-full w-full items-center justify-center"
+                data-index="3"
+            >
+                <img width="1536" height="1024"
+                    loading="lazy"
+                    src="../assets/conduzko/4duzko.webp"
+                    alt="conDuzko — configuración del servicio"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 05 -->
+            <button
+                type="button"
+                class="conduzko-gallery-item flex h-full w-full items-center justify-center"
+                data-index="4"
+            >
+                <img width="2000" height="1364"
+                    loading="lazy"
+                    src="../assets/conduzko/5duzko.webp"
+                    alt="conDuzko — seguimiento y detalle"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 06 -->
+            <button
+                type="button"
+                class="conduzko-gallery-item flex h-full w-full items-center justify-center"
+                data-index="5"
+            >
+                <img width="862" height="1824"
+                    loading="lazy"
+                    src="../assets/conduzko/6duzko.webp"
+                    alt="conDuzko — experiencia complementaria"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================
+     LIGHTBOX CONDUZKO
+=================================== -->
+
+<div id="conduzkoLightbox" class="conduzko-lightbox" aria-hidden="true">
+
+    <!-- Cerrar -->
+    <button
+        id="conduzkoLightboxClose"
+        type="button"
+        class="conduzko-lightbox-close"
+        aria-label="Cerrar galería"
+    >
+        ×
+    </button>
+
+    <!-- Anterior -->
+    <button
+        id="conduzkoLightboxPrev"
+        type="button"
+        class="conduzko-lightbox-arrow conduzko-lightbox-prev"
+        aria-label="Imagen anterior"
+    >
+        ‹
+    </button>
+
+    <!-- Contenido -->
+    <div class="conduzko-lightbox-content">
+
+        <div class="conduzko-lightbox-image-wrapper">
+            <img
+                id="conduzkoLightboxImage"
+                src=""
+                alt=""
+                class="conduzko-lightbox-image"
+            />
+        </div>
+
+        <p
+            id="conduzkoLightboxCaption"
+            class="conduzko-lightbox-caption"
+        ></p>
+
+        <div
+            id="conduzkoLightboxCounter"
+            class="conduzko-lightbox-counter"
+        >
+            1 / 6
+        </div>
+
+    </div>
+
+    <!-- Siguiente -->
+    <button
+        id="conduzkoLightboxNext"
+        type="button"
+        class="conduzko-lightbox-arrow conduzko-lightbox-next"
+        aria-label="Imagen siguiente"
+    >
+        ›
+    </button>
+
+</div>
+
+
+<style>
+    .conduzko-lightbox {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 999999;
+
+        display: none;
+        align-items: center;
+        justify-content: center;
+
+        background: rgba(15, 23, 42, 0.94);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        padding: 40px 80px;
+    }
+
+    .conduzko-lightbox.is-open {
+        display: flex;
+    }
+
+
+    /* CONTENIDO */
+
+    .conduzko-lightbox-content {
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        pointer-events: none;
+    }
+
+
+    /* CONTENEDOR IMAGEN */
+
+    .conduzko-lightbox-image-wrapper {
+        width: min(900px, 72vw);
+        height: min(620px, 68vh);
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .conduzko-lightbox-image {
+        display: block;
+
+        max-width: 100%;
+        max-height: 100%;
+
+        width: auto;
+        height: auto;
+
+        object-fit: contain;
+
+        border-radius: 14px;
+
+        filter:
+            drop-shadow(
+                0 30px 60px rgba(0, 0, 0, 0.35)
+            );
+
+        opacity: 1;
+
+        transition:
+            opacity 180ms ease,
+            transform 220ms ease;
+
+        pointer-events: auto;
+    }
+
+
+    /* CAPTION */
+
+    .conduzko-lightbox-caption {
+        margin-top: 24px;
+        margin-bottom: 0;
+
+        font-size: 13px;
+        font-weight: 500;
+        line-height: 1.4;
+
+        color: rgba(255, 255, 255, 0.75);
+
+        text-align: center;
+    }
+
+
+    /* CONTADOR */
+
+    .conduzko-lightbox-counter {
+        margin-top: 12px;
+
+        padding: 7px 14px;
+
+        border-radius: 999px;
+
+        background: rgba(0, 0, 0, 0.30);
+
+        color: #ffffff;
+
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+
+    /* CERRAR */
+
+    .conduzko-lightbox-close {
+        position: absolute;
+
+        top: 32px;
+        right: 40px;
+
+        width: 48px;
+        height: 48px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border: 0;
+        border-radius: 999px;
+
+        background: rgba(255, 255, 255, 0.10);
+
+        color: white;
+
+        font-size: 30px;
+        font-weight: 300;
+        line-height: 1;
+
+        cursor: pointer;
+
+        transition:
+            background 180ms ease,
+            transform 180ms ease;
+    }
+
+    .conduzko-lightbox-close:hover {
+        background: rgba(255, 255, 255, 0.18);
+        transform: scale(1.06);
+    }
+
+
+    /* FLECHAS */
+
+    .conduzko-lightbox-arrow {
+        position: absolute;
+        top: 50%;
+
+        width: 52px;
+        height: 52px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        transform: translateY(-50%);
+
+        border: 0;
+        border-radius: 999px;
+
+        background: rgba(255, 255, 255, 0.10);
+
+        color: #ffffff;
+
+        font-size: 34px;
+        font-weight: 300;
+
+        cursor: pointer;
+
+        transition:
+            background 180ms ease,
+            transform 180ms ease;
+    }
+
+    .conduzko-lightbox-arrow:hover {
+        background: rgba(255, 255, 255, 0.18);
+    }
+
+    .conduzko-lightbox-prev {
+        left: 40px;
+    }
+
+    .conduzko-lightbox-next {
+        right: 40px;
+    }
+
+
+    /* MOBILE */
+
+    @media (max-width: 768px) {
+
+        .conduzko-lightbox {
+            padding: 24px;
+        }
+
+        .conduzko-lightbox-image-wrapper {
+            width: 88vw;
+            height: 65vh;
+        }
+
+        .conduzko-lightbox-prev {
+            left: 12px;
+        }
+
+        .conduzko-lightbox-next {
+            right: 12px;
+        }
+
+        .conduzko-lightbox-arrow {
+            width: 44px;
+            height: 44px;
+
+            font-size: 28px;
+        }
+
+        .conduzko-lightbox-close {
+            top: 20px;
+            right: 20px;
+
+            width: 44px;
+            height: 44px;
+        }
+
+        .conduzko-lightbox-caption {
+            margin-top: 18px;
+        }
+    }
+</style>
+
+
+<script>
+    const conduzkoGallery = [
+        {
+            src: "../assets/conduzko/1duzko.webp",
+            caption: "Experiencia principal de conDuzko"
+        },
+        {
+            src: "../assets/conduzko/2duzko.webp",
+            caption: "Panel de gestión"
+        },
+        {
+            src: "../assets/conduzko/3duzko.webp",
+            caption: "Experiencia mobile"
+        },
+        {
+            src: "../assets/conduzko/4duzko.webp",
+            caption: "Configuración del servicio"
+        },
+        {
+            src: "../assets/conduzko/5duzko.webp",
+            caption: "Seguimiento y detalle"
+        },
+        {
+            src: "../assets/conduzko/6duzko.webp",
+            caption: "Experiencia complementaria"
+        }
+    ];
+
+
+    const conduzkoLightbox =
+        document.getElementById("conduzkoLightbox");
+
+    const conduzkoLightboxImage =
+        document.getElementById("conduzkoLightboxImage");
+
+    const conduzkoLightboxCaption =
+        document.getElementById("conduzkoLightboxCaption");
+
+    const conduzkoLightboxCounter =
+        document.getElementById("conduzkoLightboxCounter");
+
+    const conduzkoLightboxClose =
+        document.getElementById("conduzkoLightboxClose");
+
+    const conduzkoLightboxPrev =
+        document.getElementById("conduzkoLightboxPrev");
+
+    const conduzkoLightboxNext =
+        document.getElementById("conduzkoLightboxNext");
+
+    const conduzkoGalleryItems =
+        document.querySelectorAll(".conduzko-gallery-item");
+
+    let currentConduzkoIndex = 0;
+
+
+    function renderConduzkoLightbox() {
+
+        const item =
+            conduzkoGallery[currentConduzkoIndex];
+
+        conduzkoLightboxImage.style.transform = "scale(0.98)";
+
+        setTimeout(() => {
+
+            conduzkoLightboxImage.src = item.src;
+
+            conduzkoLightboxCaption.textContent =
+                item.caption;
+
+            conduzkoLightboxCounter.textContent =
+                `${currentConduzkoIndex + 1} / ${conduzkoGallery.length}`;
+
+            conduzkoLightboxImage.style.transform = "scale(1)";
+
+        }, 100);
+    }
+
+
+    function openConduzkoLightbox(index) {
+
+        currentConduzkoIndex = index;
+
+        renderConduzkoLightbox();
+
+        conduzkoLightbox.classList.add("is-open");
+
+        conduzkoLightbox.setAttribute(
+            "aria-hidden",
+            "false"
+        );
+
+        document.body.style.overflow = "hidden";
+    }
+
+
+    function closeConduzkoLightbox() {
+
+        conduzkoLightbox.classList.remove("is-open");
+
+        conduzkoLightbox.setAttribute(
+            "aria-hidden",
+            "true"
+        );
+
+        document.body.style.overflow = "";
+    }
+
+
+    function nextConduzkoImage() {
+
+        currentConduzkoIndex =
+            (currentConduzkoIndex + 1) %
+            conduzkoGallery.length;
+
+        renderConduzkoLightbox();
+    }
+
+
+    function previousConduzkoImage() {
+
+        currentConduzkoIndex =
+            (currentConduzkoIndex - 1 + conduzkoGallery.length) %
+            conduzkoGallery.length;
+
+        renderConduzkoLightbox();
+    }
+
+
+    conduzkoGalleryItems.forEach((item) => {
+
+        item.addEventListener("click", () => {
+
+            openConduzkoLightbox(
+                Number(item.dataset.index)
+            );
+
+        });
+
+    });
+
+
+    conduzkoLightboxClose.addEventListener(
+        "click",
+        closeConduzkoLightbox
+    );
+
+
+    conduzkoLightboxNext.addEventListener(
+        "click",
+        nextConduzkoImage
+    );
+
+
+    conduzkoLightboxPrev.addEventListener(
+        "click",
+        previousConduzkoImage
+    );
+
+
+    conduzkoLightbox.addEventListener(
+        "click",
+        (event) => {
+
+            if (event.target === conduzkoLightbox) {
+                closeConduzkoLightbox();
+            }
+
+        }
+    );
+
+
+    document.addEventListener(
+        "keydown",
+        (event) => {
+
+            if (
+                !conduzkoLightbox.classList.contains(
+                    "is-open"
+                )
+            ) {
+                return;
+            }
+
+            if (event.key === "Escape") {
+                closeConduzkoLightbox();
+            }
+
+            if (event.key === "ArrowRight") {
+                nextConduzkoImage();
+            }
+
+            if (event.key === "ArrowLeft") {
+                previousConduzkoImage();
+            }
+
+        }
+    );
+</script>
+
         <!-- ================= CTA FINAL ================= -->
-        <div class="mx-auto w-[90%] max-w-grid border-t border-[#e9edf2] py-20 text-center">
-            <h2 class="mb-8 text-[26px] font-bold leading-[1.25] sm:text-[36px]">Donde la IA propone <br class="hidden sm:block" />y el usuario <span class="text-electric">decide</span>.</h2>
+        <div class="mx-auto w-[90%] max-w-grid border-t border-[#e9edf2] py-14 text-center">
+            <h2 class="mb-6 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Donde la IA propone <br class="hidden sm:block" />y el usuario <span class="text-electric">decide</span>.</h2>
             <a href="https://wa.me/51934865894?text=Hola%20Carlos%2C%20vi%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 rounded-full bg-primary px-9 py-3.5 text-[14.5px] font-semibold text-[#ffffff] transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.717zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>Conversemos por WhatsApp</a>
         </div>
 
     </main>
 
     <!-- ================= NAV PROYECTOS ================= -->
-    <section class="mx-auto mb-4 w-[90%] max-w-grid border-t border-[#e9edf2] pt-10">
-        <div class="flex items-center justify-between gap-4">
-            <a href="conduzko.html" class="group inline-flex items-center gap-3 text-[#64748b] transition-colors hover:text-[#101828]">
-                <span class="transition-transform group-hover:-translate-x-1">←</span>
-                <span class="text-[14px]">Volver a ConDuzko</span>
-            </a>
-            <a href="food-delivery.html" class="group inline-flex items-center gap-3 text-[#64748b] transition-colors hover:text-[#101828]">
-                <span class="text-[14px]">Siguiente proyecto: <span class="font-semibold text-[#101828]">FoodDelivery</span></span>
-                <span class="transition-transform group-hover:translate-x-1">→</span>
-            </a>
-        </div>
-    </section>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="w-full border-t border-[#e9edf2] bg-card py-20">
+    <footer class="w-full border-t border-[#e9edf2] bg-card py-14">
         <div class="mx-auto flex w-[90%] max-w-grid flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
             <div>
                 <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">
@@ -1297,13 +2148,13 @@ Si no estás seguro, admítelo y pide aclaración.</code></pre>
             <div class="text-center md:text-right">
                 <h3 class="mb-6 text-[18px] font-semibold text-[#101828]">¿Trabajamos juntos?</h3>
                 <div class="flex justify-center gap-4 md:justify-end">
-                    <a href="mailto:mezasalaman@gmail.com" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                    <a href="mailto:mezasalaman@gmail.com" aria-label="Enviar email" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
                     </a>
-                    <a href="https://www.linkedin.com/in/jose-carlos-meza-27437b248/" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                    <a href="https://www.linkedin.com/in/jose-carlos-meza-27437b248/" aria-label="LinkedIn (se abre en otra pestaña)" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffffff" class="opacity-90 group-hover:opacity-100"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H17v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H10z"></path></svg>
                     </a>
-                    <a href="https://wa.me/51934865894" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                    <a href="https://wa.me/51934865894" aria-label="WhatsApp (se abre en otra pestaña)" target="_blank" rel="noopener" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffffff" class="opacity-90 group-hover:opacity-100"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.717zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"></path></svg>
                     </a>
                 </div>
@@ -1312,6 +2163,7 @@ Si no estás seguro, admítelo y pide aclaración.</code></pre>
     </footer>
 
     <script src="../assets/site.js"></script>
+    <script defer src="../assets/mobile-copy.js"></script>
     <script src="../assets/icons.js"></script>
 </body>
 

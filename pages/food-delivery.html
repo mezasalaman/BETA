@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 
-    <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.tailwindcss.com"></script>
     <script src="../assets/tw-config.js"></script>
     <link rel="stylesheet" href="../assets/portfolio.css" />
     <link rel="stylesheet" href="../assets/notebook.css" />
@@ -38,27 +38,23 @@
                 </a>
                 <ul class="hidden items-center gap-10 md:flex">
                     <li class="dropdown-trigger relative py-2.5">
-                        <a href="#" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
-                        <div class="dropdown-menu absolute left-1/2 top-full flex min-w-[180px] flex-col items-start gap-4 rounded-xl bg-white p-5 shadow-drop">
-                            <a href="food-delivery.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">FoodDelivery</a>
-                            <a href="satelock.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Satelock</a>
-                            <a href="SellerCenter.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">Seller Center</a>
-                            <a href="conduzko.html" class="w-full whitespace-nowrap text-[14px] font-medium text-black transition-colors hover:text-primary">ConDuzko</a>
-                        </div>
+                        <a href="../index.html#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
                     </li>
                     <li><a href="about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
                 </ul>
                 <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
                     <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
                 </button>
             </div>
             <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
-                <span class="block px-2 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-[#94a3b8]">Proyectos</span>
-                <a href="food-delivery.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">FoodDelivery</a>
-                <a href="satelock.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Satelock</a>
-                <a href="SellerCenter.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">Seller Center</a>
-                <a href="conduzko.html" class="block rounded-lg px-2 py-2.5 text-[15px] text-[#334155] hover:bg-[#f3f5f8]">ConDuzko</a>
+                <a href="../index.html#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
                 <a href="about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
             </div>
         </div>
     </nav>
@@ -81,8 +77,8 @@
                 <strong class="font-semibold text-[#101828]">Activation Rate: 48% → 63%.</strong>
             </p>
 
-            <a href="food-delivery-case.html" class="cta-explore reveal">
-                Explorar caso de estudio
+            <a href="food-delivery-case.html" aria-label="Ver caso de estudio: FoodDelivery" class="cta-explore reveal">
+                Ver caso de estudio
                 <span class="ic cta-explore-arrow" data-icon="arrow-right" style="font-size:20px"></span>
             <span class="nbp nbp-arrow" style="right:calc(100% + 26px);top:50%;margin-top:-20px" aria-hidden="true"></span><span class="nbp nbp-cursor" style="left:calc(100% + 26px);top:50%;margin-top:-22px" aria-hidden="true"></span></a>
 
@@ -92,7 +88,7 @@
         </header>
 
         <!-- ================= PROBLEMA Y SOLUCIÓN ================= -->
-        <section id="problema-solucion" class="ps nb-host mx-auto w-[90%] max-w-grid py-14" aria-labelledby="problema-solucion-title">
+        <section id="problema-solucion" class="ps nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="problema-solucion-title">
             <div class="ps-head">
                 <div>
                     <p class="ps-eyebrow">Problema y solución</p>
@@ -103,21 +99,22 @@
                 <article class="ps-col">
                     <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>01 / El problema</p>
                     <h3>Comercios que no se activaban.</h3>
-                    <p>Solo 48% de los comercios que iniciaban el onboarding lograba publicar su tienda; la mayor caída ocurría entre el registro y el contexto del comercio.</p>
+                    <p>Solo 48% de los comercios que iniciaban el onboarding lograba publicar su tienda; la mayor caída estaba entre el registro y el contexto del comercio.</p>
                     <div class="ps-foot"><div class="ps-metric"><b>48%</b><span>Activación inicial · comercios que publicaban su tienda (línea base)</span></div></div>
                 </article>
                 <article class="ps-col">
                     <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg>02 / La solución</p>
                     <h3>Un onboarding que activa.</h3>
                     <p>Un flujo guiado con pasos mejor pensados, progreso visible y validaciones en tiempo real.</p>
-                    <div class="ps-foot"><div class="ps-metric"><b>63%</b><span>Activación tras el lanzamiento · desde 48% (+15 pp)</span></div><p class="ps-note">Resultado observado en el seguimiento posterior; no demuestra por sí solo que el rediseño causara toda la mejora.</p></div>
+                    <div class="ps-foot"><div class="ps-metric"><b>63%</b><span>Activación tras el lanzamiento · desde 48% (+15 pp)</span></div><p class="ps-note">Resultado observado tras el lanzamiento; no demuestra por sí solo que el rediseño causara toda la mejora.</p></div>
                 </article>
             </div>
             <ul class="ps-biz"><li><strong>Desafío</strong>Convertir adquisición en activación.</li><li><strong>Inversión asociada</strong>S/52K al mes en adquisición de comercios que no se activaban · estimado del case study, no es información oficial.</li></ul>
         </section>
 
         <!-- ================= ECOSISTEMA DE PRODUCTO ================= -->
-        <section class="nb-host mx-auto w-[90%] max-w-grid py-14">
+        <div class="ov-content">
+<section class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <span class="nbp nbp-bars" style="top:246px;left:2px;width:64px;height:46px" aria-hidden="true"></span>
             <div class="grid grid-cols-1 gap-6 lg:grid-cols-[30%_1fr] lg:items-start">
                 <!-- Intro -->
@@ -126,7 +123,7 @@
                         <span class="h-1.5 w-1.5 rounded-full bg-[#d97706]"></span>
                         <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-[#d97706]">Ecosistema de producto</span>
                     </div>
-                    <h2 class="mb-3 text-[26px] font-bold leading-[1.15] text-[#101828] sm:text-[30px]">Del comercio<br /><span class="text-[#d97706]">a la mesa.</span></h2>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">Del comercio<br /><span class="text-[#d97706]">a la mesa.</span></h2>
                     <p class="text-[13.5px] leading-[1.55] text-[#64748b]">Tres experiencias conectadas: activación del comercio, operación diaria y compra del cliente.</p>
                 </div>
 
@@ -197,12 +194,11 @@
                     </div>
                 </div>
                 <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
-                <p class="text-[12.5px] leading-[1.4] text-[#64748b]">Una misma lógica de producto conectando todo el journey.</p>
             </div>
         </section>
 
         <!-- ================= PASEO COGNITIVO ================= -->
-        <section id="paseo-cognitivo-resumen" class="nb-host mx-auto w-[90%] max-w-grid py-14">
+        <section id="paseo-cognitivo-resumen" class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <span class="nbp nbp-cursor" style="top:44px;right:6px;width:34px;height:36px" aria-hidden="true"></span>
             <style>
             /* Paseo cognitivo — vista previa compacta, scoped a esta página */
@@ -290,7 +286,7 @@
             <h2 class="mb-2 text-[24px] font-semibold">Paseo cognitivo</h2>
             <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Evaluamos cómo un nuevo comercio configura su tienda y publica su primer producto.</p>
             <p class="pc-task"><b>Tarea evaluada</b><span>Configurar una tienda y publicar el primer producto.</span></p>
-            <p class="pc-illus"><i aria-hidden="true"></i>Escenario ilustrativo basado en el caso de estudio.</p>
+            <p class="pc-illus"><i aria-hidden="true"></i>Escenario ilustrativo basado en el caso de estudio. Los perfiles y las respuestas son hipotéticos: no corresponden a participantes ni a entrevistas reales.</p>
 
             <div class="pc-board">
                 <span class="pc-tape" style="top:-12px;left:7%;rotate:-5deg" aria-hidden="true"></span>
@@ -299,30 +295,30 @@
                     <ul class="pc-profiles" aria-label="Perfiles evaluados">
                         <li class="pc-profile pc-profile--y">
                             <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 22v11c0 2 2 3 3 1l1-9zM34 22v11c0 2-2 3-3 1l-1-9z" fill="#3b2a20"/><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#315CFF"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#f1c9a8"/><circle cx="24" cy="20" r="9" fill="#f1c9a8"/><path d="M14 22c-1-10 5-15 10-15s11 5 10 15c-2-5-5-8-10-8s-8 3-10 8z" fill="#3b2a20"/><circle cx="20.5" cy="21" r="1" fill="#101828"/><circle cx="27.5" cy="21" r="1" fill="#101828"/><path d="M21.5 25q2.5 2 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></span>
-                            <span class="pc-profile__txt"><span class="pc-profile__tag">Usuario 01</span><span class="pc-profile__name">Emprendedora nueva</span></span>
+                            <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 01</span><span class="pc-profile__name">Emprendedora nueva</span></span>
                         </li>
                         <li class="pc-profile pc-profile--p">
                             <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#101828"/><path d="M20 34l4 7 4-7z" fill="#ffffff"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#d9a67f"/><circle cx="24" cy="20" r="9" fill="#d9a67f"/><path d="M15 19c0-8 4-11 9-11s9 3 9 11c-3-3-6-4-9-4s-6 1-9 4z" fill="#1f2937"/><circle cx="20.5" cy="21" r="1" fill="#101828"/><circle cx="27.5" cy="21" r="1" fill="#101828"/><circle cx="20.5" cy="21" r="3.2" stroke="#101828" stroke-width=".9" fill="none"/><circle cx="27.5" cy="21" r="3.2" stroke="#101828" stroke-width=".9" fill="none"/><path d="M21.5 26q2.5 1.8 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></span>
-                            <span class="pc-profile__txt"><span class="pc-profile__tag">Usuario 02</span><span class="pc-profile__name">Administrador de restaurante</span></span>
+                            <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 02</span><span class="pc-profile__name">Administrador de restaurante</span></span>
                         </li>
                         <li class="pc-profile pc-profile--b">
                             <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#FFD34E"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#bf8a62"/><circle cx="24" cy="21" r="9" fill="#bf8a62"/><path d="M15 15h18v-1c3-1 4-6 1-8-1-3-5-3-7-1-2-2-5-2-7 1-3 0-5 5-3 8z" fill="#ffffff" stroke="#101828" stroke-width="1"/><rect x="15" y="14" width="18" height="4" rx="1.5" fill="#ffffff" stroke="#101828" stroke-width="1"/><circle cx="20.5" cy="22" r="1" fill="#101828"/><circle cx="27.5" cy="22" r="1" fill="#101828"/><path d="M21.5 26.5q2.5 2 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></span>
-                            <span class="pc-profile__txt"><span class="pc-profile__tag">Usuario 03</span><span class="pc-profile__name">Operador gastronómico</span></span>
+                            <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 03</span><span class="pc-profile__name">Operador gastronómico</span></span>
                         </li>
                     </ul>
                     <article class="pc-q">
                         <h3 class="pc-q__h"><span class="pc-q__n">P1</span><span>¿Qué harías primero para empezar a vender?</span></h3>
                         <ul class="pc-notes">
                             <li class="pc-note pc-note--y" style="--pin:#315CFF">
-                                <span class="pc-note__who">Usuario 01 · Emprendedora nueva</span>
+                                <span class="pc-note__who">Perfil ilustrativo 01 · Emprendedora nueva</span>
                                 <p>“Buscaría cómo crear mi tienda. ¿Doy mis datos primero?”</p>
                             </li>
                             <li class="pc-note pc-note--p" style="--pin:#101828">
-                                <span class="pc-note__who">Usuario 02 · Administrador de restaurante</span>
+                                <span class="pc-note__who">Perfil ilustrativo 02 · Administrador de restaurante</span>
                                 <p>“Revisaría si puedo copiar la información de otro local.”</p>
                             </li>
                             <li class="pc-note pc-note--b" style="--pin:#FFD34E">
-                                <span class="pc-note__who">Usuario 03 · Operador gastronómico</span>
+                                <span class="pc-note__who">Perfil ilustrativo 03 · Operador gastronómico</span>
                                 <p>“Vería un paso a paso; no sé qué datos son obligatorios.”</p>
                             </li>
                         </ul>
@@ -331,15 +327,15 @@
                         <h3 class="pc-q__h"><span class="pc-q__n">P3</span><span>¿Qué fue lo más difícil al agregar tu primer producto?</span></h3>
                         <ul class="pc-notes">
                             <li class="pc-note pc-note--y" style="--pin:#FFD34E">
-                                <span class="pc-note__who">Usuario 01 · Emprendedora nueva</span>
+                                <span class="pc-note__who">Perfil ilustrativo 01 · Emprendedora nueva</span>
                                 <p>“No sabía qué datos hacían falta: precio, foto, descripción.”</p>
                             </li>
                             <li class="pc-note pc-note--p" style="--pin:#315CFF">
-                                <span class="pc-note__who">Usuario 02 · Administrador de restaurante</span>
+                                <span class="pc-note__who">Perfil ilustrativo 02 · Administrador de restaurante</span>
                                 <p>“Subir fotos y ajustar precios me tomó tiempo.”</p>
                             </li>
                             <li class="pc-note pc-note--b" style="--pin:#101828">
-                                <span class="pc-note__who">Usuario 03 · Operador gastronómico</span>
+                                <span class="pc-note__who">Perfil ilustrativo 03 · Operador gastronómico</span>
                                 <p>“No entendí cómo activar el producto; creí que ya estaba publicado.”</p>
                             </li>
                         </ul>
@@ -363,12 +359,12 @@
         </section>
 
         <!-- ================= DOCUMENTACIÓN DE PRODUCTO · ANÁLISIS UX ================= -->
-        <section id="documentacion-flujo" class="nb-host mx-auto w-[90%] max-w-grid py-14" aria-labelledby="doc-flujo-title">
+        <section id="documentacion-flujo" class="nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="doc-flujo-title">
             <div class="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_300px] lg:items-end">
                 <div>
                     <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#667085]">Documentación de producto · Análisis UX</p>
-                    <h2 id="doc-flujo-title" class="mb-5 max-w-[760px] text-[30px] font-bold leading-[1.1] text-[#101828] sm:text-[44px]">Documentar el <span class="rounded-[8px] bg-[#315CFF]/10 px-2 text-[#315CFF]">recorrido</span> para anticipar fricciones.</h2>
-                    <p class="max-w-[640px] text-[16px] leading-[1.6] text-[#475569] md:text-[18px]">Documenté el proceso desde el registro hasta la primera carta, identificando dependencias y escenarios que necesitaban validación.</p>
+                    <h2 id="doc-flujo-title" class="mb-5 max-w-[760px] text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">Documentar el <span class="rounded-[8px] bg-[#315CFF]/10 px-2 text-[#315CFF]">recorrido</span> para anticipar fricciones.</h2>
+                    <p class="max-w-[640px] text-[16px] leading-[1.6] text-[#475569] md:text-[18px]">Documenté el proceso desde el registro hasta la primera carta, identificando dependencias y escenarios por validar.</p>
                 </div>
                 <div class="border-t-[3px] border-[#315CFF] pt-4 lg:w-[300px]" style="border-top-width:3px">
                     <h3 class="mb-2 text-[18px] font-semibold text-[#101828]">Mi aporte</h3>
@@ -410,7 +406,7 @@
                     <button type="button" id="flujo-close" class="rounded-full border border-[#315CFF] px-4 py-1.5 text-[13px] font-semibold text-[#315CFF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#315CFF]">Cerrar</button>
                 </div>
                 <div style="overflow:auto;max-height:calc(94vh - 62px);padding:16px" tabindex="0">
-                    <img src="../assets/projects/food/flujo-registro-carta.svg" alt="" width="1360" height="620" style="display:block;width:100%;min-width:1000px;height:auto" />
+                    <img src="../assets/projects/food/flujo-registro-carta.svg" alt="" width="1360" height="620" style="display:block;width:100%;height:auto;max-height:calc(94vh - 110px);object-fit:contain" />
                 </div>
             </dialog>
             <script>
@@ -426,7 +422,7 @@
         </section>
 
         <!-- ================= SISTEMA DE DISEÑO ================= -->
-        <section class="nb-host mx-auto w-[90%] max-w-grid py-14">
+        <section class="nb-host mx-auto w-[90%] max-w-grid py-10">
             <span class="nbp nbp-ui" style="bottom:4px;left:2px" aria-hidden="true"></span>
             <div class="grid grid-cols-1 gap-6 lg:grid-cols-[260px_1fr] lg:items-start">
                 <!-- Introducción -->
@@ -435,8 +431,8 @@
                         <span class="h-1.5 w-1.5 rounded-full" style="background:#ff6a00"></span>
                         <span class="text-[10.5px] font-bold uppercase tracking-[0.15em]" style="color:#ff6a00">Sistema de diseño</span>
                     </div>
-                    <h2 class="mb-3 text-[22px] font-bold leading-[1.2] sm:text-[24px]">Una base visual para <span style="color:#ff6a00">las interfaces de este caso.</span></h2>
-                    <p class="mb-4 text-[13px] leading-[1.55] text-[#64748b]">Una base visual compartida para mantener consistencia entre los distintos puntos del ecosistema y facilitar nuevas pantallas.</p>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Una base visual para <span style="color:#ff6a00">las interfaces de este caso.</span></h2>
+                    <p class="mb-4 text-[13px] leading-[1.55] text-[#64748b]">Una base visual clara y consistente.</p>
                     <ul class="space-y-2">
                         <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full" style="background:#ff6a001a"><span class="ic" data-icon="success" style="font-size:11px;color:#ff6a00"></span></span>Componentes reutilizables</li>
                         <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full" style="background:#ff6a001a"><span class="ic" data-icon="success" style="font-size:11px;color:#ff6a00"></span></span>Estilos consistentes</li>
@@ -450,7 +446,6 @@
                         <!-- Colores -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Colores</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Paleta funcional que comunica acción, estado de pedidos y jerarquía.</p>
                             <div class="mb-2.5 grid grid-cols-4 gap-1.5">
                                 <div class="flex flex-col items-center gap-1">
                                     <span class="h-6 w-6 rounded-full" style="background:#ff6a00"></span>
@@ -493,7 +488,6 @@
                         <!-- Tipografía -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Tipografía</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Poppins, para una lectura clara y ágil en cada punto del ecosistema.</p>
                             <div class="mb-2 text-[28px] font-bold leading-none text-[#101828]">Aa</div>
                             <p class="mb-2.5 text-[11px] font-semibold text-[#64748b]">Poppins</p>
                             <div class="space-y-1 border-t border-[#eef1f5] pt-2">
@@ -508,7 +502,6 @@
                         <!-- Componentes -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Componentes</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Elementos reutilizables para mantener consistencia.</p>
                             <div class="space-y-1.5">
                                 <div class="flex items-center justify-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold text-white" style="background:#ff6a00">Botón primario <span class="ic" data-icon="arrow-up-right" style="font-size:10px"></span></div>
                                 <div class="flex items-center justify-center rounded-full border border-[#e4e8ee] px-3 py-1.5 text-[10.5px] font-semibold text-[#101828]">Botón secundario</div>
@@ -522,7 +515,6 @@
                         <!-- Estados operativos -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4 sm:col-span-2">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Estados operativos</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Señales visuales para identificar rápidamente el estado de pedidos y tiendas.</p>
                             <div class="flex flex-wrap gap-2">
                                 <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold" style="background:#16a34a1a;color:#16a34a"><span class="h-1.5 w-1.5 rounded-full" style="background:#16a34a"></span>Entregado</span>
                                 <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold" style="background:#d977061a;color:#d97706"><span class="h-1.5 w-1.5 rounded-full" style="background:#d97706"></span>Pendiente</span>
@@ -534,7 +526,6 @@
                         <!-- Iconografía -->
                         <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
                             <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Iconografía</h3>
-                            <p class="mb-3 text-[10.5px] leading-[1.4] text-[#64748b]">Íconos simples y consistentes para facilitar la comprensión.</p>
                             <div class="flex flex-wrap gap-1.5">
                                 <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="home" style="font-size:13px;color:#101828"></span></span>
                                 <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="delivery" style="font-size:13px;color:#101828"></span></span>
@@ -555,9 +546,9 @@
                     <span class="text-[12.5px] font-bold text-[#101828]">Un sistema visual al servicio de las interfaces del caso.</span>
                 </div>
                 <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
-                <p class="text-[12.5px] leading-[1.4] text-[#64748b]">Componentes, colores y patrones diseñados para mantener consistencia entre las interfaces presentadas en este caso.</p>
             </div>
         </section>
+        </div>
 
 
     <!-- GALERÍA FOODDELIVERY -->
@@ -569,7 +560,7 @@
             GALERÍA DE IMÁGENES
         </span>
 
-        <h2 class="mb-8 text-[32px] font-bold leading-[1.1] text-[#101828] sm:text-[48px]">
+        <h2 class="mb-6 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">
             Del registro a la tienda publicada.
             
         </h2>
@@ -1291,21 +1282,9 @@
     </main>
 
     <!-- ================= NAV PROYECTOS ================= -->
-    <section class="mx-auto mb-4 w-[90%] max-w-grid border-t border-[#e9edf2] pt-10">
-        <div class="flex items-center justify-between gap-4">
-            <a href="../index.html#proyectos" class="group inline-flex items-center gap-3 text-[#64748b] transition-colors hover:text-[#101828]">
-                <span class="transition-transform group-hover:-translate-x-1">←</span>
-                <span class="text-[14px]">Todos los proyectos</span>
-            </a>
-            <a href="satelock.html" class="group inline-flex items-center gap-3 text-[#64748b] transition-colors hover:text-[#101828]">
-                <span class="text-[14px]">Siguiente: <span class="font-semibold text-[#101828]">Satelock</span></span>
-                <span class="transition-transform group-hover:translate-x-1">→</span>
-            </a>
-        </div>
-    </section>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="w-full border-t border-[#e9edf2] bg-card py-20">
+    <footer class="w-full border-t border-[#e9edf2] bg-card py-14">
         <div class="mx-auto flex w-[90%] max-w-grid flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
             <div>
                 <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">
@@ -1319,13 +1298,13 @@
             <div class="text-center md:text-right">
                 <h3 class="mb-6 text-[18px] font-semibold text-[#101828]">¿Trabajamos juntos?</h3>
                 <div class="flex justify-center gap-4 md:justify-end">
-                    <a href="mailto:mezasalaman@gmail.com" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                    <a href="mailto:mezasalaman@gmail.com" aria-label="Enviar email" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
                     </a>
-                    <a href="https://www.linkedin.com/in/jose-carlos-meza-27437b248/" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                    <a href="https://www.linkedin.com/in/jose-carlos-meza-27437b248/" aria-label="LinkedIn (se abre en otra pestaña)" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffffff" class="opacity-90 group-hover:opacity-100"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H17v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H10z"></path></svg>
                     </a>
-                    <a href="#" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                    <a href="about.html" aria-label="Sobre mí" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
                     </a>
                 </div>
@@ -1335,6 +1314,7 @@
 
     <script src="../assets/site.js"></script>
     <script src="../assets/icons.js"></script>
+    <script src="../assets/diagram-modal.js"></script>
 </body>
 
 </html>

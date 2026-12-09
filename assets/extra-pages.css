@@ -1,0 +1,63 @@
+/* Contacto y CV en el estilo azul de cuaderno */
+.dk-sheet{max-width:1000px;margin:0 auto;padding:56px 20px 64px}
+.dk-hd{margin-bottom:40px}
+.dk-label{display:inline-block;font:700 12px/1 'Poppins',sans-serif;letter-spacing:.12em;text-transform:uppercase;background:#FFD84D;border:1.5px solid #101828;border-radius:6px;padding:6px 12px;box-shadow:2px 3px 0 #101828;transform:rotate(-1.5deg);color:#101828}
+.dk-hd h1{font:800 clamp(48px,9vw,104px)/.98 'Poppins',sans-serif;letter-spacing:-.04em;margin:22px 0 14px;color:#315CFF}
+.dk-hd .hand{font:400 clamp(17px,2vw,20px)/1.5 'Poppins',sans-serif;color:#64748b;margin:0;max-width:560px}
+.dk-wa,.dk-endbtn,.dk-copy,.dk-btn2,.dk-vbtn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:12px;font:600 15px 'Poppins',sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.dk-wa,.dk-endbtn{background:#315CFF;color:#fff;border:1.5px solid #101828;box-shadow:3px 4px 0 #101828}
+.dk-wa{margin:0 0 36px;min-height:56px}
+.dk-wa svg{width:22px;height:22px;fill:currentColor}
+.dk-wa:hover,.dk-endbtn:hover{transform:translateY(-2px);box-shadow:5px 7px 0 #101828}
+.dk-copy,.dk-btn2{background:#fff;color:#315CFF;border:1.5px solid #315CFF}
+.dk-copy:hover,.dk-btn2:hover{background:#eef2ff}
+.dk-contact{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:48px;align-items:start}
+.dk-rows{margin:0}
+.dk-rows>div{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:center;border-top:1px solid #e2e8f0;padding:18px 0}
+.dk-rows dt{margin:0;font:600 12px 'Poppins',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#64748b}
+.dk-rows dd{margin:0;font:600 clamp(16px,1.7vw,20px)/1.3 'Poppins',sans-serif;color:#101828;overflow-wrap:anywhere}
+.dk-act{display:flex;align-items:center;gap:14px;justify-self:end}
+.dk-act a{font:600 14px 'Poppins',sans-serif;color:#315CFF;text-decoration:none;white-space:nowrap}
+.dk-act a:hover{text-decoration:underline}
+.dk-act .dk-copy{min-height:44px;padding:0 16px;font-size:14px}
+.dk-note{width:220px;padding:20px;background:#FFE680;border:1.5px solid #101828;box-shadow:3px 4px 0 #101828;transform:rotate(-2deg);font:600 17px/1.35 'Poppins',sans-serif;color:#101828;margin:8px 0 0}
+.dk-cv{display:grid;grid-template-columns:minmax(0,640px) minmax(240px,1fr);gap:56px;align-items:start}
+.dk-pages{position:relative;padding-right:24px;padding-bottom:24px}
+.dk-pg{display:block;width:100%;padding:0;border:1.5px solid #101828;background:#fff;cursor:pointer;box-shadow:4px 5px 0 rgba(16,24,40,.85);transition:transform .3s}
+.dk-pg img{display:block;width:100%;height:auto}
+.dk-pg--1{position:relative;z-index:2;transform:rotate(-.8deg)}
+.dk-pg--2{position:absolute;left:0;top:0;transform:translate(24px,24px) rotate(1.2deg);z-index:1}
+.dk-pg--1:hover{transform:rotate(-.8deg) translateY(-6px)}
+.dk-pg--2:hover{transform:translate(24px,18px) rotate(1.2deg)}
+.dk-side{position:sticky;top:96px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.dk-lang{display:inline-flex;border:1.5px solid #101828;border-radius:10px;overflow:hidden;background:#fff}
+.dk-lang button{min-height:44px;padding:0 20px;border:0;background:transparent;font:600 14px 'Poppins',sans-serif;color:#101828;cursor:pointer}
+.dk-lang button[aria-checked="true"]{background:#315CFF;color:#fff}
+.dk-quick{width:230px;margin-top:12px;padding:20px;background:#FFE680;border:1.5px solid #101828;box-shadow:3px 4px 0 #101828;transform:rotate(-2deg);font:600 15px/1.5 'Poppins',sans-serif;color:#101828}
+.dk-viewer{border:0;padding:0;max-width:none;max-height:none;width:100vw;height:100vh;background:transparent;color:#fff}
+.dk-viewer::backdrop{background:rgba(16,24,40,.85)}
+.dk-viewer-in{position:relative;width:100%;height:100%;display:grid;place-items:center}
+.dk-viewer img{max-width:min(92vw,820px);max-height:90vh;width:auto;height:auto;background:#fff}
+.dk-vbtn{position:absolute;min-width:48px;padding:0 14px;background:#315CFF;color:#fff;border:1.5px solid #fff}
+@media (max-width:860px){.dk-cv{grid-template-columns:1fr}.dk-side{position:static}}
+@media (max-width:760px){.dk-contact{grid-template-columns:1fr}.dk-rows>div{grid-template-columns:1fr;gap:6px}.dk-act{justify-self:start}}
+.dk-vprev{left:24px;top:50%}.dk-vnext{right:24px;top:50%}.dk-vclose{right:24px;top:24px}
+
+/* Sobre mí · trayectoria */
+.about-roles{list-style:none;margin:0 0 16px;padding:0;border-top:2px solid #101828}
+.about-roles li{display:flex;flex-wrap:wrap;gap:4px 18px;padding:12px 0;border-bottom:1px solid #e2e8f0}
+.about-roles b{flex:0 0 240px;font-size:15px;color:#101828}
+.about-roles span{flex:1 1 280px;font-size:14.5px;color:#475569}
+.about-more{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:#315CFF;text-decoration:none;border-bottom:2px solid #FFD84D}
+.about-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:24px}
+.about-cols h3{font-size:16px;font-weight:600;margin:0 0 6px;color:#101828}
+.about-cols p{margin:0;font-size:15px;line-height:1.6;color:#475569}
+
+/* Contacto: ilustración a la derecha del encabezado */
+.dk-hd{position:relative}
+.dk-ill{display:none}
+@media (min-width:900px){
+  .dk-hd .dk-ill{display:block;position:absolute;right:0;bottom:-6px;width:min(400px,42%);height:auto;pointer-events:none;animation:dkIllBob 7s ease-in-out infinite}
+}
+@keyframes dkIllBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.dk-hd .dk-ill{animation:none}}
