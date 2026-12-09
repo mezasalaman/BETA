@@ -393,7 +393,7 @@ body.nb footer::before {
 
 /* ---------- Responsive / accesibilidad ---------- */
 @media (max-width: 767px) {
-    body.nb-home #proyectos .grid { gap: 32px; }
+    body.nb-home #proyectos .grid { gap: 48px; }
     body.nb-home #proyectos a.group { box-shadow: 4px 4px 0 var(--c); }
     body.nb [class*="shadow-showcase"] { box-shadow: 4px 4px 0 var(--nb-accent) !important; }
     body.nb-home .hero-illus { max-width: 270px; margin-bottom: 52px; }
@@ -472,7 +472,7 @@ main:focus { outline: none; }
 .pj-wrap > a.group { z-index: 1; }
 .pj-paper { display: none; }
 @media (hover: hover) and (pointer: fine) and (min-width: 768px) {
-    body.nb-home #proyectos .grid { row-gap: 36px; margin-top: 24px; }
+    body.nb-home #proyectos .grid { row-gap: 72px; margin-top: 64px; }
     .pj-wrap > a.group {
         transition: translate .4s cubic-bezier(.22,.8,.26,1), rotate .4s cubic-bezier(.22,.8,.26,1), box-shadow .4s ease;
     }
