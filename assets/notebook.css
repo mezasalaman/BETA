@@ -483,7 +483,7 @@ main:focus { outline: none; }
         box-shadow: 8px 8px 0 var(--c), 0 22px 34px rgba(16,24,40,.14);
     }
     .pj-paper {
-        display: block; position: absolute; z-index: 0; pointer-events: none;
+        display: block; position: absolute; z-index: 8; pointer-events: none;
         left: 8%; top: 0; width: 84%; height: 112px;
         padding: 16px 20px 0 52px;
         background: #ffffff; border: 1px solid rgba(23,23,23,.1); border-radius: 8px;
@@ -492,7 +492,7 @@ main:focus { outline: none; }
         transition: transform .45s cubic-bezier(.22,.8,.26,1), opacity .2s ease .05s;
     }
     .pj-wrap:hover > .pj-paper, .pj-wrap:focus-within > .pj-paper {
-        transform: translateY(-82px) rotate(var(--paper-tilt)); opacity: 1;
+        transform: translateY(-96px) rotate(var(--paper-tilt)); opacity: 1;
         transition: transform .45s cubic-bezier(.22,.8,.26,1), opacity .15s ease;
     }
     .pj-wrap { position: relative; }
@@ -504,7 +504,7 @@ main:focus { outline: none; }
 }
 @media (prefers-reduced-motion: reduce) {
     .pj-wrap:hover > a.group, .pj-wrap:focus-within > a.group { rotate: none; }
-    .pj-wrap:hover > .pj-paper, .pj-wrap:focus-within > .pj-paper { transform: translateY(-82px); }
+    .pj-wrap:hover > .pj-paper, .pj-wrap:focus-within > .pj-paper { transform: translateY(-96px); }
 }
 
 /* ---------- Hero centrado (editorial) ----------
