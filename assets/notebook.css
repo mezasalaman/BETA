@@ -703,3 +703,13 @@ body.nb-home main > section:nth-child(2) { padding-top: 64px; }
 /* Personaje del hero: un poco más grande en web y responsive */
 .hero-c .hc-char { width: clamp(240px, min(66vw, 38vh * 3.26), 340px); }
 @media (min-width: 640px) { .hero-c .hc-char { width: clamp(280px, min(36vw, 38vh * 3.26), 430px); } }
+
+/* Header un poco más compacto (escritorio/tablet) */
+@media (min-width: 768px) {
+    body.nb nav > div > div:first-child { padding-top: 15px; padding-bottom: 15px; }
+    body.nb nav > div > div:first-child > a:first-child > span:first-child { width: 30px; height: 30px; border-radius: 9px; }
+    body.nb nav > div > div:first-child > a:first-child > span:first-child svg { width: 17px; height: 17px; }
+    body.nb nav > div > div:first-child > a:first-child > span:last-child { font-size: 16px; }
+    body.nb nav ul a { font-size: 14px; }
+    body.nb nav ul { gap: 34px; }
+}
