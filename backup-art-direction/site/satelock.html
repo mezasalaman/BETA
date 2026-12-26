@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satelock | Seguridad &amp; Logística</title>
+    <link rel="canonical" href="https://mezasalaman.github.io/BETA/pages/satelock.html" />
+    <meta name="description" content="Satelock — Rediseño del monitoreo de flotas: menos navegación y menor tiempo de reacción ante incidencias." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23315CFF'/%3E%3Cpath d='m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Satelock | Seguridad &amp; Logística" />
+    <meta property="og:description" content="Satelock — Rediseño del monitoreo de flotas: menos navegación y menor tiempo de reacción ante incidencias." />
+    <meta property="og:image" content="../assets/projects/satelock/dashboard-window.webp" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+
+        <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/tw-config.js"></script>
+    <link rel="stylesheet" href="../assets/portfolio.css" />
+    <link rel="stylesheet" href="../assets/notebook.css" />
+    <script defer src="../assets/analytics.js"></script>
+</head>
+
+<body class="nb nb-ov nb-satelock bg-ink font-sans text-[#101828] antialiased">
+    <a href="#main" class="skip-link">Saltar al contenido</a>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="sticky top-0 z-[9999] w-full bg-ink">
+        <div class="mx-auto max-w-[1150px] px-5">
+            <div class="flex w-full items-center justify-between border-b border-hairline py-6">
+                <a href="../index.html" class="flex items-center gap-3">
+                    <span class="flex h-[34px] w-[34px] items-center justify-center rounded-[10px] bg-primary text-[#ffffff]"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path></svg></span>
+                    <span class="text-[18px] font-bold text-[#101828]">Carlos Meza</span>
+                </a>
+                <ul class="hidden items-center gap-10 md:flex">
+                    <li class="dropdown-trigger relative py-2.5">
+                        <a href="../index.html#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
+                    </li>
+                    <li><a href="about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
+                </ul>
+                <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
+                    <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
+                <a href="../index.html#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
+                <a href="about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main" tabindex="-1">
+        <!-- ================= HERO ================= -->
+        <header class="mx-auto flex w-[90%] max-w-grid flex-col items-center pt-10 text-center">
+            <div class="project-badge mb-12">
+                <span class="project-badge__dot"></span>
+                <span class="project-badge__label">SEMI SENIOR PRODUCT DESIGNER · STORYTELLING</span>
+            </div>
+
+            <h1 class="title-massive mb-9 font-extrabold uppercase text-[#101828]">
+                Satelock
+                <span class="mt-2 block text-royal">Monitoreo de flotas</span>
+            </h1>
+
+            <p class="mx-auto mb-12 max-w-[700px] text-[16px] leading-[1.6] text-[#475569] md:text-[18px]">
+                Rediseñé el monitoreo de flotas para que el operador identifique qué requiere atención
+                y actúe con menos navegación. <strong class="font-semibold text-[#101828]">−25% en tiempo de reacción.</strong>
+            </p>
+
+            <a href="satelock-case.html" aria-label="Ver caso de estudio: Satelock" class="cta-explore reveal">
+                Ver caso de estudio
+                <span class="ic cta-explore-arrow" data-icon="arrow-right" style="font-size:20px"></span>
+            <span class="nbp nbp-arrow" style="right:calc(100% + 26px);top:50%;margin-top:-20px" aria-hidden="true"></span><span class="nbp nbp-shapes" style="left:calc(100% + 26px);top:50%;margin-top:-22px" aria-hidden="true"></span></a>
+
+            <div class="flex w-full max-w-[1100px] justify-center px-0 pb-20 pt-10 b reveal-img">
+                <img fetchpriority="high" width="1707" height="921" src="../assets/projects/satelock-hero.jpg" alt="Satelock — dashboard de monitoreo de entregas en tiempo real" class="block h-auto max-h-[70vh] w-full object-contain" />
+            </div>
+        </header>
+
+        <!-- ================= PROBLEMA Y SOLUCIÓN ================= -->
+        <section id="problema-solucion" class="ps nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="problema-solucion-title">
+            <div class="ps-head">
+                <div>
+                    <p class="ps-eyebrow">Problema y solución</p>
+                    <h2 id="problema-solucion-title" class="ps-title">De la alerta a la acción.</h2>
+                </div>
+            </div>
+            <div class="ps-grid">
+                <article class="ps-col">
+                    <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>01 / El problema</p>
+                    <h3>Operación saturada, decisiones lentas.</h3>
+                    <p>La información crítica estaba dispersa entre vistas y evaluar una incidencia exigía demasiado esfuerzo.</p>
+                    <div class="ps-foot"><div class="ps-metric"><b>&gt;15 min</b><span>Tiempo promedio hasta la primera acción ante una incidencia (línea base)</span></div></div>
+                </article>
+                <article class="ps-col">
+                    <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg>02 / La solución</p>
+                    <h3>Información priorizada, acción rápida.</h3>
+                    <p>Estado de activos, alertas y acciones críticas en un mismo flujo, sin cambiar de vista.</p>
+                    <div class="ps-foot"><div class="ps-metric"><b>−25%</b><span>Tiempo de reacción ante alertas · de 15 a 11,25 min</span></div><p class="ps-note">Resultado documentado en el caso. El modelo económico asociado es una estimación.</p></div>
+                </article>
+            </div>
+            <ul class="ps-biz"><li><strong>Desafío</strong>Reducir el esfuerzo y el tiempo de respuesta operativo.</li><li><strong>Evidencia</strong>48h+ de shadowing · 50+ usuarios evaluados</li></ul>
+        </section>
+
+        <!-- ================= ECOSISTEMA DE PRODUCTO ================= -->
+        <div class="ov-content">
+<section class="nb-host mx-auto w-[90%] max-w-grid py-10">
+            <span class="nbp nbp-chart" style="top:246px;left:2px;width:64px;height:46px" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 gap-6 lg:grid-cols-[26%_1fr] lg:items-start">
+                <!-- Intro -->
+                <div>
+                    <div class="mb-3 flex items-center gap-2">
+                        <span class="h-1.5 w-1.5 rounded-full bg-electric"></span>
+                        <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-electric">Ecosistema de producto</span>
+                    </div>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">De la ruta<br /><span class="text-electric">a la operación.</span></h2>
+                    <p class="text-[13.5px] leading-[1.55] text-[#64748b]">Conductor, plataforma y dispositivo: cada solicitud se valida antes de ejecutarse.</p>
+                </div>
+
+                <!-- 3 cards + flechas -->
+                <div class="flex flex-col gap-3 lg:flex-row lg:items-stretch">
+                    <!-- Conductor -->
+                    <div class="flex-1 rounded-[18px] border border-[#fbbf24]/25 bg-[#fffbeb] p-4">
+                        <div class="mb-3 flex items-center justify-between">
+                            <span class="text-[15px] font-bold text-[#d97706]">01</span>
+                            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white"><span class="ic" data-icon="profile" style="font-size:16px;color:#d97706"></span></span>
+                        </div>
+                        <h3 class="mb-1.5 text-[14.5px] font-bold text-[#101828]">Conductor</h3>
+                        <p class="mb-3 text-[11.5px] leading-[1.4] text-[#64748b]">Solicitud desde la app.</p>
+                        <div class="mb-2.5 border-t border-[#fbbf24]/20"></div>
+                        <ul class="space-y-1.5">
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#d97706"></span>Solicita apertura de candado</li>
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#d97706"></span>Comparte su ubicación</li>
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#d97706"></span>Recibe notificaciones de estado</li>
+                        </ul>
+                    </div>
+
+                    <span class="hidden flex-shrink-0 items-center px-1 text-[16px] font-semibold text-[#c3cbd8] lg:flex">→</span>
+
+                    <!-- Satelock -->
+                    <div class="flex-1 rounded-[18px] border border-electric/20 bg-electric/5 p-4">
+                        <div class="mb-3 flex items-center justify-between">
+                            <span class="text-[15px] font-bold text-electric">02</span>
+                            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white"><span class="ic" data-icon="dashboard" style="font-size:16px;color:#315CFF"></span></span>
+                        </div>
+                        <h3 class="mb-1.5 text-[14.5px] font-bold text-[#101828]">Satelock</h3>
+                        <p class="mb-3 text-[11.5px] leading-[1.4] text-[#64748b]">Validación y control.</p>
+                        <div class="mb-2.5 border-t border-electric/15"></div>
+                        <ul class="space-y-1.5">
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#315CFF"></span>Valida la solicitud</li>
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#315CFF"></span>Aplica reglas de seguridad</li>
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#315CFF"></span>Ejecuta la acción en el dispositivo</li>
+                        </ul>
+                    </div>
+
+                    <span class="hidden flex-shrink-0 items-center px-1 text-[16px] font-semibold text-[#c3cbd8] lg:flex">→</span>
+
+                    <!-- Apertura de candado -->
+                    <div class="flex-1 rounded-[18px] border border-[#16a34a]/20 bg-[#16a34a]/[0.05] p-4">
+                        <div class="mb-3 flex items-center justify-between">
+                            <span class="text-[15px] font-bold text-[#16a34a]">03</span>
+                            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white"><span class="ic" data-icon="satelock" style="font-size:16px;color:#16a34a"></span></span>
+                        </div>
+                        <h3 class="mb-1.5 text-[14.5px] font-bold text-[#101828]">Apertura de candado</h3>
+                        <p class="mb-3 text-[11.5px] leading-[1.4] text-[#64748b]">Ejecución en el dispositivo.</p>
+                        <div class="mb-2.5 border-t border-[#16a34a]/15"></div>
+                        <ul class="space-y-1.5">
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#16a34a"></span>Recibe la instrucción</li>
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#16a34a"></span>Desbloquea el candado</li>
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#16a34a"></span>Confirma la apertura</li>
+                            <li class="flex items-center gap-1.5 text-[11px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:12px;color:#16a34a"></span>Envía su estado</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra inferior -->
+            <div class="mt-5 flex flex-col gap-3 rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] px-6 py-4 sm:flex-row sm:items-center sm:gap-6">
+                <div class="flex flex-shrink-0 items-center gap-3">
+                    <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric/10"><span class="ic" data-icon="process" style="font-size:15px;color:#315CFF"></span></span>
+                    <div class="flex flex-wrap items-center gap-2 text-[12.5px] font-bold text-[#101828]">
+                        <span>Conductor</span><span class="text-[#c3cbd8]">→</span>
+                        <span>Satelock</span><span class="text-[#c3cbd8]">→</span>
+                        <span>Apertura de candado</span>
+                    </div>
+                </div>
+                <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
+            </div>
+        </section>
+
+        <!-- ================= PASEO COGNITIVO ================= -->
+        <section id="paseo-cognitivo-resumen" class="nb-host mx-auto w-[90%] max-w-grid py-10">
+            <span class="nbp nbp-cursor" style="top:44px;right:6px;width:34px;height:36px" aria-hidden="true"></span>
+            <style>
+            /* Paseo cognitivo — vista previa compacta, scoped a esta página */
+            .pc-task { position: relative; display: inline-flex; align-items: baseline; gap: 8px; max-width: 100%; margin-bottom: 10px; padding: 9px 14px 9px 16px; background: #fffdf0; border: 1px solid rgba(23,23,23,.14); border-left: 3px solid #FFD34E; border-radius: 6px; box-shadow: 2px 3px 0 rgba(23,23,23,.1); rotate: -.4deg; }
+            .pc-task b { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #315CFF; white-space: nowrap; }
+            .pc-task span { font-size: 13px; font-weight: 500; color: #101828; }
+            .pc-illus { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #94a3b8; }
+            .pc-illus i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #FFD34E; border: 1px solid #101828; }
+            .pc-board { position: relative; margin-top: 34px; border: 1px solid #e4e8ee; border-radius: 20px; background: rgba(255,255,255,.5); }
+            .pc-tape { position: absolute; z-index: 6; width: 84px; height: 24px; background: rgba(255,211,78,.82); border-left: 1px dashed rgba(23,23,23,.18); border-right: 1px dashed rgba(23,23,23,.18); pointer-events: none; }
+            .pc-tape--blue { background: rgba(49,92,255,.5); }
+            .pc-clip { position: absolute; z-index: 7; filter: drop-shadow(0 1px 1px rgba(16,24,40,.25)); pointer-events: none; }
+            .pc-grid { display: grid; grid-template-columns: minmax(0,1fr); }
+            .pc-profiles, .pc-notes { list-style: none; margin: 0; padding: 0; }
+            .pc-profiles { display: grid; grid-template-columns: minmax(0,1fr); gap: 10px; }
+            .pc-profile { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid rgba(23,23,23,.14); border-radius: 12px; box-shadow: 2px 3px 0 rgba(23,23,23,.1); }
+            .pc-profile--y { background: #fff6c9; rotate: -1deg; } .pc-profile--p { background: #ffe1ec; rotate: .8deg; } .pc-profile--b { background: #d9eeff; rotate: -.6deg; }
+            .pc-avatar { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1px solid rgba(23,23,23,.14); overflow: hidden; }
+            .pc-avatar svg { display: block; width: 100%; height: 100%; }
+            .pc-profile__txt { display: flex; flex-direction: column; min-width: 0; }
+            .pc-profile__tag { font-size: 9.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #315CFF; }
+            .pc-profile__name { font-size: 12.5px; font-weight: 600; line-height: 1.25; color: #101828; }
+            .pc-q { min-width: 0; }
+            .pc-q__h { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 14px; font-size: 12.5px; font-weight: 600; line-height: 1.35; color: #101828; }
+            .pc-q__n { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 22px; padding: 0 6px; border-radius: 999px; background: #315CFF; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .04em; }
+            .pc-notes { display: grid; }
+            .pc-note { position: relative; min-width: 0; color: #1f2937; border-radius: 3px 3px 12px 3px; box-shadow: 0 7px 10px -5px rgba(16,24,40,.28), 0 1px 0 rgba(255,255,255,.5) inset; rotate: var(--r, -1deg); transition: rotate .25s cubic-bezier(.2,.7,.2,1), translate .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease; }
+            .pc-note--y { background: #ffe680; } .pc-note--p { background: #ffc8dc; } .pc-note--b { background: #bde3ff; }
+            .pc-note::before { content: ""; position: absolute; top: 6px; left: 50%; width: 11px; height: 11px; margin-left: -5px; border-radius: 50%; background: var(--pin, #315CFF); box-shadow: inset -2px -2px 0 rgba(0,0,0,.2), 1px 2px 2px rgba(16,24,40,.35); }
+            .pc-note p { margin: 0; font-family: "Caveat", "Segoe Script", cursive; font-weight: 700; line-height: 1.18; }
+            .pc-note__who { display: block; margin-bottom: 6px; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(16,24,40,.6); }
+            .pc-notes > li:nth-child(1) { --r: -1.3deg; } .pc-notes > li:nth-child(2) { --r: 1deg; } .pc-notes > li:nth-child(3) { --r: -.7deg; }
+            .pc-q:nth-of-type(even) .pc-notes > li:nth-child(1) { --r: 1.1deg; } .pc-q:nth-of-type(even) .pc-notes > li:nth-child(2) { --r: -1.2deg; } .pc-q:nth-of-type(even) .pc-notes > li:nth-child(3) { --r: .8deg; }
+            @media (hover: hover) and (pointer: fine) {
+                .pc-note:hover { rotate: calc(var(--r, -1deg) * .3); translate: 0 -4px; box-shadow: 0 13px 16px -8px rgba(16,24,40,.34), 0 1px 0 rgba(255,255,255,.5) inset; z-index: 3; }
+            }
+            @media (prefers-reduced-motion: reduce) { .pc-note { transition: none; } .pc-note:hover { translate: none; } }
+            .pc-board { padding: 34px 20px 22px; }
+            .pc-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -4px; padding: 6px 4px 10px; }
+            .pc-scroll:focus-visible { outline: 2px solid #315CFF; outline-offset: 2px; border-radius: 8px; }
+            .pc-grid { min-width: 860px; grid-template-columns: 148px repeat(4, minmax(0,1fr)); grid-template-rows: auto repeat(3, auto); gap: 14px 26px; }
+            .pc-profiles { grid-column: 1; grid-row: 2 / 5; grid-template-columns: minmax(0,1fr); grid-template-rows: subgrid; gap: 14px; }
+            .pc-profile { flex-direction: column; align-items: flex-start; justify-content: center; padding: 10px 12px; }
+            .pc-avatar { width: 40px; height: 40px; }
+            .pc-profile__name { font-size: 12px; }
+            .pc-q { grid-row: 1 / 5; display: grid; grid-template-rows: subgrid; row-gap: 14px; }
+            .pc-q:nth-of-type(1) { grid-column: 2; } .pc-q:nth-of-type(2) { grid-column: 3; } .pc-q:nth-of-type(3) { grid-column: 4; } .pc-q:nth-of-type(4) { grid-column: 5; }
+            .pc-q__h { margin: 0; font-size: 12.5px; }
+            .pc-notes { grid-row: 2 / 5; grid-template-rows: subgrid; gap: 14px; }
+            .pc-note { display: flex; flex-direction: column; justify-content: center; padding: 20px 12px 12px; }
+            .pc-note__who { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+            .pc-note p { font-size: 17px; }
+            .pc-q:nth-of-type(-n+3) .pc-note::after { content: ""; position: absolute; right: -24px; top: 50%; width: 26px; height: 12px; margin-top: -6px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 12' fill='none' stroke='%23315CFF' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 7 C6 4 12 8 20 6 M15 2 L20.5 6 L15.5 10'/%3E%3C/svg%3E") no-repeat center / contain; }
+            .pc-hint { display: none; margin: 4px 0 0; font-size: 11.5px; color: #94a3b8; }
+            .pc-mini { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 22px; padding: 14px 18px 14px 50px; background: #fff; border: 1px solid #e4e8ee; border-radius: 12px; box-shadow: 0 10px 20px -12px rgba(16,24,40,.25); rotate: -.3deg; }
+            .pc-mini b { font-size: 10px; letter-spacing: .15em; text-transform: uppercase; color: #315CFF; margin-right: 4px; }
+            .pc-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; background: rgba(49,92,255,.08); border: 1px solid rgba(49,92,255,.2); font-size: 11.5px; font-weight: 600; color: #101828; }
+            .pc-chip i { font-style: normal; font-size: 10px; font-weight: 700; color: #315CFF; }
+            .pc-cta { display: flex; justify-content: flex-end; margin-top: 22px; }
+            .pc-tag { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; padding: 7px 14px; background: #fff; border: 1.5px solid #315CFF; border-radius: 8px; color: #315CFF; font-size: 12.5px; font-weight: 600; line-height: 1.3; text-decoration: none; box-shadow: 2px 3px 0 rgba(49,92,255,.28); rotate: -1deg; transition: background-color .2s ease, color .2s ease, translate .25s cubic-bezier(.2,.7,.2,1), rotate .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease; }
+            .pc-tag:hover, .pc-tag:focus-visible { background: #315CFF; color: #fff; translate: 0 -2px; rotate: 1deg; box-shadow: 3px 5px 0 rgba(49,92,255,.3); }
+            @media (prefers-reduced-motion: reduce) { .pc-tag { transition: none; } .pc-tag:hover, .pc-tag:focus-visible { translate: none; } }
+            @media (max-width: 959.98px) { .pc-hint { display: block; } .pc-board { padding: 32px 14px 18px; } .pc-mini { padding-left: 18px; } .pc-mini .pc-clip { display: none; } }
+        </style>
+            <span class="mb-2 block text-[10.5px] font-bold uppercase tracking-[0.15em] text-electric">Satelock</span>
+            <div class="mb-4">
+                <h2 class="mb-3 text-[24px] font-bold text-[#101828] sm:text-[30px]">Paseo cognitivo</h2>
+                <div class="h-1 w-16 rounded bg-electric"></div>
+            </div>
+            <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Evaluamos cómo distintos perfiles detectan una alerta, ven dónde está el vehículo y deciden qué hacer.</p>
+            <p class="pc-task"><b>Tarea evaluada</b><span>Identificar un vehículo con alerta, revisar su ubicación y recorrido, y decidir qué acción tomar.</span></p>
+            <p class="pc-illus"><i aria-hidden="true"></i>Escenario ilustrativo basado en el caso de estudio. Los perfiles y las respuestas son hipotéticos: no corresponden a participantes ni a entrevistas reales.</p>
+
+            <div class="pc-board">
+                <span class="pc-tape" style="top:-12px;left:7%;rotate:-5deg" aria-hidden="true"></span>
+                <span class="pc-tape pc-tape--blue" style="top:-11px;right:9%;rotate:4deg" aria-hidden="true"></span>
+                <div class="pc-scroll" role="region" aria-label="Mural del paseo cognitivo (desplazable)" tabindex="0">
+                    <div class="pc-grid">
+                        <ul class="pc-profiles" aria-label="Perfiles evaluados">
+                            <li class="pc-profile pc-profile--y">
+                                <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 22v11c0 2 2 3 3 1l1-9zM34 22v11c0 2-2 3-3 1l-1-9z" fill="#3b2a20"/><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#315CFF"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#f1c9a8"/><circle cx="24" cy="20" r="9" fill="#f1c9a8"/><path d="M14 22c-1-10 5-15 10-15s11 5 10 15c-2-5-5-8-10-8s-8 3-10 8z" fill="#3b2a20"/><circle cx="20.5" cy="21" r="1" fill="#101828"/><circle cx="27.5" cy="21" r="1" fill="#101828"/><path d="M21.5 25q2.5 2 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/><path d="M13.5 21a10.5 10.5 0 0 1 21 0" stroke="#101828" stroke-width="1.6" fill="none"/><rect x="11.5" y="20" width="4" height="7" rx="1.8" fill="#101828"/><rect x="32.5" y="20" width="4" height="7" rx="1.8" fill="#101828"/><path d="M14 27q1 6 7 7" stroke="#101828" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg></span>
+                                <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 01</span><span class="pc-profile__name">Operador de monitoreo</span></span>
+                            </li>
+                            <li class="pc-profile pc-profile--p">
+                                <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#101828"/><path d="M20 34l4 7 4-7z" fill="#ffffff"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#d9a67f"/><circle cx="24" cy="20" r="9" fill="#d9a67f"/><path d="M15 19c0-8 4-11 9-11s9 3 9 11c-3-3-6-4-9-4s-6 1-9 4z" fill="#1f2937"/><circle cx="20.5" cy="21" r="1" fill="#101828"/><circle cx="27.5" cy="21" r="1" fill="#101828"/><circle cx="20.5" cy="21" r="3.2" stroke="#101828" stroke-width=".9" fill="none"/><circle cx="27.5" cy="21" r="3.2" stroke="#101828" stroke-width=".9" fill="none"/><path d="M21.5 26q2.5 1.8 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></span>
+                                <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 02</span><span class="pc-profile__name">Coordinador logístico</span></span>
+                            </li>
+                            <li class="pc-profile pc-profile--b">
+                                <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#315CFF"/><circle cx="31" cy="40" r="2.4" fill="#FFD34E" stroke="#101828" stroke-width=".8"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#bf8a62"/><circle cx="24" cy="21" r="9" fill="#bf8a62"/><path d="M14 19c0-8 4-11 10-11s10 3 10 11z" fill="#101828"/><rect x="12.5" y="18" width="23" height="3.4" rx="1.7" fill="#101828"/><circle cx="24" cy="13.5" r="2" fill="#FFD34E"/><circle cx="20.5" cy="23" r="1" fill="#101828"/><circle cx="27.5" cy="23" r="1" fill="#101828"/><path d="M21.5 27q2.5 1.8 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></span>
+                                <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 03</span><span class="pc-profile__name">Supervisor de seguridad</span></span>
+                            </li>
+                        </ul>
+                        <article class="pc-q">
+                            <h3 class="pc-q__h"><span class="pc-q__n">P1</span><span>¿Dónde buscarías un vehículo que necesita atención?</span></h3>
+                            <ul class="pc-notes">
+                                <li class="pc-note pc-note--y" style="--pin:#315CFF">
+                                    <span class="pc-note__who">Perfil ilustrativo 01 · Operador de monitoreo</span>
+                                    <p>“Buscaría por placa o en la lista de unidades.”</p>
+                                </li>
+                                <li class="pc-note pc-note--p" style="--pin:#101828">
+                                    <span class="pc-note__who">Perfil ilustrativo 02 · Coordinador logístico</span>
+                                    <p>“Revisaría qué unidades tienen retrasos o incidencias.”</p>
+                                </li>
+                                <li class="pc-note pc-note--b" style="--pin:#FFD34E">
+                                    <span class="pc-note__who">Perfil ilustrativo 03 · Supervisor de seguridad</span>
+                                    <p>“Buscaría unidades con eventos de riesgo.”</p>
+                                </li>
+                            </ul>
+                        </article>
+                        <article class="pc-q">
+                            <h3 class="pc-q__h"><span class="pc-q__n">P2</span><span>¿Cómo sabrías si requiere acción inmediata?</span></h3>
+                            <ul class="pc-notes">
+                                <li class="pc-note pc-note--y" style="--pin:#101828">
+                                    <span class="pc-note__who">Perfil ilustrativo 01 · Operador de monitoreo</span>
+                                    <p>“Distinguir alertas urgentes de las informativas.”</p>
+                                </li>
+                                <li class="pc-note pc-note--p" style="--pin:#FFD34E">
+                                    <span class="pc-note__who">Perfil ilustrativo 02 · Coordinador logístico</span>
+                                    <p>“Compararía el estado con la ruta programada.”</p>
+                                </li>
+                                <li class="pc-note pc-note--b" style="--pin:#315CFF">
+                                    <span class="pc-note__who">Perfil ilustrativo 03 · Supervisor de seguridad</span>
+                                    <p>“Entender la gravedad antes de decidir.”</p>
+                                </li>
+                            </ul>
+                        </article>
+                        <article class="pc-q">
+                            <h3 class="pc-q__h"><span class="pc-q__n">P3</span><span>¿Cómo revisarías qué ocurrió con su ubicación y recorrido?</span></h3>
+                            <ul class="pc-notes">
+                                <li class="pc-note pc-note--y" style="--pin:#FFD34E">
+                                    <span class="pc-note__who">Perfil ilustrativo 01 · Operador de monitoreo</span>
+                                    <p>“Abriría el mapa para ver dónde está y su recorrido.”</p>
+                                </li>
+                                <li class="pc-note pc-note--p" style="--pin:#315CFF">
+                                    <span class="pc-note__who">Perfil ilustrativo 02 · Coordinador logístico</span>
+                                    <p>“Ver el historial sin perder el contexto de la operación.”</p>
+                                </li>
+                                <li class="pc-note pc-note--b" style="--pin:#101828">
+                                    <span class="pc-note__who">Perfil ilustrativo 03 · Supervisor de seguridad</span>
+                                    <p>“Revisaría ubicación, hora del evento y movimientos previos.”</p>
+                                </li>
+                            </ul>
+                        </article>
+                        <article class="pc-q">
+                            <h3 class="pc-q__h"><span class="pc-q__n">P4</span><span>¿Qué necesitas para decidir cómo actuar?</span></h3>
+                            <ul class="pc-notes">
+                                <li class="pc-note pc-note--y" style="--pin:#315CFF">
+                                    <span class="pc-note__who">Perfil ilustrativo 01 · Operador de monitoreo</span>
+                                    <p>“Saber la última actualización y qué hacer con la alerta.”</p>
+                                </li>
+                                <li class="pc-note pc-note--p" style="--pin:#101828">
+                                    <span class="pc-note__who">Perfil ilustrativo 02 · Coordinador logístico</span>
+                                    <p>“Saber qué vehículos atender primero.”</p>
+                                </li>
+                                <li class="pc-note pc-note--b" style="--pin:#FFD34E">
+                                    <span class="pc-note__who">Perfil ilustrativo 03 · Supervisor de seguridad</span>
+                                    <p>“Tener información suficiente para decidir si escalar.”</p>
+                                </li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+                <p class="pc-hint">Desliza para ver todas las preguntas →</p>
+                <div class="pc-mini">
+                    <svg class="pc-clip" style="left:18px;top:-14px" viewBox="0 0 20 52" width="15" height="39" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#7b8494" stroke-width="2"/><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#e5e7eb" stroke-width=".7" transform="translate(-.5 0)"/></svg>
+                    <b>Hallazgos</b>
+                    <span class="pc-chip"><i>01</i>Dificultad para priorizar alertas</span>
+                    <span class="pc-chip"><i>02</i>Información fragmentada</span>
+                    <span class="pc-chip"><i>03</i>Incertidumbre al decidir</span>
+                </div>
+            </div>
+
+            <div class="pc-cta">
+                <a href="satelock-case.html#paseo-cognitivo" class="pc-tag">
+                    Explorar paseo cognitivo completo
+                    <span class="ic" data-icon="arrow-up-right" style="font-size:13px" aria-hidden="true"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ================= DOCUMENTACIÓN DE PRODUCTO · ANÁLISIS OPERATIVO ================= -->
+        <section id="documentacion-proceso" class="nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="doc-proceso-title">
+            <div class="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_300px] lg:items-end">
+                <div>
+                    <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#667085]">Documentación de producto · Análisis operativo</p>
+                    <h2 id="doc-proceso-title" class="mb-5 max-w-[760px] text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">Del monitoreo a una <span class="rounded-[8px] bg-[#315CFF]/10 px-2 text-[#315CFF]">decisión</span> con contexto.</h2>
+                    <p class="max-w-[680px] text-[16px] leading-[1.6] text-[#475569] md:text-[18px]">Organicé el recorrido de atención de una incidencia para identificar qué información necesita el operador.</p>
+                </div>
+                <div class="border-t-[3px] border-[#315CFF] pt-4 lg:w-[300px]" style="border-top-width:3px">
+                    <h3 class="mb-2 text-[18px] font-semibold text-[#101828]">Mi aporte</h3>
+                    <p class="text-[14px] leading-[1.6] text-[#667085]">Análisis del proceso · Dependencias de información · Escenarios alternativos</p>
+                </div>
+            </div>
+
+            <div class="mt-10 rounded-[12px] border border-[#e4e9f2] bg-[#fbfcfe] p-4 sm:p-6">
+                <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+                    <h3 class="text-[20px] font-semibold text-[#101828]">Proceso de atención de incidencias</h3>
+                    <button type="button" id="proceso-open" class="inline-flex items-center gap-2 rounded-full border border-[#315CFF] bg-white px-4 py-2 text-[13px] font-semibold text-[#315CFF] transition hover:bg-[#315CFF]/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#315CFF]" aria-haspopup="dialog">
+                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7M10 21H3v-7M21 3l-8 8M3 21l8-8"/></svg>
+                        Ampliar diagrama
+                    </button>
+                </div>
+                <div class="overflow-x-auto rounded-[8px] border border-[#e4e9f2] bg-white p-3 sm:p-4" tabindex="0" role="region" aria-label="Diagrama de proceso, desplazable horizontalmente">
+                    <img src="../assets/projects/satelock/proceso-incidencias.svg" alt="Diagrama del proceso de atención de incidencias: detectar alerta, identificar activo, revisar ubicación, recorrido e historial, evaluar incidencia, ejecutar acción, confirmar estado y fin. Tres decisiones propuestas, pendientes de validar, aparecen en ámbar: si hay contexto suficiente, si requiere escalamiento y si la acción fue confirmada." width="1510" height="530" loading="lazy" class="block h-auto w-full min-w-[900px]" />
+                </div>
+                <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-[#475467]">
+                    <span class="inline-flex items-center gap-2"><i class="inline-block h-3 w-3 rounded-full bg-[#315CFF]"></i>Recorrido documentado</span>
+                    <span class="inline-flex items-center gap-2"><i class="inline-block h-3 w-3 rounded-full border-2 border-dashed border-[#d97706] bg-[#fff8eb]"></i>Casuísticas propuestas · por validar</span>
+                </div>
+            </div>
+
+            <div class="mt-5 flex flex-col gap-1 rounded-[10px] bg-[#315CFF]/[0.07] px-5 py-4 sm:flex-row sm:items-center sm:gap-5">
+                <span class="inline-flex items-center gap-2 text-[14px] font-semibold text-[#315CFF]"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Criterio de diseño</span>
+                <p class="text-[14px] leading-[1.5] text-[#475569]">Reunir el contexto necesario antes de pedir al operador que decida cómo actuar.</p>
+            </div>
+
+            <ol class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-0">
+                <li class="md:pr-8"><span class="text-[15px] font-bold text-[#315CFF]">01</span><h3 class="mt-2 text-[17px] font-semibold text-[#101828]">Priorizar la atención</h3><p class="mt-1 text-[14px] leading-[1.5] text-[#667085]">Distinguir qué necesita revisión.</p></li>
+                <li class="md:border-l md:border-[#e4e9f2] md:px-8"><span class="text-[15px] font-bold text-[#315CFF]">02</span><h3 class="mt-2 text-[17px] font-semibold text-[#101828]">Conectar el contexto</h3><p class="mt-1 text-[14px] leading-[1.5] text-[#667085]">Relacionar alerta, activo e historial.</p></li>
+                <li class="md:border-l md:border-[#e4e9f2] md:pl-8"><span class="text-[15px] font-bold text-[#315CFF]">03</span><h3 class="mt-2 text-[17px] font-semibold text-[#101828]">Hacer visible el resultado</h3><p class="mt-1 text-[14px] leading-[1.5] text-[#667085]">Confirmar qué ocurrió después de actuar.</p></li>
+            </ol>
+
+            <dialog id="proceso-dialog" aria-labelledby="proceso-dialog-title" style="width:min(1500px,98vw);max-height:94vh;padding:0;border:0;border-radius:12px;background:#fff;overflow:hidden">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid #e4e9f2">
+                    <h3 id="proceso-dialog-title" class="text-[17px] font-semibold text-[#101828]">Proceso de atención de incidencias</h3>
+                    <button type="button" id="proceso-close" class="rounded-full border border-[#315CFF] px-4 py-1.5 text-[13px] font-semibold text-[#315CFF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#315CFF]">Cerrar</button>
+                </div>
+                <div style="overflow:auto;max-height:calc(94vh - 62px);padding:16px;touch-action:pan-x pan-y pinch-zoom" tabindex="0">
+                    <img src="../assets/projects/satelock/proceso-incidencias.svg" alt="" width="1510" height="530" style="display:block;width:100%;height:auto;max-height:calc(94vh - 110px);object-fit:contain" />
+                </div>
+            </dialog>
+            <script>
+            (function () {
+                var d = document.getElementById("proceso-dialog"), o = document.getElementById("proceso-open"), c = document.getElementById("proceso-close");
+                if (!d || !o || !c || !d.showModal) return;
+                o.addEventListener("click", function () { d.showModal(); });
+                c.addEventListener("click", function () { d.close(); });
+                d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+                d.addEventListener("close", function () { o.focus(); });
+            })();
+            </script>
+        </section>
+
+        <!-- ================= SISTEMA DE DISEÑO ================= -->
+        <section class="nb-host mx-auto w-[90%] max-w-grid py-10">
+            <span class="nbp nbp-wire" style="top:4px;right:6px;width:56px;height:43px" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 gap-6 lg:grid-cols-[260px_1fr] lg:items-start">
+                <!-- Introducción -->
+                <div>
+                    <div class="mb-3 flex items-center gap-2">
+                        <span class="h-1.5 w-1.5 rounded-full bg-electric"></span>
+                        <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-electric">Sistema de diseño</span>
+                    </div>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Una base visual clara para <span class="text-electric">la operación.</span></h2>
+                    <p class="mb-4 text-[13px] leading-[1.55] text-[#64748b]">Una base visual clara y consistente.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-electric/10"><span class="ic" data-icon="success" style="font-size:11px;color:#315CFF"></span></span>Componentes consistentes</li>
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-electric/10"><span class="ic" data-icon="success" style="font-size:11px;color:#315CFF"></span></span>Estados visuales claros</li>
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-electric/10"><span class="ic" data-icon="success" style="font-size:11px;color:#315CFF"></span></span>Experiencia escalable</li>
+                    </ul>
+                </div>
+
+                <!-- Panel Design System -->
+                <div class="rounded-[20px] border border-[#eef1f5] bg-[#fbfbfc] p-4">
+                    <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                        <!-- Colores -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Colores</h3>
+                            <div class="mb-2.5 grid grid-cols-4 gap-1.5">
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-electric"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Primario</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#101828]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Navy</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full border border-[#e4e8ee] bg-[#f6f7f9]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Superficie</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#5b6573]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Texto</span>
+                                </div>
+                            </div>
+                            <div class="mb-2 border-t border-[#eef1f5]"></div>
+                            <div class="grid grid-cols-4 gap-1.5">
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#16a34a]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Éxito</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#d97706]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Advert.</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-[#dc2626]"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Crítico</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full bg-electric"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Info.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tipografía -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Tipografía</h3>
+                            <div class="mb-2 text-[28px] font-bold leading-none text-[#101828]">Aa</div>
+                            <p class="mb-2.5 text-[11px] font-semibold text-[#64748b]">Poppins</p>
+                            <div class="space-y-1 border-t border-[#eef1f5] pt-2">
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class="font-bold text-[#101828]">H1</span><span>Bold · 26px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class="font-bold text-[#101828]">H2</span><span>Bold · 22px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class="font-semibold text-[#101828]">H3</span><span>Semibold · 14px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class="text-[#101828]">Body</span><span>Regular · 13px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class="font-bold text-[#101828]">Caption</span><span>Bold · 11px</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Componentes -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Componentes</h3>
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-center gap-1.5 rounded-full bg-electric px-3 py-1.5 text-[10.5px] font-semibold text-white">Botón principal <span class="ic" data-icon="arrow-up-right" style="font-size:10px"></span></div>
+                                <div class="flex items-center justify-center rounded-full border border-[#e4e8ee] px-3 py-1.5 text-[10.5px] font-semibold text-[#101828]">Botón secundario</div>
+                                <div class="flex items-center gap-1.5 rounded-full border border-[#e4e8ee] bg-[#f6f7f9] px-3 py-1.5 text-[10.5px] text-[#94a3b8]"><span class="ic" data-icon="location" style="font-size:11px;color:#94a3b8"></span>Buscar activo...</div>
+                                <div class="flex items-center justify-between rounded-full border border-[#e4e8ee] px-3 py-1.5 text-[10.5px] text-[#101828]">Seleccionar opción<span class="text-[#94a3b8]">▾</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                        <!-- Estados operativos -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4 sm:col-span-2">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Estados operativos</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center gap-1.5 rounded-full bg-[#16a34a]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#16a34a]"><span class="h-1.5 w-1.5 rounded-full bg-[#16a34a]"></span>Normal</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full bg-[#d97706]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#d97706]"><span class="h-1.5 w-1.5 rounded-full bg-[#d97706]"></span>Advertencia</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full bg-[#dc2626]/10 px-3 py-1.5 text-[10.5px] font-semibold text-[#dc2626]"><span class="h-1.5 w-1.5 rounded-full bg-[#dc2626]"></span>Crítico</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full bg-electric/10 px-3 py-1.5 text-[10.5px] font-semibold text-electric"><span class="h-1.5 w-1.5 rounded-full bg-electric"></span>Información</span>
+                            </div>
+                        </div>
+
+                        <!-- Iconografía -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Iconografía</h3>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="delivery" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="location" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="satelock" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="warning" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="tech-analytics" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="process" style="font-size:13px;color:#101828"></span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra inferior -->
+            <div class="mt-4 flex flex-col gap-3 rounded-[16px] border border-[#eef1f5] bg-[#f6f7f9] px-6 py-4 sm:flex-row sm:items-center sm:gap-6">
+                <div class="flex flex-shrink-0 items-center gap-3">
+                    <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric/10"><span class="ic" data-icon="design-systems" style="font-size:15px;color:#315CFF"></span></span>
+                    <span class="text-[12.5px] font-bold text-[#101828]">Un sistema visual al servicio de las interfaces del caso.</span>
+                </div>
+                <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
+            </div>
+        </section>
+        </div>
+
+        <!-- ================= SOLUCIÓN MOCKUP ================= -->
+        <!-- GALERÍA SATELOCK -->
+<section class="mx-auto flex w-[90%] max-w-grid flex-col items-center px-0 pb-12 pt-20 text-center">
+
+    <!-- Encabezado -->
+    <div class="mb-12 max-w-[800px]">
+        <span class="mb-8 block text-[11px] font-bold uppercase tracking-[0.15em] text-royal">
+            GALERÍA DE IMÁGENES
+        </span>
+
+        <h2 class="mb-6 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">
+            Del monitoreo a la acción, con menos navegación.
+        </h2>
+
+        <div class="flex flex-wrap justify-center gap-4">
+            <span class="rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569]">
+                Gestión en tiempo real
+            </span>
+
+            <span class="hidden rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569] md:block">
+                Captura de evidencia
+            </span>
+
+            <span class="hidden rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569] md:block">
+                Seguimiento detallado
+            </span>
+        </div>
+    </div>
+
+
+    <!-- GALERÍA -->
+    <div class="mx-auto w-full max-w-[1050px]">
+
+        <!-- =========================
+             FILA 01
+             3 móviles + Laptop + Mobile
+        ========================== -->
+        <div
+            class="
+                grid
+                grid-cols-1
+                items-center
+                gap-6
+
+                md:h-[240px]
+                md:grid-cols-[330fr_555fr_135fr]
+                md:gap-[15px]
+                lg:h-[320px]
+            "
+        >
+
+            <!-- 01 — 3 celulares -->
+            <button
+                type="button"
+                class="satelock-gallery-item flex h-full w-full items-center justify-center"
+                data-index="0"
+            >
+                <img width="1672" height="941"
+                    loading="lazy"
+                    src="../assets/projects/satelock/1sate.webp"
+                    alt="Satelock — inicio de sesión, rutas y seguimiento"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 02 — Laptop -->
+            <button
+                type="button"
+                class="satelock-gallery-item flex h-full w-full items-center justify-center"
+                data-index="1"
+            >
+                <img width="1708" height="921"
+                    loading="lazy"
+                    src="../assets/projects/satelock/2sate-entregas.jpg"
+                    alt="Satelock — seguimiento de entregas y geozonas en el mapa"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 03 — Mobile -->
+            <button
+                type="button"
+                class="satelock-gallery-item flex h-full w-full items-center justify-center"
+                data-index="2"
+            >
+                <img width="1024" height="1536"
+                    loading="lazy"
+                    src="../assets/projects/satelock/3sate-recorrido.jpg"
+                    alt="Satelock — resumen del recorrido y aperturas por cliente"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+        </div>
+
+
+        <!-- =========================
+             FILA 02
+             Laptop + 3 móviles + Mobile
+        ========================== -->
+        <div
+            class="
+                mt-10
+                grid
+                grid-cols-1
+                items-center
+                gap-6
+
+                md:h-[240px]
+                md:grid-cols-[510fr_390fr_120fr]
+                md:gap-[15px]
+                lg:h-[320px]
+            "
+        >
+
+            <!-- 04 — Laptop -->
+            <button
+                type="button"
+                class="satelock-gallery-item flex h-full w-full items-center justify-center"
+                data-index="3"
+            >
+                <img width="1619" height="971"
+                    loading="lazy"
+                    src="../assets/projects/satelock/4sate-crear-ruta.jpg"
+                    alt="Satelock — creación de rutas con clientes y punto de partida"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 05 — 3 celulares -->
+            <button
+                type="button"
+                class="satelock-gallery-item flex h-full w-full items-center justify-center"
+                data-index="4"
+            >
+                <img width="1672" height="941"
+                    loading="lazy"
+                    src="../assets/projects/satelock/5sate-evidencia.jpg"
+                    alt="Satelock — evidencia fotográfica en el punto de entrega"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 06 — Mobile -->
+            <button
+                type="button"
+                class="satelock-gallery-item flex h-full w-full items-center justify-center"
+                data-index="5"
+            >
+                <img width="1024" height="1536"
+                    loading="lazy"
+                    src="../assets/projects/satelock/6sate-candado.jpg"
+                    alt="Satelock — estado del candado y confirmación de apertura"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================
+     LIGHTBOX SATELOCK
+=================================== -->
+
+<div id="satelockLightbox" class="satelock-lightbox" aria-hidden="true">
+
+    <!-- Cerrar -->
+    <button
+        id="satelockLightboxClose"
+        type="button"
+        class="satelock-lightbox-close"
+        aria-label="Cerrar galería"
+    >
+        ×
+    </button>
+
+
+    <!-- Anterior -->
+    <button
+        id="satelockLightboxPrev"
+        type="button"
+        class="satelock-lightbox-arrow satelock-lightbox-prev"
+        aria-label="Imagen anterior"
+    >
+        ‹
+    </button>
+
+
+    <!-- Contenido -->
+    <div class="satelock-lightbox-content">
+
+        <div class="satelock-lightbox-image-wrapper">
+            <img
+                id="satelockLightboxImage"
+                src=""
+                alt=""
+                class="satelock-lightbox-image"
+            />
+        </div>
+
+        <p
+            id="satelockLightboxCaption"
+            class="satelock-lightbox-caption"
+        ></p>
+
+        <div
+            id="satelockLightboxCounter"
+            class="satelock-lightbox-counter"
+        >
+            1 / 6
+        </div>
+
+    </div>
+
+
+    <!-- Siguiente -->
+    <button
+        id="satelockLightboxNext"
+        type="button"
+        class="satelock-lightbox-arrow satelock-lightbox-next"
+        aria-label="Imagen siguiente"
+    >
+        ›
+    </button>
+
+</div>
+
+
+<style>
+
+    .satelock-lightbox {
+        position: fixed;
+        inset: 0;
+
+        width: 100%;
+        height: 100%;
+
+        z-index: 999999;
+
+        display: none;
+        align-items: center;
+        justify-content: center;
+
+        background: rgba(8, 21, 45, 0.95);
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        padding: 40px 80px;
+    }
+
+
+    .satelock-lightbox.is-open {
+        display: flex;
+    }
+
+
+    /* CONTENIDO */
+
+    .satelock-lightbox-content {
+
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        pointer-events: none;
+    }
+
+
+    /* IMAGEN */
+
+    .satelock-lightbox-image-wrapper {
+
+        width: min(900px, 72vw);
+        height: min(620px, 68vh);
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .satelock-lightbox-image {
+
+        display: block;
+
+        max-width: 100%;
+        max-height: 100%;
+
+        width: auto;
+        height: auto;
+
+        object-fit: contain;
+
+        border-radius: 14px;
+
+        filter:
+            drop-shadow(
+                0 30px 60px rgba(0,0,0,0.35)
+            );
+
+        opacity: 1;
+
+        transition:
+            opacity 180ms ease,
+            transform 220ms ease;
+
+        pointer-events: auto;
+    }
+
+
+    /* CAPTION */
+
+    .satelock-lightbox-caption {
+
+        margin-top: 24px;
+        margin-bottom: 0;
+
+        font-size: 13px;
+        font-weight: 500;
+
+        line-height: 1.4;
+
+        color: rgba(255,255,255,0.75);
+
+        text-align: center;
+    }
+
+
+    /* CONTADOR */
+
+    .satelock-lightbox-counter {
+
+        margin-top: 12px;
+
+        padding: 7px 14px;
+
+        border-radius: 999px;
+
+        background: rgba(0,0,0,0.30);
+
+        color: #ffffff;
+
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+
+    /* CERRAR */
+
+    .satelock-lightbox-close {
+
+        position: absolute;
+
+        top: 32px;
+        right: 40px;
+
+        width: 48px;
+        height: 48px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        border: 0;
+
+        border-radius: 999px;
+
+        background: rgba(255,255,255,0.10);
+
+        color: white;
+
+        font-size: 30px;
+        font-weight: 300;
+
+        line-height: 1;
+
+        cursor: pointer;
+
+        transition:
+            background 180ms ease,
+            transform 180ms ease;
+    }
+
+
+    .satelock-lightbox-close:hover {
+
+        background: rgba(255,255,255,0.18);
+
+        transform: scale(1.06);
+    }
+
+
+    /* FLECHAS */
+
+    .satelock-lightbox-arrow {
+
+        position: absolute;
+
+        top: 50%;
+
+        width: 52px;
+        height: 52px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        transform: translateY(-50%);
+
+        border: 0;
+
+        border-radius: 999px;
+
+        background: rgba(255,255,255,0.10);
+
+        color: #ffffff;
+
+        font-size: 34px;
+        font-weight: 300;
+
+        cursor: pointer;
+
+        transition:
+            background 180ms ease,
+            transform 180ms ease;
+    }
+
+
+    .satelock-lightbox-arrow:hover {
+
+        background: rgba(255,255,255,0.18);
+    }
+
+
+    .satelock-lightbox-prev {
+
+        left: 40px;
+    }
+
+
+    .satelock-lightbox-next {
+
+        right: 40px;
+    }
+
+
+    /* MOBILE */
+
+    @media (max-width: 768px) {
+
+        .satelock-lightbox {
+
+            padding: 24px;
+        }
+
+
+        .satelock-lightbox-image-wrapper {
+
+            width: 88vw;
+            height: 65vh;
+        }
+
+
+        .satelock-lightbox-prev {
+
+            left: 12px;
+        }
+
+
+        .satelock-lightbox-next {
+
+            right: 12px;
+        }
+
+
+        .satelock-lightbox-arrow {
+
+            width: 44px;
+            height: 44px;
+
+            font-size: 28px;
+        }
+
+
+        .satelock-lightbox-close {
+
+            top: 20px;
+            right: 20px;
+
+            width: 44px;
+            height: 44px;
+        }
+
+
+        .satelock-lightbox-caption {
+
+            margin-top: 18px;
+        }
+    }
+
+</style>
+
+
+<script>
+
+    const satelockGallery = [
+
+        {
+            src: "../assets/projects/satelock/1sate.webp",
+            caption: "Inicio, rutas asignadas y seguimiento"
+        },
+
+        {
+            src: "../assets/projects/satelock/2sate-entregas.jpg",
+            caption: "Seguimiento de entregas y geozonas en el mapa"
+        },
+
+        {
+            src: "../assets/projects/satelock/3sate-recorrido.jpg",
+            caption: "Resumen del recorrido y aperturas por cliente"
+        },
+
+        {
+            src: "../assets/projects/satelock/4sate-crear-ruta.jpg",
+            caption: "Creación de rutas con clientes y punto de partida"
+        },
+
+        {
+            src: "../assets/projects/satelock/5sate-evidencia.jpg",
+            caption: "Evidencia fotográfica en el punto de entrega"
+        },
+
+        {
+            src: "../assets/projects/satelock/6sate-candado.jpg",
+            caption: "Estado del candado y confirmación de apertura"
+        }
+
+    ];
+
+
+    const satelockLightbox =
+        document.getElementById("satelockLightbox");
+
+
+    const satelockLightboxImage =
+        document.getElementById("satelockLightboxImage");
+
+
+    const satelockLightboxCaption =
+        document.getElementById("satelockLightboxCaption");
+
+
+    const satelockLightboxCounter =
+        document.getElementById("satelockLightboxCounter");
+
+
+    const satelockLightboxClose =
+        document.getElementById("satelockLightboxClose");
+
+
+    const satelockLightboxPrev =
+        document.getElementById("satelockLightboxPrev");
+
+
+    const satelockLightboxNext =
+        document.getElementById("satelockLightboxNext");
+
+
+    const satelockGalleryItems =
+        document.querySelectorAll(".satelock-gallery-item");
+
+
+    let currentSatelockIndex = 0;
+
+
+    function renderSatelockLightbox() {
+
+        const item =
+            satelockGallery[currentSatelockIndex];
+
+
+        satelockLightboxImage.style.transform =
+            "scale(0.98)";
+
+
+        setTimeout(() => {
+
+            satelockLightboxImage.src =
+                item.src;
+
+
+            satelockLightboxCaption.textContent =
+                item.caption;
+
+
+            satelockLightboxCounter.textContent =
+                `${currentSatelockIndex + 1} / ${satelockGallery.length}`;
+
+
+            satelockLightboxImage.style.transform =
+                "scale(1)";
+
+        }, 100);
+
+    }
+
+
+    function openSatelockLightbox(index) {
+
+        currentSatelockIndex = index;
+
+
+        renderSatelockLightbox();
+
+
+        satelockLightbox.classList.add(
+            "is-open"
+        );
+
+
+        satelockLightbox.setAttribute(
+            "aria-hidden",
+            "false"
+        );
+
+
+        document.body.style.overflow =
+            "hidden";
+    }
+
+
+    function closeSatelockLightbox() {
+
+        satelockLightbox.classList.remove(
+            "is-open"
+        );
+
+
+        satelockLightbox.setAttribute(
+            "aria-hidden",
+            "true"
+        );
+
+
+        document.body.style.overflow =
+            "";
+    }
+
+
+    function nextSatelockImage() {
+
+        currentSatelockIndex =
+            (currentSatelockIndex + 1)
+            %
+            satelockGallery.length;
+
+
+        renderSatelockLightbox();
+    }
+
+
+    function previousSatelockImage() {
+
+        currentSatelockIndex =
+            (
+                currentSatelockIndex
+                - 1
+                + satelockGallery.length
+            )
+            %
+            satelockGallery.length;
+
+
+        renderSatelockLightbox();
+    }
+
+
+    satelockGalleryItems.forEach(
+        (item) => {
+
+            item.addEventListener(
+                "click",
+                () => {
+
+                    openSatelockLightbox(
+                        Number(
+                            item.dataset.index
+                        )
+                    );
+
+                }
+            );
+
+        }
+    );
+
+
+    satelockLightboxClose.addEventListener(
+        "click",
+        closeSatelockLightbox
+    );
+
+
+    satelockLightboxNext.addEventListener(
+        "click",
+        nextSatelockImage
+    );
+
+
+    satelockLightboxPrev.addEventListener(
+        "click",
+        previousSatelockImage
+    );
+
+
+    satelockLightbox.addEventListener(
+        "click",
+        (event) => {
+
+            if (
+                event.target
+                ===
+                satelockLightbox
+            ) {
+
+                closeSatelockLightbox();
+
+            }
+
+        }
+    );
+
+
+    document.addEventListener(
+        "keydown",
+        (event) => {
+
+            if (
+                !satelockLightbox
+                    .classList
+                    .contains("is-open")
+            ) {
+
+                return;
+
+            }
+
+
+            if (event.key === "Escape") {
+
+                closeSatelockLightbox();
+
+            }
+
+
+            if (
+                event.key
+                ===
+                "ArrowRight"
+            ) {
+
+                nextSatelockImage();
+
+            }
+
+
+            if (
+                event.key
+                ===
+                "ArrowLeft"
+            ) {
+
+                previousSatelockImage();
+
+            }
+
+        }
+    );
+
+</script>
+    </main>
+
+    <!-- ================= NAV PROYECTOS ================= -->
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="w-full border-t border-[#e9edf2] bg-card py-14">
+        <div class="mx-auto flex w-[90%] max-w-grid flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
+            <div>
+                <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">
+                    <span class="flex h-7 w-7 items-center justify-center rounded-[9px] bg-primary text-[#ffffff]"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path></svg></span>
+                    <span class="text-[18px] font-bold text-[#101828]">Jose Carlos Meza Portfolio</span>
+                </div>
+                <p class="max-w-full text-[14px] leading-[1.6] text-[#64748b] md:max-w-[400px]">
+                    Diseño de producto orientado a datos: research, UX y decisiones medibles.
+                </p>
+            </div>
+            <div class="text-center md:text-right">
+                <h3 class="mb-6 text-[18px] font-semibold text-[#101828]">¿Trabajamos juntos?</h3>
+                <div class="flex justify-center gap-4 md:justify-end">
+                    <a href="mailto:mezasalaman@gmail.com" aria-label="Enviar email" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/jose-carlos-meza-27437b248/" aria-label="LinkedIn (se abre en otra pestaña)" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffffff" class="opacity-90 group-hover:opacity-100"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H17v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H10z"></path></svg>
+                    </a>
+                    <a href="about.html" aria-label="Sobre mí" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/site.js"></script>
+    <script src="../assets/icons.js"></script>
+    <script src="../assets/diagram-modal.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seller Center | Marketplace automotriz</title>
+    <link rel="canonical" href="https://mezasalaman.github.io/BETA/pages/SellerCenter.html" />
+    <meta name="description" content="Seller Center — Marketplace automotriz que conecta conductores con talleres y vendedores: servicios por contrato y productos por comisión." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23315CFF'/%3E%3Cpath d='m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Caso de Estudio | Seller Center" />
+    <meta property="og:description" content="Seller Center — Marketplace automotriz que conecta conductores con talleres y vendedores: servicios por contrato y productos por comisión." />
+    <meta property="og:image" content="../assets/projects/seller/hero-3phones.webp" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+
+        <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/tw-config.js"></script>
+    <link rel="stylesheet" href="../assets/portfolio.css" />
+    <link rel="stylesheet" href="../assets/notebook.css" />
+    <script defer src="../assets/analytics.js"></script>
+</head>
+
+<body class="nb nb-ov nb-seller bg-ink font-sans text-[#101828] antialiased">
+    <a href="#main" class="skip-link">Saltar al contenido</a>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="sticky top-0 z-[9999] w-full bg-ink">
+        <div class="mx-auto max-w-[1150px] px-5">
+            <div class="flex w-full items-center justify-between border-b border-hairline py-6">
+                <a href="../index.html" class="flex items-center gap-3">
+                    <span class="flex h-[34px] w-[34px] items-center justify-center rounded-[10px] bg-primary text-[#ffffff]"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path></svg></span>
+                    <span class="text-[18px] font-bold text-[#101828]">Carlos Meza</span>
+                </a>
+                <ul class="hidden items-center gap-10 md:flex">
+                    <li class="dropdown-trigger relative py-2.5">
+                        <a href="../index.html#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
+                    </li>
+                    <li><a href="about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
+                </ul>
+                <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
+                    <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
+                <a href="../index.html#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
+                <a href="about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <main id="main" tabindex="-1">
+    <!-- ================= HERO ================= -->
+    <header class="mx-auto flex w-[90%] max-w-grid flex-col items-center pb-24 pt-10 text-center">
+        <div class="project-badge mb-12">
+            <span class="project-badge__dot"></span>
+            <span class="project-badge__label">SEMI SENIOR PRODUCT DESIGNER · STORYTELLING</span>
+        </div>
+
+        <h1 class="title-massive mb-9 font-extrabold uppercase text-[#101828]">
+            Seller Center
+            <span class="mt-2 block text-royal">Ecosistema de Gestión y Ventas</span>
+        </h1>
+
+        <p class="mb-14 max-w-[720px] text-[17px] leading-[1.6] text-[#64748b] md:text-[20px]">
+            Diseñé un marketplace que conecta conductores con talleres y vendedores: servicios por contrato
+            y productos con comisión. <strong class="font-semibold text-[#101828]">+22% de conversión búsqueda → reserva (estimado).</strong>
+        </p>
+
+        <a href="Seller-case.html" aria-label="Ver caso de estudio: Seller Center" class="cta-explore reveal">
+            Ver caso de estudio
+            <span class="ic cta-explore-arrow" data-icon="arrow-right" style="font-size:20px"></span>
+        <span class="nbp nbp-symbols" style="right:calc(100% + 26px);top:50%;margin-top:-20px" aria-hidden="true"></span><span class="nbp nbp-cursor" style="left:calc(100% + 26px);top:50%;margin-top:-22px" aria-hidden="true"></span></a>
+
+        <div class="mx-auto mt-20 w-full max-w-grid overflow-hidden rounded-[32px] reveal-img">
+            <img fetchpriority="high" width="1536" height="1024" src="../assets/projects/seller/sellerporada.webp" alt="Seller Center — app móvil en 3 pantallas" class="block w-full" />
+        </div>
+    </header>
+
+    <!-- ================= PROBLEMA Y SOLUCIÓN ================= -->
+    <section id="problema-solucion" class="ps nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="problema-solucion-title">
+        <div class="ps-head">
+            <div>
+                <p class="ps-eyebrow">Problema y solución</p>
+                <h2 id="problema-solucion-title" class="ps-title">De ofertas dispersas a reservas y compras.</h2>
+            </div>
+        </div>
+        <div class="ps-grid">
+            <article class="ps-col">
+                <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>01 / El problema</p>
+                <h3>Oferta fragmentada. Decisión difícil.</h3>
+                <p>Los conductores no encontraban ni comparaban fácilmente talleres y productos, y los proveedores no podían digitalizar su oferta.</p>
+                <div class="ps-foot"><div class="ps-metric ps-metric--text"><b>Consecuencia</b><span>Fricción para reservar o comprar: más tiempo hasta reservar y menor conversión.</span></div></div>
+            </article>
+            <article class="ps-col">
+                <p class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg>02 / La solución</p>
+                <h3>Un marketplace para ambos lados.</h3>
+                <p>Descubrimiento, comparación, reserva de servicios y compra de productos en una misma experiencia.</p>
+                <div class="ps-foot"><div class="ps-metric"><b>+22%</b><span>Conversión de journeys (búsqueda → reserva)</span></div><p class="ps-note">Resultado estimado del case study; no es una métrica inicial ni una validación en producción.</p></div>
+            </article>
+        </div>
+        <ul class="ps-biz"><li><strong>Servicios</strong>Contratos con talleres.</li><li><strong>Productos</strong>4% de comisión por venta.</li></ul>
+    </section>
+
+    <!-- ================= ECOSISTEMA DE PRODUCTO ================= -->
+    <div class="ov-content">
+<section class="nb-host mx-auto w-[90%] max-w-grid py-10">
+            <span class="nbp nbp-nodes" style="top:4px;right:6px;width:64px;height:46px" aria-hidden="true"></span>
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-[26%_1fr] lg:items-start">
+            <!-- Intro -->
+            <div>
+                <div class="mb-3 flex items-center gap-2">
+                    <span class="h-1.5 w-1.5 rounded-full bg-electric"></span>
+                    <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-electric">Ecosistema de producto</span>
+                </div>
+                <h2 class="mb-3 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">De la necesidad<br /><span class="text-electric">a la solución.</span></h2>
+                <p class="text-[13.5px] leading-[1.55] text-[#64748b]">Servicios y productos automotrices en una misma experiencia, para conductores y proveedores.</p>
+            </div>
+
+            <!-- 3 cards + flechas -->
+            <div class="flex flex-col gap-3 sm:flex-row sm:items-stretch">
+                <!-- Conductor -->
+                <div class="flex-1 rounded-[18px] border border-[#fbbf24]/25 bg-[#fffbeb] p-5">
+                    <div class="mb-3 flex items-center justify-between">
+                        <span class="text-[15px] font-bold text-[#d97706]">01</span>
+                        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white"><span class="ic" data-icon="profile" style="font-size:16px;color:#d97706"></span></span>
+                    </div>
+                    <h3 class="mb-1.5 text-[15px] font-bold text-[#101828]">Conductor</h3>
+                    <p class="mb-3 text-[12px] leading-[1.4] text-[#64748b]">Encuentra soluciones para las necesidades de su vehículo.</p>
+                    <div class="mb-2.5 border-t border-[#fbbf24]/20"></div>
+                    <ul class="space-y-1.5">
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#d97706"></span>Descubrimiento</li>
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#d97706"></span>Comparación</li>
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#d97706"></span>Reserva / Compra</li>
+                    </ul>
+                </div>
+
+                <span class="hidden flex-shrink-0 items-center px-1 text-[16px] font-semibold text-[#c3cbd8] sm:flex">→</span>
+
+                <!-- Seller Center -->
+                <div class="flex-1 rounded-[18px] border border-electric/20 bg-electric/5 p-5">
+                    <div class="mb-3 flex items-center justify-between">
+                        <span class="text-[15px] font-bold text-electric">02</span>
+                        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white"><span class="ic" data-icon="seller" style="font-size:16px;color:#315CFF"></span></span>
+                    </div>
+                    <h3 class="mb-1.5 text-[15px] font-bold text-[#101828]">Seller Center</h3>
+                    <p class="mb-3 text-[12px] leading-[1.4] text-[#64748b]">Conecta la demanda con la oferta y centraliza la experiencia.</p>
+                    <div class="mb-2.5 border-t border-electric/15"></div>
+                    <ul class="space-y-1.5">
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#315CFF"></span>Búsqueda y filtros</li>
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#315CFF"></span>Reservas</li>
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#315CFF"></span>Transacciones</li>
+                    </ul>
+                </div>
+
+                <span class="hidden flex-shrink-0 items-center px-1 text-[16px] font-semibold text-[#c3cbd8] sm:flex">→</span>
+
+                <!-- Taller / Vendedor -->
+                <div class="flex-1 rounded-[18px] border border-[#16a34a]/20 bg-[#16a34a]/[0.05] p-5">
+                    <div class="mb-3 flex items-center justify-between">
+                        <span class="text-[15px] font-bold text-[#16a34a]">03</span>
+                        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white"><span class="ic" data-icon="process" style="font-size:16px;color:#16a34a"></span></span>
+                    </div>
+                    <h3 class="mb-1.5 text-[15px] font-bold text-[#101828]">Taller / Vendedor</h3>
+                    <p class="mb-3 text-[12px] leading-[1.4] text-[#64748b]">Publica servicios y productos, y genera nuevas oportunidades comerciales.</p>
+                    <div class="mb-2.5 border-t border-[#16a34a]/15"></div>
+                    <ul class="space-y-1.5">
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#16a34a"></span>Publicación</li>
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#16a34a"></span>Gestión</li>
+                        <li class="flex items-center gap-1.5 text-[11.5px] font-medium text-[#101828]"><span class="ic" data-icon="success" style="font-size:13px;color:#16a34a"></span>Atención / Venta</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra inferior -->
+        <div class="mt-5 flex flex-col gap-3 rounded-[16px] border border-[#e9edf2] bg-[#f6f7f9] px-6 py-4 sm:flex-row sm:items-center sm:gap-6">
+            <div class="flex flex-shrink-0 items-center gap-3">
+                <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-electric/10"><span class="ic" data-icon="profile" style="font-size:15px;color:#315CFF"></span></span>
+                <div class="flex items-center gap-2 text-[12.5px] font-bold text-[#101828]">
+                    <span>Conductor</span><span class="text-[#c3cbd8]">→</span>
+                    <span>Seller Center</span><span class="text-[#c3cbd8]">→</span>
+                    <span>Taller / Vendedor</span>
+                </div>
+            </div>
+            <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
+        </div>
+    </section>
+
+        <!-- ================= PASEO COGNITIVO ================= -->
+        <section id="paseo-cognitivo-resumen" class="nb-host mx-auto w-[90%] max-w-grid py-10">
+            <span class="nbp nbp-cursor" style="top:44px;right:6px;width:34px;height:36px" aria-hidden="true"></span>
+            <style>
+            /* Paseo cognitivo — vista previa compacta, scoped a esta página */
+            .pc-task { position: relative; display: inline-flex; align-items: baseline; gap: 8px; max-width: 100%; margin-bottom: 10px; padding: 9px 14px 9px 16px; background: #fffdf0; border: 1px solid rgba(23,23,23,.14); border-left: 3px solid #FFD34E; border-radius: 6px; box-shadow: 2px 3px 0 rgba(23,23,23,.1); rotate: -.4deg; }
+            .pc-task b { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #315CFF; white-space: nowrap; }
+            .pc-task span { font-size: 13px; font-weight: 500; color: #101828; }
+            .pc-illus { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #94a3b8; }
+            .pc-illus i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #FFD34E; border: 1px solid #101828; }
+            .pc-board { position: relative; margin-top: 34px; border: 1px solid #e4e8ee; border-radius: 20px; background: rgba(255,255,255,.5); }
+            .pc-tape { position: absolute; z-index: 6; width: 84px; height: 24px; background: rgba(255,211,78,.82); border-left: 1px dashed rgba(23,23,23,.18); border-right: 1px dashed rgba(23,23,23,.18); pointer-events: none; }
+            .pc-tape--blue { background: rgba(49,92,255,.5); }
+            .pc-clip { position: absolute; z-index: 7; filter: drop-shadow(0 1px 1px rgba(16,24,40,.25)); pointer-events: none; }
+            .pc-grid { display: grid; grid-template-columns: minmax(0,1fr); }
+            .pc-profiles, .pc-notes { list-style: none; margin: 0; padding: 0; }
+            .pc-profiles { display: grid; grid-template-columns: minmax(0,1fr); gap: 10px; }
+            .pc-profile { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid rgba(23,23,23,.14); border-radius: 12px; box-shadow: 2px 3px 0 rgba(23,23,23,.1); }
+            .pc-profile--y { background: #fff6c9; rotate: -1deg; } .pc-profile--p { background: #ffe1ec; rotate: .8deg; } .pc-profile--b { background: #d9eeff; rotate: -.6deg; }
+            .pc-avatar { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1px solid rgba(23,23,23,.14); overflow: hidden; }
+            .pc-avatar svg { display: block; width: 100%; height: 100%; }
+            .pc-profile__txt { display: flex; flex-direction: column; min-width: 0; }
+            .pc-profile__tag { font-size: 9.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #315CFF; }
+            .pc-profile__name { font-size: 12.5px; font-weight: 600; line-height: 1.25; color: #101828; }
+            .pc-q { min-width: 0; }
+            .pc-q__h { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 14px; font-size: 12.5px; font-weight: 600; line-height: 1.35; color: #101828; }
+            .pc-q__n { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 22px; padding: 0 6px; border-radius: 999px; background: #315CFF; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .04em; }
+            .pc-notes { display: grid; }
+            .pc-note { position: relative; min-width: 0; color: #1f2937; border-radius: 3px 3px 12px 3px; box-shadow: 0 7px 10px -5px rgba(16,24,40,.28), 0 1px 0 rgba(255,255,255,.5) inset; rotate: var(--r, -1deg); transition: rotate .25s cubic-bezier(.2,.7,.2,1), translate .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease; }
+            .pc-note--y { background: #ffe680; } .pc-note--p { background: #ffc8dc; } .pc-note--b { background: #bde3ff; }
+            .pc-note::before { content: ""; position: absolute; top: 6px; left: 50%; width: 11px; height: 11px; margin-left: -5px; border-radius: 50%; background: var(--pin, #315CFF); box-shadow: inset -2px -2px 0 rgba(0,0,0,.2), 1px 2px 2px rgba(16,24,40,.35); }
+            .pc-note p { margin: 0; font-family: "Caveat", "Segoe Script", cursive; font-weight: 700; line-height: 1.18; }
+            .pc-note__who { display: block; margin-bottom: 6px; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(16,24,40,.6); }
+            .pc-notes > li:nth-child(1) { --r: -1.3deg; } .pc-notes > li:nth-child(2) { --r: 1deg; } .pc-notes > li:nth-child(3) { --r: -.7deg; }
+            .pc-q:nth-of-type(even) .pc-notes > li:nth-child(1) { --r: 1.1deg; } .pc-q:nth-of-type(even) .pc-notes > li:nth-child(2) { --r: -1.2deg; } .pc-q:nth-of-type(even) .pc-notes > li:nth-child(3) { --r: .8deg; }
+            @media (hover: hover) and (pointer: fine) {
+                .pc-note:hover { rotate: calc(var(--r, -1deg) * .3); translate: 0 -4px; box-shadow: 0 13px 16px -8px rgba(16,24,40,.34), 0 1px 0 rgba(255,255,255,.5) inset; z-index: 3; }
+            }
+            @media (prefers-reduced-motion: reduce) { .pc-note { transition: none; } .pc-note:hover { translate: none; } }
+            .pc-board { padding: 34px 20px 24px; }
+            .pc-grid { gap: 22px 22px; }
+            .pc-notes { gap: 14px; }
+            .pc-profiles { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; }
+            .pc-profile { padding: 8px 10px; gap: 8px; }
+            .pc-avatar { width: 36px; height: 36px; }
+            .pc-profile__name { font-size: 11px; }
+            .pc-q__h { margin-bottom: 12px; }
+            .pc-note { padding: 20px 14px 13px; }
+            .pc-note p { font-size: 17.5px; }
+            .pc-mini { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 26px; padding: 14px 18px 14px 50px; background: #fff; border: 1px solid #e4e8ee; border-radius: 12px; box-shadow: 0 10px 20px -12px rgba(16,24,40,.25); rotate: -.3deg; }
+            .pc-mini b { font-size: 10px; letter-spacing: .15em; text-transform: uppercase; color: #315CFF; margin-right: 4px; }
+            .pc-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; background: rgba(49,92,255,.08); border: 1px solid rgba(49,92,255,.2); font-size: 11.5px; font-weight: 600; color: #101828; }
+            .pc-chip i { font-style: normal; font-size: 10px; font-weight: 700; color: #315CFF; }
+            .pc-cta { display: flex; justify-content: flex-end; margin-top: 22px; }
+            .pc-tag { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; padding: 7px 14px; background: #fff; border: 1.5px solid #315CFF; border-radius: 8px; color: #315CFF; font-size: 12.5px; font-weight: 600; line-height: 1.3; text-decoration: none; box-shadow: 2px 3px 0 rgba(49,92,255,.28); rotate: -1deg; transition: background-color .2s ease, color .2s ease, translate .25s cubic-bezier(.2,.7,.2,1), rotate .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease; }
+            .pc-tag:hover, .pc-tag:focus-visible { background: #315CFF; color: #fff; translate: 0 -2px; rotate: 1deg; box-shadow: 3px 5px 0 rgba(49,92,255,.3); }
+            @media (prefers-reduced-motion: reduce) { .pc-tag { transition: none; } .pc-tag:hover, .pc-tag:focus-visible { translate: none; } }
+            @media (max-width: 759.98px) {
+                .pc-profile__txt { min-width: 0; align-items: center; }
+                .pc-profile__name { display: none; }
+                .pc-profiles { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; }
+                .pc-profile { flex-direction: column; align-items: center; gap: 4px; padding: 8px 4px; text-align: center; }
+                .pc-profile__tag { font-size: 8.5px; letter-spacing: .06em; white-space: nowrap; }
+                .pc-board { padding: 32px 14px 20px; }
+                .pc-note { padding: 18px 12px 11px; }
+                .pc-note p { font-size: 17px; }
+                .pc-mini { padding-left: 18px; }
+                .pc-mini .pc-clip { display: none; }
+            }
+            @media (min-width: 760px) {
+                .pc-grid { grid-template-columns: 196px repeat(2, minmax(0,1fr)); grid-template-rows: auto repeat(3, auto); gap: 16px 28px; }
+                .pc-profiles { grid-column: 1; grid-row: 2 / 5; grid-template-columns: minmax(0,1fr); grid-template-rows: subgrid; gap: 16px; }
+                .pc-profile { align-items: center; padding: 8px 12px; }
+                .pc-avatar { width: 40px; height: 40px; }
+                .pc-profile__name { display: block; font-size: 12px; }
+                .pc-note { display: flex; flex-direction: column; justify-content: center; }
+                .pc-note p { font-size: 19px; }
+                .pc-q { grid-row: 1 / 5; display: grid; grid-template-rows: subgrid; row-gap: 16px; }
+                .pc-q:nth-of-type(1) { grid-column: 2; } .pc-q:nth-of-type(2) { grid-column: 3; }
+                .pc-q__h { margin: 0; font-size: 13px; }
+                .pc-notes { grid-row: 2 / 5; grid-template-rows: subgrid; gap: 16px; }
+                .pc-note__who { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+                .pc-q:nth-of-type(1) .pc-note::after { content: ""; position: absolute; right: -26px; top: 50%; width: 28px; height: 12px; margin-top: -6px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 12' fill='none' stroke='%23315CFF' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 7 C6 4 12 8 20 6 M15 2 L20.5 6 L15.5 10'/%3E%3C/svg%3E") no-repeat center / contain; }
+            }
+                    .pc-q__t em { display: block; margin-bottom: 2px; font-style: normal; font-size: 9.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #315CFF; }
+        </style>
+            <span class="mb-2 block text-[10.5px] font-bold uppercase tracking-[0.15em] text-electric">Seller Center</span>
+            <h2 class="mb-2 text-[24px] font-semibold">Paseo cognitivo</h2>
+            <p class="mb-5 max-w-[680px] text-[14px] leading-[1.6] text-[#64748b]">Analizamos cómo los conductores encuentran un taller y reservan una cita desde la app móvil.</p>
+            <p class="pc-task"><b>Tarea evaluada</b><span>Encontrar un taller de mantenimiento, revisar su información y reservar una cita.</span></p>
+            <p class="pc-illus"><i aria-hidden="true"></i>Escenario ilustrativo basado en el caso de estudio. Los perfiles y las respuestas son hipotéticos: no corresponden a participantes ni a entrevistas reales.</p>
+
+            <div class="pc-board">
+                <span class="pc-tape" style="top:-12px;left:7%;rotate:-5deg" aria-hidden="true"></span>
+                <span class="pc-tape pc-tape--blue" style="top:-11px;right:9%;rotate:4deg" aria-hidden="true"></span>
+                <div class="pc-grid">
+                    <ul class="pc-profiles" aria-label="Perfiles evaluados">
+                        <li class="pc-profile pc-profile--y">
+                            <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#FFD34E"/><path d="M19 34v6M29 34v6" stroke="#101828" stroke-width="1" stroke-linecap="round"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#f1c9a8"/><circle cx="24" cy="20" r="9" fill="#f1c9a8"/><path d="M14.5 19c-1-6 3-11 9.500-11 6 0 10 4 9.500 11-1-3-3-5-5-5l-3 1-3-1c-3 0-6 2-8 5z" fill="#6b4423"/><circle cx="20.5" cy="21" r="1" fill="#101828"/><circle cx="27.5" cy="21" r="1" fill="#101828"/><path d="M21.5 25q2.5 2 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></span>
+                            <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 01</span><span class="pc-profile__name">Conductor ocasional</span></span>
+                        </li>
+                        <li class="pc-profile pc-profile--p">
+                            <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#101828"/><path d="M20 34l4 7 4-7z" fill="#ffffff"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#d9a67f"/><circle cx="24" cy="20" r="9" fill="#d9a67f"/><path d="M15 19c0-8 4-11 9-11s9 3 9 11c-3-3-6-4-9-4s-6 1-9 4z" fill="#1f2937"/><circle cx="20.5" cy="21" r="1" fill="#101828"/><circle cx="27.5" cy="21" r="1" fill="#101828"/><circle cx="20.5" cy="21" r="3.2" stroke="#101828" stroke-width=".9" fill="none"/><circle cx="27.5" cy="21" r="3.2" stroke="#101828" stroke-width=".9" fill="none"/><path d="M21.5 26q2.5 1.8 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></span>
+                            <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 02</span><span class="pc-profile__name">Conductor de uso diario</span></span>
+                        </li>
+                        <li class="pc-profile pc-profile--b">
+                            <span class="pc-avatar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 22v11c0 2 2 3 3 1l1-9zM34 22v11c0 2-2 3-3 1l-1-9z" fill="#3b2a20"/><path d="M8 47c1-9 8-13 16-13s15 4 16 13z" fill="#315CFF"/><rect x="21" y="27" width="6" height="8" rx="2" fill="#f1c9a8"/><circle cx="24" cy="20" r="9" fill="#f1c9a8"/><path d="M14 22c-1-10 5-15 10-15s11 5 10 15c-2-5-5-8-10-8s-8 3-10 8z" fill="#3b2a20"/><circle cx="20.5" cy="21" r="1" fill="#101828"/><circle cx="27.5" cy="21" r="1" fill="#101828"/><path d="M21.5 25q2.5 2 5 0" stroke="#101828" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></span>
+                            <span class="pc-profile__txt"><span class="pc-profile__tag">Perfil ilustrativo 03</span><span class="pc-profile__name">Propietario que prioriza la confianza</span></span>
+                        </li>
+                    </ul>
+                    <article class="pc-q">
+                        <h3 class="pc-q__h"><span class="pc-q__n">P1</span><span class="pc-q__t"><em>Inicio</em>¿Dónde buscarías un taller para el mantenimiento?</span></h3>
+                        <ul class="pc-notes">
+                            <li class="pc-note pc-note--y" style="--pin:#315CFF">
+                                <span class="pc-note__who">Perfil ilustrativo 01 · Conductor ocasional</span>
+                                <p>“Escribiría “mantenimiento”; no sé qué servicio necesita mi auto.”</p>
+                            </li>
+                            <li class="pc-note pc-note--p" style="--pin:#101828">
+                                <span class="pc-note__who">Perfil ilustrativo 02 · Conductor de uso diario</span>
+                                <p>“Filtraría por tipo de servicio para llegar rápido.”</p>
+                            </li>
+                            <li class="pc-note pc-note--b" style="--pin:#FFD34E">
+                                <span class="pc-note__who">Perfil ilustrativo 03 · Propietario que prioriza la confianza</span>
+                                <p>“Buscaría talleres con buenas calificaciones.”</p>
+                            </li>
+                        </ul>
+                    </article>
+                    <article class="pc-q">
+                        <h3 class="pc-q__h"><span class="pc-q__n">P4</span><span class="pc-q__t"><em>Confirmación</em>¿Cómo sabrías que quedó confirmada?</span></h3>
+                        <ul class="pc-notes">
+                            <li class="pc-note pc-note--y" style="--pin:#315CFF">
+                                <span class="pc-note__who">Perfil ilustrativo 01 · Conductor ocasional</span>
+                                <p>“Un mensaje claro de que mi cita quedó reservada.”</p>
+                            </li>
+                            <li class="pc-note pc-note--p" style="--pin:#101828">
+                                <span class="pc-note__who">Perfil ilustrativo 02 · Conductor de uso diario</span>
+                                <p>“Ver día, hora y taller de un vistazo.”</p>
+                            </li>
+                            <li class="pc-note pc-note--b" style="--pin:#FFD34E">
+                                <span class="pc-note__who">Perfil ilustrativo 03 · Propietario que prioriza la confianza</span>
+                                <p>“Una confirmación que pueda revisar o modificar.”</p>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="pc-mini">
+                    <svg class="pc-clip" style="left:18px;top:-14px" viewBox="0 0 20 52" width="15" height="39" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#7b8494" stroke-width="2"/><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#e5e7eb" stroke-width=".7" transform="translate(-.5 0)"/></svg>
+                    <b>Hallazgos</b>
+                    <span class="pc-chip"><i>01</i>Búsqueda sin servicio definido</span>
+                    <span class="pc-chip"><i>02</i>Poca información para confiar</span>
+                    <span class="pc-chip"><i>03</i>Reserva y confirmación con dudas</span>
+                </div>
+            </div>
+
+            <div class="pc-cta">
+                <a href="Seller-case.html#paseo-cognitivo" class="pc-tag">
+                    Explorar paseo cognitivo completo
+                    <span class="ic" data-icon="arrow-up-right" style="font-size:13px" aria-hidden="true"></span>
+                </a>
+            </div>
+        </section>
+
+    <!-- ================= DOCUMENTACIÓN DE PRODUCTO · ANÁLISIS DEL MARKETPLACE ================= -->
+    <section id="documentacion-reserva" class="nb-host mx-auto w-[90%] max-w-grid py-10" aria-labelledby="doc-reserva-title">
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_300px] lg:items-end">
+            <div>
+                <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#667085]">Documentación de producto · Análisis del marketplace</p>
+                <h2 id="doc-reserva-title" class="mb-5 max-w-[760px] text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">De encontrar opciones a reservar con <span class="rounded-[8px] bg-[#315CFF]/10 px-2 text-[#315CFF]">confianza.</span></h2>
+                <p class="max-w-[680px] text-[16px] leading-[1.6] text-[#475569] md:text-[18px]">Documenté el recorrido de búsqueda y reserva para identificar qué información necesita el conductor y qué escenarios interrumpen el proceso.</p>
+            </div>
+            <div class="border-t-[3px] border-[#315CFF] pt-4 lg:w-[300px]" style="border-top-width:3px">
+                <h3 class="mb-2 text-[18px] font-semibold text-[#101828]">Mi aporte</h3>
+                <p class="text-[14px] leading-[1.6] text-[#667085]">Análisis del recorrido · Información para decidir · Escenarios alternativos</p>
+            </div>
+        </div>
+
+        <div class="mt-10 rounded-[12px] border border-[#e4e9f2] bg-[#fbfcfe] p-4 sm:p-6">
+            <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+                <h3 class="text-[20px] font-semibold text-[#101828]">Proceso de búsqueda y reserva de taller</h3>
+                <button type="button" id="reserva-open" class="inline-flex items-center gap-2 rounded-full border border-[#315CFF] bg-white px-4 py-2 text-[13px] font-semibold text-[#315CFF] transition hover:bg-[#315CFF]/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#315CFF]" aria-haspopup="dialog">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7M10 21H3v-7M21 3l-8 8M3 21l8-8"/></svg>
+                    Ampliar diagrama
+                </button>
+            </div>
+            <div class="overflow-x-auto rounded-[8px] border border-[#e4e9f2] bg-white p-3 sm:p-4" tabindex="0" role="region" aria-label="Diagrama de proceso, desplazable horizontalmente">
+                <img src="../assets/projects/seller/proceso-reserva.svg" alt="Diagrama del proceso de búsqueda y reserva de taller, en dos filas de lectura de izquierda a derecha: buscar servicio, aplicar filtros, revisar opciones, consultar detalle del taller; luego iniciar reserva, revisar resumen y reserva confirmada. Cuatro decisiones propuestas, pendientes de validar, aparecen en ámbar: si hay resultados, si hay disponibilidad, si los datos están completos y si la reserva fue confirmada." width="1200" height="560" loading="lazy" class="block h-auto w-full min-w-[820px]" />
+            </div>
+            <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-[#475467]">
+                <span class="inline-flex items-center gap-2"><i class="inline-block h-3 w-3 rounded-full bg-[#315CFF]"></i>Recorrido documentado</span>
+                <span class="inline-flex items-center gap-2"><i class="inline-block h-3 w-3 rounded-full border-2 border-dashed border-[#d97706] bg-[#fff8eb]"></i>Casuísticas propuestas · por validar</span>
+            </div>
+        </div>
+
+        <div class="mt-5 flex flex-col gap-1 rounded-[10px] bg-[#315CFF]/[0.07] px-5 py-4 sm:flex-row sm:items-center sm:gap-5">
+            <span class="inline-flex items-center gap-2 text-[14px] font-semibold text-[#315CFF]"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Criterio de diseño</span>
+            <p class="text-[14px] leading-[1.5] text-[#475569]">Conectar la información del taller con la reserva para que el conductor decida con contexto.</p>
+        </div>
+
+        <ol class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-0">
+            <li class="md:pr-8"><span class="text-[15px] font-bold text-[#315CFF]">01</span><h3 class="mt-2 text-[17px] font-semibold text-[#101828]">Facilitar el descubrimiento</h3><p class="mt-1 text-[14px] leading-[1.5] text-[#667085]">Encontrar opciones relevantes para el vehículo.</p></li>
+            <li class="md:border-l md:border-[#e4e9f2] md:px-8"><span class="text-[15px] font-bold text-[#315CFF]">02</span><h3 class="mt-2 text-[17px] font-semibold text-[#101828]">Dar contexto para elegir</h3><p class="mt-1 text-[14px] leading-[1.5] text-[#667085]">Servicios, calificaciones y disponibilidad.</p></li>
+            <li class="md:border-l md:border-[#e4e9f2] md:pl-8"><span class="text-[15px] font-bold text-[#315CFF]">03</span><h3 class="mt-2 text-[17px] font-semibold text-[#101828]">Clarificar la confirmación</h3><p class="mt-1 text-[14px] leading-[1.5] text-[#667085]">Saber si la reserva quedó registrada.</p></li>
+        </ol>
+        <p class="mt-8 border-t border-[#e4e9f2] pt-4 text-[12px] leading-[1.5] text-[#667085]">Las rutas alternativas son propuestas para revisión; no representan validaciones ejecutadas.</p>
+
+        <dialog id="reserva-dialog" aria-labelledby="reserva-dialog-title" style="width:min(1300px,98vw);max-height:94vh;padding:0;border:0;border-radius:12px;background:#fff;overflow:hidden">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid #e4e9f2">
+                <h3 id="reserva-dialog-title" class="text-[17px] font-semibold text-[#101828]">Proceso de búsqueda y reserva de taller</h3>
+                <button type="button" id="reserva-close" class="rounded-full border border-[#315CFF] px-4 py-1.5 text-[13px] font-semibold text-[#315CFF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#315CFF]">Cerrar</button>
+            </div>
+            <div style="overflow:auto;max-height:calc(94vh - 62px);padding:16px;touch-action:pan-x pan-y pinch-zoom" tabindex="0">
+                <img src="../assets/projects/seller/proceso-reserva.svg" alt="" width="1200" height="560" style="display:block;width:100%;height:auto;max-height:calc(94vh - 110px);object-fit:contain" />
+            </div>
+        </dialog>
+        <script>
+        (function () {
+            var d = document.getElementById("reserva-dialog"), o = document.getElementById("reserva-open"), c = document.getElementById("reserva-close");
+            if (!d || !o || !c || !d.showModal) return;
+            o.addEventListener("click", function () { d.showModal(); });
+            c.addEventListener("click", function () { d.close(); });
+            d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+            d.addEventListener("close", function () { o.focus(); });
+        })();
+        </script>
+    </section>
+
+    <!-- ================= SISTEMA DE DISEÑO ================= -->
+        <section class="nb-host mx-auto w-[90%] max-w-grid py-10">
+            <span class="nbp nbp-ui" style="bottom:4px;left:2px" aria-hidden="true"></span>
+            <div class="grid grid-cols-1 gap-6 lg:grid-cols-[260px_1fr] lg:items-start">
+                <!-- Introducción -->
+                <div>
+                    <div class="mb-3 flex items-center gap-2">
+                        <span class="h-1.5 w-1.5 rounded-full" style="background:#00aeef"></span>
+                        <span class="text-[10.5px] font-bold uppercase tracking-[0.15em]" style="color:#00aeef">Sistema de diseño</span>
+                    </div>
+                    <h2 class="mb-3 text-[24px] font-bold leading-[1.2] sm:text-[30px]">Una experiencia consistente para <span style="color:#00aeef">conductores y proveedores.</span></h2>
+                    <p class="mb-4 text-[13px] leading-[1.55] text-[#64748b]">Una base visual clara y consistente.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full" style="background:#00aeef1a"><span class="ic" data-icon="success" style="font-size:11px;color:#00aeef"></span></span>Componentes reutilizables</li>
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full" style="background:#00aeef1a"><span class="ic" data-icon="success" style="font-size:11px;color:#00aeef"></span></span>Patrones consistentes</li>
+                        <li class="flex items-center gap-2 text-[12.5px] font-medium text-[#101828]"><span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full" style="background:#00aeef1a"><span class="ic" data-icon="success" style="font-size:11px;color:#00aeef"></span></span>Experiencia escalable</li>
+                    </ul>
+                </div>
+
+                <!-- Panel Design System -->
+                <div class="rounded-[20px] border border-[#eef1f5] bg-[#fbfbfc] p-4">
+                    <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                        <!-- Colores -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Colores</h3>
+                            <div class="mb-2.5 grid grid-cols-4 gap-1.5">
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full" style="background:#00aeef"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Primario</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full" style="background:#101828"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Navy</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full border border-[#e4e8ee]" style="background:#f6f7f9"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Superficie</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full" style="background:#5b6573"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Texto</span>
+                                </div>
+                            </div>
+                            <div class="mb-2 border-t border-[#eef1f5]"></div>
+                            <div class="grid grid-cols-4 gap-1.5">
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full" style="background:#16a34a"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Completada</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full" style="background:#d97706"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">En revisión</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full" style="background:#dc2626"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Rechazada</span>
+                                </div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <span class="h-6 w-6 rounded-full" style="background:#00aeef"></span>
+                                    <span class="text-[8px] font-semibold text-[#94a3b8]">Info.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tipografía -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Tipografía</h3>
+                            <div class="mb-2 text-[28px] font-bold leading-none text-[#101828]">Aa</div>
+                            <p class="mb-2.5 text-[11px] font-semibold text-[#64748b]">Poppins</p>
+                            <div class="space-y-1 border-t border-[#eef1f5] pt-2">
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class="font-bold text-[#101828]">H1</span><span>Bold · 48px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class="font-bold text-[#101828]">H2</span><span>Bold · 32px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class="font-semibold text-[#101828]">H3</span><span>Semibold · 24px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class=" text-[#101828]">Body</span><span>Regular · 16px</span></div>
+                                <div class="flex items-center justify-between text-[10px] text-[#64748b]"><span class=" text-[#101828]">Caption</span><span>Regular · 14px</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Componentes -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Componentes</h3>
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold text-white" style="background:#00aeef">Publicar oferta <span class="ic" data-icon="arrow-up-right" style="font-size:10px"></span></div>
+                                <div class="flex items-center justify-center rounded-full border border-[#e4e8ee] px-3 py-1.5 text-[10.5px] font-semibold text-[#101828]">Ver detalles</div>
+                                <div class="flex items-center gap-1.5 rounded-full border border-[#e4e8ee] bg-[#f6f7f9] px-3 py-1.5 text-[10.5px] text-[#94a3b8]"><span class="ic" data-icon="research" style="font-size:11px;color:#94a3b8"></span>Buscar servicios, productos...</div>
+                                <div class="flex items-center justify-between rounded-full border border-[#e4e8ee] px-3 py-1.5 text-[10.5px] text-[#101828]">Seleccionar opción<span class="text-[#94a3b8]">▾</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                        <!-- Estados operativos -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4 sm:col-span-2">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Estados operativos</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold" style="background:#16a34a1a;color:#16a34a"><span class="h-1.5 w-1.5 rounded-full" style="background:#16a34a"></span>Completada</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold" style="background:#d977061a;color:#d97706"><span class="h-1.5 w-1.5 rounded-full" style="background:#d97706"></span>En revisión</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold" style="background:#dc26261a;color:#dc2626"><span class="h-1.5 w-1.5 rounded-full" style="background:#dc2626"></span>Rechazada</span>
+                                <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold" style="background:#00aeef1a;color:#00aeef"><span class="h-1.5 w-1.5 rounded-full" style="background:#00aeef"></span>Información</span>
+                            </div>
+                        </div>
+
+                        <!-- Iconografía -->
+                        <div class="rounded-[14px] border border-[#eef1f5] bg-white p-4">
+                            <h3 class="mb-1 text-[13px] font-bold text-[#101828]">Iconografía</h3>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="seller" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="process" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="delivery" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="calendar" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="location" style="font-size:13px;color:#101828"></span></span>
+                                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f6f7f9]"><span class="ic" data-icon="warning" style="font-size:13px;color:#101828"></span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra inferior -->
+            <div class="mt-4 flex flex-col gap-3 rounded-[16px] border border-[#eef1f5] bg-[#f6f7f9] px-6 py-4 sm:flex-row sm:items-center sm:gap-6">
+                <div class="flex flex-shrink-0 items-center gap-3">
+                    <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full" style="background:#00aeef1a"><span class="ic" data-icon="design-systems" style="font-size:15px;color:#00aeef"></span></span>
+                    <span class="text-[12.5px] font-bold text-[#101828]">Un sistema visual al servicio de las interfaces del caso.</span>
+                </div>
+                <div class="hidden h-8 w-px bg-[#e4e8ee] sm:block"></div>
+            </div>
+        </section>
+        </div>
+
+    <!-- ================= MOCKUP FINAL ================= -->
+    <!-- GALERÍA SELLER CENTER -->
+<section class="mx-auto flex w-[90%] max-w-grid flex-col items-center px-0 pb-12 pt-20 text-center">
+
+    <!-- Encabezado -->
+    <div class="mb-12 max-w-[800px]">
+        <span class="mb-8 block text-[11px] font-bold uppercase tracking-[0.15em] text-royal">
+            GALERÍA DE IMÁGENES
+        </span>
+
+        <h2 class="mb-6 text-[24px] font-bold leading-[1.2] text-[#101828] sm:text-[30px]">
+            Del descubrimiento a la reserva o compra.
+        </h2>
+
+        <div class="flex flex-wrap justify-center gap-4">
+            <span class="rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569]">
+                Gestión de mantenimiento
+            </span>
+
+            <span class="hidden rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569] md:block">
+                Talleres geolocalizados
+            </span>
+
+            <span class="hidden rounded-full border border-[#e0e5ec] bg-[#f3f5f8] px-[22px] py-2 text-[12px] font-medium text-[#475569] md:block">
+                Seguimiento de órdenes
+            </span>
+        </div>
+    </div>
+
+
+
+    <!-- GALERÍA -->
+    <div class="mx-auto w-full max-w-[1050px]">
+
+        <!-- FILA 01 -->
+        <div
+            class="
+                grid
+                grid-cols-1
+                items-center
+                gap-6
+
+                md:h-[320px]
+                md:grid-cols-[330fr_555fr_135fr]
+                md:gap-[15px]
+            "
+        >
+
+            <!-- 01 — 3 celulares -->
+            <button
+                type="button"
+                class="seller-gallery-item flex h-full w-full items-center justify-center"
+                data-index="0"
+            >
+                <img width="2000" height="1410"
+                    loading="lazy"
+                    src="../assets/projects/seller/1seller.webp"
+                    alt="Seller Center — selección de vehículo, talleres y detalle de mantenimiento"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 02 — Laptop -->
+            <button
+                type="button"
+                class="seller-gallery-item flex h-full w-full items-center justify-center"
+                data-index="1"
+            >
+                <img width="1586" height="992"
+                    loading="lazy"
+                    src="../assets/projects/seller/2seller.webp"
+                    alt="Seller Center — calendario y gestión de órdenes"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 03 — Celular -->
+            <button
+                type="button"
+                class="seller-gallery-item flex h-full w-full items-center justify-center"
+                data-index="2"
+            >
+                <img width="951" height="1654"
+                    loading="lazy"
+                    src="../assets/projects/seller/3seller.webp"
+                    alt="Seller Center — detalle de taller y agendamiento"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+        </div>
+
+
+        <!-- FILA 02 -->
+        <div
+            class="
+                mt-10
+                grid
+                grid-cols-1
+                items-center
+                gap-6
+
+                md:h-[320px]
+                md:grid-cols-[510fr_390fr_120fr]
+                md:gap-[15px]
+            "
+        >
+
+            <!-- 04 — Laptop -->
+            <button
+                type="button"
+                class="seller-gallery-item flex h-full w-full items-center justify-center"
+                data-index="3"
+            >
+                <img width="1543" height="1019"
+                    loading="lazy"
+                    src="../assets/projects/seller/4seller.webp"
+                    alt="Seller Center — gestión de talleres y operaciones"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 05 — 3 celulares -->
+            <button
+                type="button"
+                class="seller-gallery-item flex h-full w-full items-center justify-center"
+                data-index="4"
+            >
+                <img width="1536" height="1024"
+                    loading="lazy"
+                    src="../assets/projects/seller/5seller.webp"
+                    alt="Seller Center — proceso de mantenimiento, estados y selección de vehículo"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+
+            <!-- 06 — Celular -->
+            <button
+                type="button"
+                class="seller-gallery-item flex h-full w-full items-center justify-center"
+                data-index="5"
+            >
+                <img width="1023" height="1537"
+                    loading="lazy"
+                    src="../assets/projects/seller/6seller.webp"
+                    alt="Seller Center — seguimiento y estado del servicio"
+                    class="
+                        block
+                        max-h-full
+                        max-w-full
+                        cursor-zoom-in
+                        object-contain
+                        transition-all
+                        duration-300
+                        ease-out
+                        hover:scale-[1.04]
+                        hover:drop-shadow-[0_16px_24px_rgba(16,24,40,0.14)]
+                    "
+                />
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================
+     LIGHTBOX SELLER CENTER
+=================================== -->
+
+<div id="sellerLightbox" class="seller-lightbox" aria-hidden="true">
+
+    <!-- Cerrar -->
+    <button
+        id="sellerLightboxClose"
+        type="button"
+        class="seller-lightbox-close"
+        aria-label="Cerrar galería"
+    >
+        ×
+    </button>
+
+
+    <!-- Anterior -->
+    <button
+        id="sellerLightboxPrev"
+        type="button"
+        class="seller-lightbox-arrow seller-lightbox-prev"
+        aria-label="Imagen anterior"
+    >
+        ‹
+    </button>
+
+
+    <!-- Contenido -->
+    <div class="seller-lightbox-content">
+
+        <div class="seller-lightbox-image-wrapper">
+            <img
+                id="sellerLightboxImage"
+                src=""
+                alt=""
+                class="seller-lightbox-image"
+            />
+        </div>
+
+        <p
+            id="sellerLightboxCaption"
+            class="seller-lightbox-caption"
+        ></p>
+
+        <div
+            id="sellerLightboxCounter"
+            class="seller-lightbox-counter"
+        >
+            1 / 6
+        </div>
+
+    </div>
+
+
+    <!-- Siguiente -->
+    <button
+        id="sellerLightboxNext"
+        type="button"
+        class="seller-lightbox-arrow seller-lightbox-next"
+        aria-label="Imagen siguiente"
+    >
+        ›
+    </button>
+
+</div>
+
+
+<style>
+
+    .seller-lightbox {
+        position: fixed;
+        inset: 0;
+
+        width: 100%;
+        height: 100%;
+
+        z-index: 999999;
+
+        display: none;
+        align-items: center;
+        justify-content: center;
+
+        background: rgba(15, 23, 42, 0.94);
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        padding: 40px 80px;
+    }
+
+
+    .seller-lightbox.is-open {
+        display: flex;
+    }
+
+
+    /* CONTENIDO */
+
+    .seller-lightbox-content {
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        pointer-events: none;
+    }
+
+
+    /* IMAGEN */
+
+    .seller-lightbox-image-wrapper {
+        width: min(900px, 72vw);
+        height: min(620px, 68vh);
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .seller-lightbox-image {
+        display: block;
+
+        max-width: 100%;
+        max-height: 100%;
+
+        width: auto;
+        height: auto;
+
+        object-fit: contain;
+
+        border-radius: 14px;
+
+        filter:
+            drop-shadow(
+                0 30px 60px rgba(0, 0, 0, 0.35)
+            );
+
+        opacity: 1;
+
+        transition:
+            opacity 180ms ease,
+            transform 220ms ease;
+
+        pointer-events: auto;
+    }
+
+
+    /* CAPTION */
+
+    .seller-lightbox-caption {
+        margin-top: 24px;
+        margin-bottom: 0;
+
+        font-size: 13px;
+        font-weight: 500;
+        line-height: 1.4;
+
+        color: rgba(255, 255, 255, 0.75);
+
+        text-align: center;
+    }
+
+
+    /* CONTADOR */
+
+    .seller-lightbox-counter {
+        margin-top: 12px;
+
+        padding: 7px 14px;
+
+        border-radius: 999px;
+
+        background: rgba(0, 0, 0, 0.30);
+
+        color: #ffffff;
+
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+
+    /* CERRAR */
+
+    .seller-lightbox-close {
+        position: absolute;
+
+        top: 32px;
+        right: 40px;
+
+        width: 48px;
+        height: 48px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border: 0;
+        border-radius: 999px;
+
+        background: rgba(255, 255, 255, 0.10);
+
+        color: white;
+
+        font-size: 30px;
+        font-weight: 300;
+        line-height: 1;
+
+        cursor: pointer;
+
+        transition:
+            background 180ms ease,
+            transform 180ms ease;
+    }
+
+
+    .seller-lightbox-close:hover {
+        background: rgba(255, 255, 255, 0.18);
+        transform: scale(1.06);
+    }
+
+
+    /* FLECHAS */
+
+    .seller-lightbox-arrow {
+        position: absolute;
+        top: 50%;
+
+        width: 52px;
+        height: 52px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        transform: translateY(-50%);
+
+        border: 0;
+        border-radius: 999px;
+
+        background: rgba(255, 255, 255, 0.10);
+
+        color: #ffffff;
+
+        font-size: 34px;
+        font-weight: 300;
+
+        cursor: pointer;
+
+        transition:
+            background 180ms ease,
+            transform 180ms ease;
+    }
+
+
+    .seller-lightbox-arrow:hover {
+        background: rgba(255, 255, 255, 0.18);
+    }
+
+
+    .seller-lightbox-prev {
+        left: 40px;
+    }
+
+
+    .seller-lightbox-next {
+        right: 40px;
+    }
+
+
+    /* MOBILE */
+
+    @media (max-width: 768px) {
+
+        .seller-lightbox {
+            padding: 24px;
+        }
+
+        .seller-lightbox-image-wrapper {
+            width: 88vw;
+            height: 65vh;
+        }
+
+        .seller-lightbox-prev {
+            left: 12px;
+        }
+
+        .seller-lightbox-next {
+            right: 12px;
+        }
+
+        .seller-lightbox-arrow {
+            width: 44px;
+            height: 44px;
+
+            font-size: 28px;
+        }
+
+        .seller-lightbox-close {
+            top: 20px;
+            right: 20px;
+
+            width: 44px;
+            height: 44px;
+        }
+
+        .seller-lightbox-caption {
+            margin-top: 18px;
+        }
+    }
+
+</style>
+
+
+<script>
+
+    const sellerGallery = [
+
+        {
+            src: "../assets/projects/seller/1seller.webp",
+            caption: "Selección de vehículo, talleres y mantenimiento"
+        },
+
+        {
+            src: "../assets/projects/seller/2seller.webp",
+            caption: "Calendario y gestión de órdenes"
+        },
+
+        {
+            src: "../assets/projects/seller/3seller.webp",
+            caption: "Detalle del taller y agendamiento"
+        },
+
+        {
+            src: "../assets/projects/seller/4seller.webp",
+            caption: "Gestión operativa de talleres"
+        },
+
+        {
+            src: "../assets/projects/seller/5seller.webp",
+            caption: "Proceso de mantenimiento y estados"
+        },
+
+        {
+            src: "../assets/projects/seller/6seller.webp",
+            caption: "Seguimiento del servicio"
+        }
+
+    ];
+
+
+    const sellerLightbox =
+        document.getElementById("sellerLightbox");
+
+
+    const sellerLightboxImage =
+        document.getElementById("sellerLightboxImage");
+
+
+    const sellerLightboxCaption =
+        document.getElementById("sellerLightboxCaption");
+
+
+    const sellerLightboxCounter =
+        document.getElementById("sellerLightboxCounter");
+
+
+    const sellerLightboxClose =
+        document.getElementById("sellerLightboxClose");
+
+
+    const sellerLightboxPrev =
+        document.getElementById("sellerLightboxPrev");
+
+
+    const sellerLightboxNext =
+        document.getElementById("sellerLightboxNext");
+
+
+    const sellerGalleryItems =
+        document.querySelectorAll(".seller-gallery-item");
+
+
+    let currentSellerIndex = 0;
+
+
+    function renderSellerLightbox() {
+
+        const item =
+            sellerGallery[currentSellerIndex];
+
+
+        sellerLightboxImage.style.transform =
+            "scale(0.98)";
+
+
+        setTimeout(() => {
+
+            sellerLightboxImage.src =
+                item.src;
+
+
+            sellerLightboxCaption.textContent =
+                item.caption;
+
+
+            sellerLightboxCounter.textContent =
+                `${currentSellerIndex + 1} / ${sellerGallery.length}`;
+
+
+            sellerLightboxImage.style.transform =
+                "scale(1)";
+
+        }, 100);
+
+    }
+
+
+    function openSellerLightbox(index) {
+
+        currentSellerIndex = index;
+
+
+        renderSellerLightbox();
+
+
+        sellerLightbox.classList.add(
+            "is-open"
+        );
+
+
+        sellerLightbox.setAttribute(
+            "aria-hidden",
+            "false"
+        );
+
+
+        document.body.style.overflow =
+            "hidden";
+    }
+
+
+    function closeSellerLightbox() {
+
+        sellerLightbox.classList.remove(
+            "is-open"
+        );
+
+
+        sellerLightbox.setAttribute(
+            "aria-hidden",
+            "true"
+        );
+
+
+        document.body.style.overflow =
+            "";
+    }
+
+
+    function nextSellerImage() {
+
+        currentSellerIndex =
+            (currentSellerIndex + 1)
+            %
+            sellerGallery.length;
+
+
+        renderSellerLightbox();
+    }
+
+
+    function previousSellerImage() {
+
+        currentSellerIndex =
+            (
+                currentSellerIndex
+                - 1
+                + sellerGallery.length
+            )
+            %
+            sellerGallery.length;
+
+
+        renderSellerLightbox();
+    }
+
+
+    sellerGalleryItems.forEach(
+        (item) => {
+
+            item.addEventListener(
+                "click",
+                () => {
+
+                    openSellerLightbox(
+                        Number(
+                            item.dataset.index
+                        )
+                    );
+
+                }
+            );
+
+        }
+    );
+
+
+    sellerLightboxClose.addEventListener(
+        "click",
+        closeSellerLightbox
+    );
+
+
+    sellerLightboxNext.addEventListener(
+        "click",
+        nextSellerImage
+    );
+
+
+    sellerLightboxPrev.addEventListener(
+        "click",
+        previousSellerImage
+    );
+
+
+    sellerLightbox.addEventListener(
+        "click",
+        (event) => {
+
+            if (
+                event.target === sellerLightbox
+            ) {
+
+                closeSellerLightbox();
+
+            }
+
+        }
+    );
+
+
+    document.addEventListener(
+        "keydown",
+        (event) => {
+
+            if (
+                !sellerLightbox
+                    .classList
+                    .contains("is-open")
+            ) {
+
+                return;
+
+            }
+
+
+            if (event.key === "Escape") {
+
+                closeSellerLightbox();
+
+            }
+
+
+            if (
+                event.key === "ArrowRight"
+            ) {
+
+                nextSellerImage();
+
+            }
+
+
+            if (
+                event.key === "ArrowLeft"
+            ) {
+
+                previousSellerImage();
+
+            }
+
+        }
+    );
+
+</script>
+
+    <!-- ================= NAV PROYECTOS ================= -->
+
+    <!-- ================= FOOTER ================= -->
+    </main>
+
+    <footer class="w-full border-t border-[#e9edf2] bg-card py-14">
+        <div class="mx-auto flex w-[90%] max-w-grid flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
+            <div>
+                <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">
+                    <span class="flex h-7 w-7 items-center justify-center rounded-[9px] bg-primary text-[#ffffff]"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path></svg></span>
+                    <span class="text-[18px] font-bold text-[#101828]">Jose Carlos Meza Portfolio</span>
+                </div>
+                <p class="max-w-full text-[14px] leading-[1.6] text-[#64748b] md:max-w-[400px]">
+                    Diseño de producto orientado a datos: research, UX y decisiones medibles.
+                </p>
+            </div>
+            <div class="text-center md:text-right">
+                <h3 class="mb-6 text-[18px] font-semibold text-[#101828]">¿Trabajamos juntos?</h3>
+                <div class="flex justify-center gap-4 md:justify-end">
+                    <a href="mailto:mezasalaman@gmail.com" aria-label="Enviar email" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/jose-carlos-meza-27437b248/" aria-label="LinkedIn (se abre en otra pestaña)" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffffff" class="opacity-90 group-hover:opacity-100"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H17v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H10z"></path></svg>
+                    </a>
+                    <a href="about.html" aria-label="Sobre mí" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/site.js"></script>
+    <script src="../assets/icons.js"></script>
+    <script src="../assets/diagram-modal.js"></script>
+</body>
+
+</html>

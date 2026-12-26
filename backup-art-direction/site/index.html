@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carlos Meza | Product Designer</title>
+    <link rel="canonical" href="https://mezasalaman.github.io/BETA/" />
+    <meta name="description" content="Carlos Meza — Product Designer especializado en experiencia, métricas y funcionalidad. Portafolio de proyectos de diseño de producto." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23315CFF'/%3E%3Cpath d='m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Carlos Meza | Product Designer" />
+    <meta property="og:description" content="Carlos Meza — Product Designer especializado en experiencia, métricas y funcionalidad. Portafolio de proyectos de diseño de producto." />
+    <meta property="og:image" content="assets/projects/food-hero.webp" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind via CDN + configuración y estilos compartidos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/tw-config.js"></script>
+    <link rel="stylesheet" href="assets/portfolio.css?v=4" />
+    <link rel="stylesheet" href="assets/notebook.css?v=7" />
+    <link rel="stylesheet" href="assets/project-card.css?v=3" />
+    <link rel="stylesheet" href="assets/project-card-blue.css?v=3" />
+    <script defer src="assets/analytics.js"></script>
+</head>
+
+<body class="nb nb-home bg-ink font-sans text-[#101828] antialiased">
+    <a href="#main" class="skip-link">Saltar al contenido</a>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="sticky top-0 z-[9999] w-full bg-ink">
+        <div class="mx-auto max-w-[1150px] px-5">
+            <div class="flex w-full items-center justify-between border-b border-hairline py-6">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-3">
+                    <span class="flex h-[34px] w-[34px] items-center justify-center rounded-[10px] bg-primary text-[#ffffff]"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path></svg></span>
+                    <span class="text-[18px] font-bold text-[#101828]">Carlos Meza</span>
+                </a>
+
+                <!-- Enlaces -->
+                <ul class="hidden items-center gap-10 md:flex">
+                    <li class="dropdown-trigger relative py-2.5">
+                        <a href="#proyectos" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Proyectos</a>
+                    </li>
+                    <li><a href="pages/about.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Sobre mí</a></li>
+                    <li><a href="pages/experiencia.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Experiencia</a></li>
+                    <li><a href="pages/cv.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">CV</a></li>
+                    <li><a href="pages/contacto.html" class="nav-underline text-[15px] text-[#101828] transition-colors hover:text-primary">Contacto</a></li>
+                </ul>
+                <button type="button" data-menu-toggle aria-label="Abrir menú" class="flex h-10 w-10 items-center justify-center md:hidden">
+                    <span class="relative block h-[2px] w-6 rounded bg-white before:absolute before:-top-2 before:left-0 before:h-[2px] before:w-6 before:rounded before:bg-white before:content-[''] after:absolute after:top-2 after:left-0 after:h-[2px] after:w-6 after:rounded after:bg-white after:content-['']"></span>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden border-b border-hairline pb-4 md:!hidden">
+                <a href="#proyectos" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Proyectos</a>
+                <a href="pages/about.html" class="mt-1 block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Sobre mí</a>
+                <a href="pages/experiencia.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Experiencia</a>
+                <a href="pages/cv.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">CV</a>
+                <a href="pages/contacto.html" class="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-[#101828] hover:bg-[#f3f5f8]">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main" tabindex="-1">
+        <!-- ================= HERO ================= -->
+        <section class="hero-c relative">
+            <!-- Decoración (a ambos lados, aria-hidden) -->
+            <div class="hc-deco" aria-hidden="true">
+                <span class="hc-item hc-wire"><svg class="hc-svg" viewBox="0 0 88 68" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7 Q4 3.5 8 3.5 L79 4.5 Q83 4.5 83 8 L82 59 Q82 63 78 63 L8 62.5 Q4 62.5 4 58.5 Z" stroke="#315CFF" stroke-width="1.8"/><path d="M4.5 17 L82.5 17.5" stroke="#315CFF" stroke-width="1.6"/><circle cx="11" cy="10.5" r="1.4" stroke="#101828" stroke-width="1.3"/><circle cx="17" cy="10.5" r="1.4" stroke="#101828" stroke-width="1.3"/><circle cx="23" cy="10.5" r="1.4" stroke="#101828" stroke-width="1.3"/><path d="M11 23.5 L39 23.5 L39 46 L11 46.5 Z" stroke="#101828" stroke-width="1.5"/><path d="M11.5 24 L38.5 45.5 M38.5 24.5 L11.5 45.5" stroke="#101828" stroke-width="1.2"/><path d="M46 26 L74 26 M46 33 L69 33.5 M46 40 L60 40" stroke="#315CFF" stroke-width="1.6"/><path d="M46 49 L70 49 L70 57 L46.5 57.5 Z" stroke="#101828" stroke-width="1.5" fill="#FFD34E"/></svg></span>
+                <span class="hc-item hc-chart"><svg class="hc-svg" viewBox="0 0 100 66" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 L7.5 57 L94 56.5" stroke="#101828" stroke-width="1.7"/><path d="M11 48 L27 37 L41 43.5 L59 25 L75 29.5 L90 11" stroke="#315CFF" stroke-width="2.1"/><path d="M80.8 14.9 L90 11 L88.1 20.8" stroke="#315CFF" stroke-width="2.1"/><circle cx="27" cy="37" r="2.3" fill="#ffffff" stroke="#315CFF" stroke-width="1.6"/><circle cx="41" cy="43.5" r="2.3" fill="#ffffff" stroke="#315CFF" stroke-width="1.6"/><circle cx="59" cy="25" r="2.3" fill="#ffffff" stroke="#315CFF" stroke-width="1.6"/><circle cx="75" cy="29.5" r="2.5" fill="#FFD34E" stroke="#101828" stroke-width="1.5"/><path d="M14 60.5 L14 64 M34 60.5 L34 64 M54 60.5 L54 64 M74 60.5 L74 64" stroke="#101828" stroke-width="1.3"/></svg></span>
+                <span class="hc-item hc-cursor"><svg class="hc-svg" viewBox="0 0 64 66" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 9 L16.5 47 L25.5 38.5 L32 54 L38.5 51 L32 36 L44.5 36 Z" fill="#ffffff" stroke="#101828" stroke-width="1.9"/><path d="M9 5 L4.5 1.5 M16 2.5 L16 -1.5 M8 12.5 L3 13.5" stroke="#315CFF" stroke-width="1.8"/><circle cx="16" cy="9" r="10.5" stroke="#FFD34E" stroke-width="1.7" stroke-dasharray="3 3.5"/></svg></span>
+                <span class="hc-item hc-star"><svg class="hc-svg" viewBox="0 0 46 46" aria-hidden="true"><path d="M23 3 L28 18 L43 23 L28 28 L23 43 L18 28 L3 23 L18 18 Z" fill="#FFD34E" stroke="#171717" stroke-width="2.5" stroke-linejoin="round"/></svg></span>
+                <span class="hc-item hc-arrow"><svg class="hc-svg" viewBox="0 0 98 66" aria-hidden="true"><path d="M94 58 C 74 8, 36 4, 10 30" fill="none" stroke="#315CFF" stroke-width="3.2" stroke-linecap="round"/><path d="M21.5 26.5 L10 30 L13.5 18.5" fill="none" stroke="#315CFF" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+                <span class="hc-item hc-flow"><svg class="hc-svg" viewBox="0 0 150 40" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="20" r="8" stroke="#101828" stroke-width="1.8" fill="#FFD34E"/><path d="M21 20.5 Q34 19 47 20" stroke="#101828" stroke-width="1.8"/><path d="M42 16 L48 20 L42 24" stroke="#101828" stroke-width="1.8"/><path d="M51 11 L77 10.5 Q79 10.5 79 13 L78.5 27 Q78.5 29.5 76 29.5 L52 30 Q50 30 50.5 27.5 Z" stroke="#315CFF" stroke-width="1.8"/><path d="M80 20 Q92 21.5 103 20" stroke="#101828" stroke-width="1.8"/><path d="M98 16 L104 20 L98 24" stroke="#101828" stroke-width="1.8"/><path d="M116 7.5 L128.5 20 L116 32.5 L103.5 20 Z" stroke="#101828" stroke-width="1.8"/><path d="M62 18 L68 18 M62 23 L66 23" stroke="#315CFF" stroke-width="1.5"/></svg></span>
+                <span class="hc-item hc-t1"><span class="hi-tag"><span class="hi-dot"></span>UX</span></span>
+                <span class="hc-item hc-t2"><span class="hi-tag"><span class="hi-dot"></span>IA</span></span>
+                <span class="hc-item hc-t3"><span class="hi-tag"><span class="hi-dot"></span>Research</span></span>
+                <span class="hc-item hc-t4"><span class="hi-tag"><span class="hi-dot"></span>E-commerce</span></span>
+            </div>
+
+            <div class="hc-inner">
+                <span class="nb-sticker nb-sticker--sun nb-cover hc-cover">The Product Design Notebook</span>
+
+                <h1 class="hc-title">
+                    <span class="hc-hola">Hola, soy<span class="hc-mtag hc-mtag--l" aria-hidden="true"><span class="hi-tag"><span class="hi-dot"></span>UX</span></span><span class="hc-mtag hc-mtag--r" aria-hidden="true"><span class="hi-tag"><span class="hi-dot"></span>IA</span></span></span>
+                    <span class="name-hero text-primary">Carlos Meza</span>
+                </h1>
+
+                <p class="hc-desc">
+                    <strong class="font-semibold text-[#101828]">Product Design Semi Senior.</strong> Diseño experiencias de producto con research, estrategia y datos.
+                </p>
+
+                <img class="hc-char" src="assets/hero-character.png" width="1200" height="368" fetchpriority="high" alt="Ilustración de un diseñador de producto con su laptop, una taza de café, libros y una planta" />
+
+                <div class="hc-cta">
+                    <a href="assets/CV-Jose-Carlos-Meza-Gonzales-ES.pdf" target="_blank"
+                       class="group inline-flex items-center gap-2 rounded-xl bg-accent px-8 py-4 font-semibold text-[#ffffff] transition-transform hover:-translate-y-0.5">
+                        Descargar CV
+                        <span class="transition-transform group-hover:translate-x-1">→</span>
+                    </a>
+                    <a href="https://wa.me/51934865894?text=Hola%20Carlos%2C%20vi%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20crear%20algo%20juntos." target="_blank" rel="noopener"
+                       class="group inline-flex items-center gap-2 rounded-xl border-2 border-primary px-8 py-[14px] font-semibold text-primary transition-all hover:-translate-y-0.5 hover:bg-primary hover:text-[#ffffff]">
+                        Empecemos a crear
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" class="transition-transform group-hover:scale-110"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.717zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= MÉTRICAS ================= -->
+        <section class="nb-host mx-auto max-w-shell px-5 pb-4 pt-2">
+            <span class="nbp nbp-ui" style="top:14px;left:22px" aria-hidden="true"></span>
+            <span class="nbp nbp-symbols" style="top:18px;left:52%" aria-hidden="true"></span>
+            <div class="nbm-head">
+                <div>
+                    <span class="nb-sticker nb-sticker--sun nbm-st"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/></svg>En números</span>
+                    <h2 class="nbm-h">Mi experiencia, en <span class="nbm-mark">impacto</span></h2>
+                </div>
+                <p class="nbm-p">Un resumen de mi trayectoria diseñando, validando y escalando productos digitales.</p>
+            </div>
+            <div class="nbm-grid">
+                <div class="nbm-card">
+                    <span class="nbm-ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#101828" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="30" rx="5" fill="#fff"/><path d="M7 19h34" /><path d="M15 6v8M33 6v8"/><rect x="7" y="10" width="34" height="9" rx="5" fill="#DCE6FF" stroke="none"/><path d="M7 19h34"/><path d="M16 30l5 5 11-11" stroke="#315CFF" stroke-width="2.2"/><circle cx="36" cy="12" r="0"/></svg></span>
+                    <div class="nbm-txt">
+                        <span class="nbm-num" data-count="4" data-suffix="+">4+</span>
+                        <span class="nbm-lab">Años de experiencia en producto</span>
+                    </div>
+                </div>
+                <div class="nbm-card">
+                    <span class="nbm-ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#101828" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="22" width="22" height="18" rx="3" fill="#DCE6FF"/><rect x="14" y="14" width="22" height="18" rx="3" fill="#fff"/><rect x="21" y="6" width="22" height="18" rx="3" fill="#FFE590"/><path d="M26 12h12M26 17h8" stroke-width="1.5"/></svg></span>
+                    <div class="nbm-txt">
+                        <span class="nbm-num" data-count="20" data-suffix="+">20+</span>
+                        <span class="nbm-lab">Productos e iniciativas trabajadas</span>
+                    </div>
+                </div>
+                <div class="nbm-card">
+                    <span class="nbm-ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#101828" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40V18l12-6v28" fill="#fff"/><path d="M20 40V22l12-4v22" fill="#DCE6FF"/><path d="M32 40V26l8 2v12" fill="#FFE590"/><path d="M5 40h38"/><path d="M13 22h2M13 28h2M13 34h2M25 28h2M25 34h2" stroke="#315CFF" stroke-width="1.8"/></svg></span>
+                    <div class="nbm-txt">
+                        <span class="nbm-num" data-count="8">8</span>
+                        <span class="nbm-lab">Industrias y contextos de producto</span>
+                    </div>
+                </div>
+                <div class="nbm-card">
+                    <span class="nbm-ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#101828" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="16" r="6" fill="#DCE6FF"/><path d="M6 38c0-6 5-10 11-10s11 4 11 10" fill="#fff"/><circle cx="33" cy="19" r="4.5" fill="#FFE590"/><path d="M30 31c5-1 12 1 12 7" /><path d="M34 8l5 0 0 5" stroke="#315CFF" stroke-width="2"/><path d="M28 14l11-6" stroke="#315CFF" stroke-width="2"/></svg></span>
+                    <div class="nbm-txt">
+                        <span class="nbm-num" data-count="850" data-suffix="K+">850K+</span>
+                        <span class="nbm-lab">Usuarios analizados mediante Product Analytics</span>
+                    </div>
+                </div>
+            </div>
+            </section>
+
+
+        <!-- ================= PROYECTOS ================= -->
+        <section id="proyectos" class="nb-host mx-auto max-w-shell px-5 py-8">
+            <span class="nbp nbp-bars" style="top:124px;right:26px" aria-hidden="true"></span>
+            <div class="nb-tabrow"><span class="nb-tab nb-tab--sun">01</span><span class="nbp nbp-cursor" style="right:112px;bottom:8px;width:34px;height:36px" aria-hidden="true"></span><span class="nb-pn">p. 02</span></div>
+            <div class="mb-[48px]">
+                <h2 class="mb-2.5 text-[28px] font-semibold sm:text-[32px]">Proyectos Destacados</h2>
+                <p class="text-[14px] text-dim">Cuatro casos, del research a las métricas.</p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-2 reveal-img">
+                <!-- FoodDelivery -->
+                <div class="pj-wrap">
+                    <a href="pages/food-delivery.html" class="group relative block overflow-hidden rounded-2xl shadow-drop">
+                        <img width="1663" height="945" loading="lazy" src="assets/projects/food-hero-aimo.jpg" alt="FoodDelivery"
+                             class="h-[300px] w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" />
+                        <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a1530]/85 via-[#0a1530]/15 to-transparent"></span>
+                        <div class="reveal reveal-text-fade pointer-events-none absolute bottom-0 left-0 p-7" style="transition-delay:70ms;">
+                            <h3 class="text-[24px] font-bold text-[#ffffff]">FoodDelivery Case Study</h3>
+                            <span class="mt-1.5 block text-[11px] font-bold uppercase tracking-[0.15em] text-[#ffffff]">Web &amp; E-commerce</span>
+                        </div>
+                    </a>
+                    <div class="pj-paper" aria-hidden="true">
+                        <svg class="pj-clip" viewBox="0 0 20 52" width="18" height="47" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#7b8494" stroke-width="2"/><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#e5e7eb" stroke-width=".7" transform="translate(-.5 0)"/></svg>
+                        <span class="pj-paper__id">FOODDELIVERY</span>
+                        <span class="pj-paper__title">Onboarding y activación de comercios</span>
+                        <span class="pj-paper__rule"></span>
+                    </div>
+                </div>
+
+                <!-- ConDuzko -->
+                <div class="pj-wrap">
+                    <a href="pages/conduzko.html" class="group relative block overflow-hidden rounded-2xl shadow-drop">
+                        <img width="1512" height="1040" loading="lazy" src="assets/conduzko/portada.webp" alt="ConDuzko — marketplace de autos verificados"
+                             class="h-[300px] w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]" />
+                        <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a1530]/85 via-[#0a1530]/15 to-transparent"></span>
+                        <div class="reveal reveal-text-fade pointer-events-none absolute bottom-0 left-0 p-7" style="transition-delay:70ms;">
+                            <h3 class="text-[24px] font-bold text-[#ffffff]">ConDuzko Case Study</h3>
+                            <span class="mt-1.5 block text-[11px] font-bold uppercase tracking-[0.15em] text-[#ffffff]">IA Conversacional · Admin</span>
+                        </div>
+                    </a>
+                    <div class="pj-paper" aria-hidden="true">
+                        <svg class="pj-clip" viewBox="0 0 20 52" width="18" height="47" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#7b8494" stroke-width="2"/><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#e5e7eb" stroke-width=".7" transform="translate(-.5 0)"/></svg>
+                        <span class="pj-paper__id">CONDUZKO</span>
+                        <span class="pj-paper__title">Experiencias conversacionales con IA</span>
+                        <span class="pj-paper__rule"></span>
+                    </div>
+                </div>
+
+                <!-- Satelock -->
+                <div class="pj-wrap">
+                    <a href="pages/satelock.html" class="group relative block overflow-hidden rounded-2xl shadow-drop">
+                        <img width="1707" height="921" loading="lazy" src="assets/projects/satelock-hero.jpg" alt="Satelock"
+                             class="h-[300px] w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" />
+                        <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a1530]/85 via-[#0a1530]/15 to-transparent"></span>
+                        <div class="reveal reveal-text-fade pointer-events-none absolute bottom-0 left-0 p-7" style="transition-delay:70ms;">
+                            <h3 class="text-[24px] font-bold text-[#ffffff]">Satelock Case Study</h3>
+                            <span class="mt-1.5 block text-[11px] font-bold uppercase tracking-[0.15em] text-[#ffffff]">Logística &amp; Seguridad</span>
+                        </div>
+                    </a>
+                    <div class="pj-paper" aria-hidden="true">
+                        <svg class="pj-clip" viewBox="0 0 20 52" width="18" height="47" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#7b8494" stroke-width="2"/><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#e5e7eb" stroke-width=".7" transform="translate(-.5 0)"/></svg>
+                        <span class="pj-paper__id">SATELOCK</span>
+                        <span class="pj-paper__title">Monitoreo de flotas en tiempo real</span>
+                        <span class="pj-paper__rule"></span>
+                    </div>
+                </div>
+
+                <!-- Seller Center -->
+                <div class="pj-wrap">
+                    <a href="pages/SellerCenter.html" class="group relative block overflow-hidden rounded-2xl shadow-drop">
+                        <img width="1536" height="1024" loading="lazy" src="assets/projects/seller-hero-geo.jpg" alt="Seller Center"
+                             class="h-[300px] w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" />
+                        <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a1530]/85 via-[#0a1530]/15 to-transparent"></span>
+                        <div class="reveal reveal-text-fade pointer-events-none absolute bottom-0 left-0 p-7" style="transition-delay:70ms;">
+                            <h3 class="text-[24px] font-bold text-[#ffffff]">Seller Center Case Study</h3>
+                            <span class="mt-1.5 block text-[11px] font-bold uppercase tracking-[0.15em] text-[#ffffff]">Mobile App</span>
+                        </div>
+                    </a>
+                    <div class="pj-paper" aria-hidden="true">
+                        <svg class="pj-clip" viewBox="0 0 20 52" width="18" height="47" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#7b8494" stroke-width="2"/><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#e5e7eb" stroke-width=".7" transform="translate(-.5 0)"/></svg>
+                        <span class="pj-paper__id">SELLER CENTER</span>
+                        <span class="pj-paper__title">Ventas y procesos comerciales móviles</span>
+                        <span class="pj-paper__rule"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= EXPERIENCIA ================= -->
+        <section class="nb-host mx-auto max-w-shell px-5 py-8">
+            <span class="nbp nbp-wire" style="top:122px;right:26px;width:70px;height:54px" aria-hidden="true"></span>
+            <div class="nb-tabrow"><span class="nb-tab nb-tab--pink">02</span><span class="nbp nbp-shapes" style="right:112px;bottom:6px;width:60px;height:28px" aria-hidden="true"></span><span class="nb-pn">p. 03</span></div>
+            <div class="mb-6">
+                <h2 class="mb-2.5 text-[28px] font-semibold sm:text-[32px]">Experiencia Profesional</h2>
+                <p class="text-[14px] text-dim">Cinco roles diseñando y optimizando productos digitales.</p>
+            </div>
+
+            <div class="relative mx-auto max-w-[1050px] pl-[35px] md:pl-[50px]">
+                <!-- Línea vertical -->
+                <span class="nb-rail absolute left-[7px] top-2.5 h-[calc(100%-20px)] w-0.5 bg-hairline"></span>
+
+                <!-- Job -->
+                <div class="nb-job relative mb-10 md:mb-14">
+                    <span class="nb-pin absolute left-[-43px] top-1.5 h-4 w-4 rounded-full bg-primary shadow-glow md:left-[-50px]"></span>
+                    <div class="flex flex-col items-start gap-1 md:flex-row md:items-center md:justify-between md:gap-0">
+                        <h3 class="text-[20px] font-semibold text-[#101828]">Product Designer Mid-Level</h3>
+                        <span class="text-[16px] font-semibold text-primary">Solera | Integratel (Movistar) · Telecomunicaciones</span>
+                    </div>
+                    <span class="my-2 block text-[14px] text-dim md:mb-5">Julio 2026 — Octubre 2026</span>
+                    <ul class="list-disc space-y-4 pl-5 marker:text-dim">
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Lideré estudios de <strong class="font-medium text-[#101828]">usabilidad</strong> (entrevistas, recorridos cognitivos, heurísticas) para mejorar el e-commerce de Movistar.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Analicé el comportamiento de <strong class="font-medium text-[#101828]">miles de usuarios</strong> y los KPIs comerciales para priorizar mejoras.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Diseñé flujos y prototipos web y móviles junto a negocio, desarrollo y QA.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Coordiné iniciativas internas de la marca con equipos multidisciplinarios.</li>
+                    </ul>
+                </div>
+
+                <!-- Job -->
+                <div class="nb-job relative mb-10 md:mb-14">
+                    <span class="nb-pin absolute left-[-43px] top-1.5 h-4 w-4 rounded-full bg-primary shadow-glow md:left-[-50px]"></span>
+                    <div class="flex flex-col items-start gap-1 md:flex-row md:items-center md:justify-between md:gap-0">
+                        <h3 class="text-[20px] font-semibold text-[#101828]">Data-Driven Product Designer</h3>
+                        <span class="text-[16px] font-semibold text-primary">Grupo HNG · Lima - Perú</span>
+                    </div>
+                    <span class="my-2 block text-[14px] text-dim md:mb-5">Diciembre 2025 — Julio 2026</span>
+                    <ul class="list-disc space-y-4 pl-5 marker:text-dim">
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Analicé funnels con <strong class="font-medium text-[#101828]">GA4, Mixpanel y Clarity</strong> para decidir mejoras de conversión.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Rediseñé journeys end-to-end y reduje fricciones <strong class="font-medium text-[#101828]">hasta un 35%</strong>.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Integré IA (Stitch, Claude Design) en discovery y diseño; reduje el handoff <strong class="font-medium text-[#101828]">hasta un 40%</strong>.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Colaboré con Producto e Ingeniería para evaluar impacto, viabilidad y alcance.</li>
+                    </ul>
+                </div>
+
+                <!-- Job -->
+                <div class="nb-job relative mb-10 md:mb-14">
+                    <span class="nb-pin absolute left-[-43px] top-1.5 h-4 w-4 rounded-full bg-primary shadow-glow md:left-[-50px]"></span>
+                    <div class="flex flex-col items-start gap-1 md:flex-row md:items-center md:justify-between md:gap-0">
+                        <h3 class="text-[20px] font-semibold text-[#101828]">UX/UI Designer</h3>
+                        <span class="text-[16px] font-semibold text-primary">Geosatelital · Lima - Perú</span>
+                    </div>
+                    <span class="my-2 block text-[14px] text-dim md:mb-5">Junio 2024 — Octubre 2025</span>
+                    <ul class="list-disc space-y-4 pl-5 marker:text-dim">
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Investigué y observé usuarios de productos de monitoreo y geolocalización.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Rediseñé journeys y flujos operativos y reduje fricciones críticas <strong class="font-medium text-[#101828]">hasta un 35%</strong>.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Validé hipótesis con pruebas de usabilidad, Google Analytics y Hotjar.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Colaboré con Producto e Ingeniería para priorizar e implementar mejoras.</li>
+                    </ul>
+                </div>
+
+                <!-- Job -->
+                <div class="nb-job relative mb-10 md:mb-14">
+                    <span class="nb-pin absolute left-[-43px] top-1.5 h-4 w-4 rounded-full bg-primary shadow-glow md:left-[-50px]"></span>
+                    <div class="flex flex-col items-start gap-1 md:flex-row md:items-center md:justify-between md:gap-0">
+                        <h3 class="text-[20px] font-semibold text-[#101828]">UX/UI Designer</h3>
+                        <span class="text-[16px] font-semibold text-primary">KusKana · Remoto</span>
+                    </div>
+                    <span class="my-2 block text-[14px] text-dim md:mb-5">Enero 2025 — Febrero 2025</span>
+                    <ul class="list-disc space-y-4 pl-5 marker:text-dim">
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Simplifiqué recorridos críticos y mejoré la eficiencia de navegación un <strong class="font-medium text-[#101828]">32%</strong>.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Validé prototipos con pruebas de usabilidad y reduje la complejidad de los flujos un <strong class="font-medium text-[#101828]">30%</strong>.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Reduje retrabajos con Desarrollo un <strong class="font-medium text-[#101828]">35%</strong> bajo Agile/Scrum.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Convertí insights de entrevistas y análisis heurístico en propuestas priorizadas.</li>
+                    </ul>
+                </div>
+
+                <!-- Job -->
+                <div class="nb-job relative mb-0">
+                    <span class="nb-pin absolute left-[-43px] top-1.5 h-4 w-4 rounded-full bg-primary shadow-glow md:left-[-50px]"></span>
+                    <div class="flex flex-col items-start gap-1 md:flex-row md:items-center md:justify-between md:gap-0">
+                        <h3 class="text-[20px] font-semibold text-[#101828]">UX/UI Designer</h3>
+                        <span class="text-[16px] font-semibold text-primary">Level Tour · Remoto</span>
+                    </div>
+                    <span class="my-2 block text-[14px] text-dim md:mb-5">Junio 2023 — Marzo 2024</span>
+                    <ul class="list-disc space-y-4 pl-5 marker:text-dim">
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Rediseñé recorridos móviles críticos y aumenté la eficiencia de uso un <strong class="font-medium text-[#101828]">30%</strong>.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Validé hipótesis con pruebas moderadas y feedback de usuarios antes de implementar.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Reduje retrabajos con Desarrollo un <strong class="font-medium text-[#101828]">35%</strong>.</li>
+                        <li class="pl-2.5 text-[13.5px] leading-[1.6] text-dim md:text-[14.5px]">Analicé el comportamiento móvil para detectar fricciones en tareas críticas.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer id="sobre-mi" class="w-full border-t border-[#e9edf2] bg-card py-14">
+        <span class="nbp nbp-arrow" style="top:42%;left:47%" aria-hidden="true"></span>
+        <div class="mx-auto flex w-[90%] max-w-[1050px] flex-col items-center justify-between gap-10 text-center md:flex-row md:items-start md:text-left">
+            <div>
+                <div class="mb-5 flex items-center justify-center gap-3 md:justify-start">
+                    <span class="flex h-7 w-7 items-center justify-center rounded-[9px] bg-primary text-[#ffffff]"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path></svg></span>
+                    <span class="text-[18px] font-bold text-[#101828]">Jose Carlos Meza Portfolio</span>
+                </div>
+                <p class="max-w-full text-[14px] leading-[1.6] text-[#64748b] md:max-w-[400px]">
+                    Diseño de producto con research, datos y tecnología.
+                </p>
+            </div>
+
+            <div class="text-center md:text-right">
+                <h3 class="mb-6 text-[18px] font-semibold text-[#101828]">¿Trabajamos juntos?</h3>
+                <div class="flex justify-center gap-4 md:justify-end">
+                    <a href="mailto:mezasalaman@gmail.com" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/jose-carlos-meza-27437b248/" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffffff" class="opacity-90 group-hover:opacity-100"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H17v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H10z"></path></svg>
+                    </a>
+                    <a href="#" class="group flex h-[45px] w-[45px] items-center justify-center rounded-full bg-primary transition-all duration-300 hover:-translate-y-1 hover:bg-[#2444D6]">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="opacity-90 group-hover:opacity-100"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/site.js"></script>
+    <script>
+(function(){var n=document.querySelector('nav');function f(){if(n)document.documentElement.style.setProperty('--nav-h',n.offsetHeight+'px')}f();addEventListener('resize',f);addEventListener('load',f)})();
+</script>
+<script src="assets/project-card.js?v=3"></script>
+    <script>
+    /* Al elegir un proyecto se abre la ficha de preview; sin JS el enlace va al resumen del proyecto. */
+    (function () {
+      var MAP = {
+        'food-delivery.html': ['food-delivery-case.html', '#F28A3C'],
+        'conduzko.html': ['conduzko-case.html', '#F7D154'],
+        'satelock.html': ['satelock-case.html', '#3C74D2'],
+        'SellerCenter.html': ['Seller-case.html', '#4E9E6F']
+      };
+      document.querySelectorAll('.pj-wrap > a').forEach(function (a) {
+        var m = MAP[(a.getAttribute('href') || '').split('/').pop()];
+        if (!m || !window.dkCard) return;
+        a.addEventListener('click', function (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+          var f = document.createElement('a');
+          f.setAttribute('href', 'pages/' + m[0]);
+          e.preventDefault();
+          window.dkCard.open(f, { color: m[1], onClose: function () { a.focus({ preventScroll: true }); } });
+        });
+      });
+    })();
+    </script>
+    <script src="assets/icons.js"></script>
+</body>
+
+</html>
