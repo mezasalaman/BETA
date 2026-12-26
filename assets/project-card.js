@@ -53,7 +53,7 @@
       role: 'Product Designer (research, priorización, diseño de la solución y Design System). Rediseñé el flujo de registro de incidencias.',
       how: ['Conversaciones con usuarios y análisis de métricas', 'Priorización de oportunidades con RICE', 'Rediseño del flujo de registro de incidencias', 'Design System e interfaces web y móvil'],
       imgs: [
-        { s: 'assets/rutas-lima/hero-ilustracion.png', w: 1596, h: 638, a: 'Rutas de Lima: plataforma de monitoreo con mapa y ruta' },
+        { s: 'assets/rutas-lima/card-home.png', w: 1672, h: 941, a: 'Rutas de Lima: plataforma de monitoreo de geocercas en un monitor' },
         { s: 'assets/rutas-lima/m-solicitud-laptop.png', w: 1536, h: 1024, a: 'Detalle de una solicitud en la plataforma web' },
         { s: 'assets/rutas-lima/m-app-tres.png', w: 1536, h: 1024, a: 'App móvil: inicio, geocercas y crear geocerca' }]
     }
