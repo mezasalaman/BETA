@@ -10,7 +10,7 @@
     'food-delivery-case.html': {
       gal: '#galeria', cta: ['#F26B1D', '#DB5A0F', '#fff'], num: '01', name: 'FoodDelivery', cat: 'Web · E-commerce',
       lead: 'Rediseñé el onboarding de comercios para que más tiendas lleguen a publicarse.',
-      ctx: 'Solo el 48% de los comercios que iniciaban el onboarding lograba publicar su tienda; la mayor caída ocurría entre el registro y el contexto del comercio.',
+      ctx: 'Ayudé a mejorar el Activation Rate del onboarding: de 48% a 63% de comercios que publican su tienda.',
       metric: '48% → 63%', cap: 'Activation Rate tras el lanzamiento (+15 pp). Observado: no demuestra por sí solo que el rediseño causara toda la mejora.',
       role: 'Product Designer (research, UX y estrategia de producto), junto a Producto y Desarrollo. Diseñé y documenté el rediseño del onboarding.',
       how: ['Análisis del funnel (GA4, Mixpanel, Clarity)', 'Hipótesis medible para el onboarding', 'Documentación del flujo de registro y carta', 'Diseño y prototipo en Figma'],
@@ -22,7 +22,7 @@
     'satelock-case.html': {
       gal: '#galeria', cta: ['#3C74D2', '#2E62BA', '#fff'], num: '03', name: 'Satelock', cat: 'Logística · Seguridad',
       lead: 'Rediseñé el monitoreo de flotas para que el operador identifique qué requiere atención y actúe con menos navegación.',
-      ctx: 'La información crítica estaba dispersa entre vistas y evaluar una incidencia exigía demasiado esfuerzo, con carga cognitiva alta en jornadas prolongadas.',
+      ctx: 'Ayudé a reducir 25% el tiempo de reacción ante alertas con un monitoreo que pide menos navegación.',
       metric: '−25%', cap: 'Tiempo de reacción ante alertas, de 15 a 11,25 min. Documentado en el caso; el modelo económico asociado es una estimación.',
       role: 'Product Designer (estrategia, research, UX y datos). Rediseñé la experiencia de monitoreo operativo de un producto pensado para entidades del Estado.',
       how: ['Shadowing con operadores (48h+)', 'Mapeo del proceso de atención de incidencias', 'Priorización de oportunidades', 'Rediseño del monitoreo y las rutas'],
@@ -35,7 +35,7 @@
     'conduzko-case.html': {
       gal: '#galeria', cta: ['#F7D154', '#E8BC33', '#14215C'], num: '02', name: 'ConDuzko', cat: 'IA conversacional · Marketplace',
       lead: 'Definí y diseñé un marketplace de autos usados (comprador, vendedor y administración) con IA donde mejora una decisión.',
-      ctx: 'Publicar, buscar y negociar un auto ocurría en canales separados, con poca confianza en cada etapa.',
+      ctx: 'Diseñé un flujo conversacional con IA para ayudar a las personas a vender sus autos con confianza.',
       metric: '248 → 41', cap: 'Autos publicados → vendidos. Resultado documentado en el caso.',
       role: 'Product Designer con foco en diseño conversacional (4 meses). Diseñé la experiencia; no desarrollé la API ni la integración.',
       how: ['Estrategia de producto para tres perfiles', 'Diseño conversacional del asistente con IA', 'Flujos web y mobile en Figma', 'Embudo y analítica (Mixpanel, GA4)'],
@@ -48,7 +48,7 @@
     'Seller-case.html': {
       gal: '#galeria', cta: ['#3FA06A', '#2F8A57', '#fff'], num: '04', name: 'Seller Center', cat: 'Marketplace · Mobile App',
       lead: 'Diseñé un marketplace que conecta conductores con talleres y vendedores: servicios por contrato y productos con comisión.',
-      ctx: 'Los conductores no encontraban ni comparaban con facilidad talleres y productos, y los proveedores no tenían cómo digitalizar su oferta.',
+      ctx: 'Diseñé el flujo para encontrar y reservar talleres con facilidad (+22% de conversión estimada).',
       metric: '+22%', cap: 'Conversión búsqueda → reserva. Estimado en el case study; no es una validación en producción.',
       role: 'Product Designer (estrategia, research, UX y datos), 10 semanas. Diseñé el flujo de búsqueda y reserva de talleres.',
       how: ['Paseo cognitivo de búsqueda y reserva', 'Recorrido y escenarios alternativos documentados', 'Filtros y detalle de taller para decidir con contexto', 'Prototipo de la reserva en Figma'],
@@ -94,17 +94,21 @@
       '<svg class="pcard-clip" viewBox="0 0 20 52" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M16 8v29a7 7 0 0 1-14 0V12a5 5 0 0 1 10 0v22a3 3 0 0 1-6 0V16" stroke="#9aa0aa" stroke-width="2.2"/></svg>' +
       '<button type="button" class="pcard-x" aria-label="Cerrar"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>' +
       '<div class="pcard-scroll">' +
+        '<span class="pcard-bub pcard-bub--1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1l2.6 7.4L22 11l-7.4 2.6L12 21l-2.6-7.4L2 11l7.4-2.6z"/></svg></span><span class="pcard-bub pcard-bub--2" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></span><span class="pcard-bub pcard-bub--3" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 012 2v9a2 2 0 01-2 2h-6l-4 4v-4H4a2 2 0 01-2-2V6a2 2 0 012-2z"/></svg></span><span class="pcard-bub pcard-bub--4" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1.300 14.500L6 11.800l1.400-1.400 3.300 3.300 6-6 1.400 1.400z"/></svg></span>' +
+        
+        '<span class="pcard-ghost" aria-hidden="true">' + d.num + '</span>' +
+        '<span class="nbp nbp-wire pcard-dd pcard-dd--1" aria-hidden="true"></span><span class="nbp nbp-cursor pcard-dd pcard-dd--2" aria-hidden="true"></span><span class="nbp nbp-chart pcard-dd pcard-dd--3" aria-hidden="true"></span>' +
         '<header class="pcard-head"><p class="pcard-kicker"><b>' + d.num + '</b>' + esc(d.cat) + '</p>' +
           '<h2 class="pcard-title" id="pcard-title">' + esc(d.name) + '</h2>' +
           '<svg class="pcard-wave" viewBox="0 0 120 10" fill="none" stroke="#315CFF" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M2 6c10-6 18 4 28-1s18 4 28-1 18 4 28-1 18 3 30-1"/></svg>' +
           '<p class="pcard-lead">' + esc(d.lead) + '</p></header>' +
-        '<div class="pcard-vis"><figure class="pcard-main" style="margin:6px 4px 0"><span class="pcard-frame"><img id="pcard-img" src="' + m0.s + '" alt="' + esc(m0.a) + '" width="' + m0.w + '" height="' + m0.h + '" decoding="async"></span></figure>' +
+        '<div class="pcard-vis"><figure class="pcard-main" style="margin:6px 4px 0"><span class="pcard-frame" style="--bg:url(' + m0.s + ')"><img id="pcard-img" src="' + m0.s + '" alt="' + esc(m0.a) + '" width="' + m0.w + '" height="' + m0.h + '" decoding="async"></span></figure>' +
           '<div class="pcard-thumbs" role="group" aria-label="Pantallas del proyecto">' + thumbs + '</div></div>' +
         '<dl class="pcard-info">' +
-          '<div class="pcard-blk"><dt>Contexto del negocio</dt><dd>' + esc(d.ctx) + '</dd></div>' +
-          '<div class="pcard-blk"><dt>Impacto</dt><dd><span class="pcard-metric">' + esc(d.metric) + '<svg class="pcard-goal" viewBox="0 0 32 32" fill="none" stroke="#14215C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="18" r="10"/><circle cx="14" cy="18" r="5.5"/><circle cx="14" cy="18" r="1.3" fill="#315CFF" stroke="#315CFF"/><path d="M14 18 26 6M21 5l1 5 5 1" stroke="#315CFF"/></svg></span><span class="pcard-cap">' + esc(d.cap) + '</span></dd></div>' +
-          '<div class="pcard-blk"><dt>Mi rol</dt><dd>' + esc(d.role) + '</dd></div>' +
-          '<div class="pcard-blk"><dt>¿Cómo lo hice?</dt><dd><ol class="pcard-how">' + d.how.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ol></dd></div>' +
+          '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l6-3v15zM11 21V4l10 4v13z"/></svg>Contexto del negocio</dt><dd>' + esc(d.ctx) + '</dd></div>' +
+          '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18v2H3zM4 11h4v8H4zM10 6h4v13h-4zM16 2h4v17h-4z"/></svg>Impacto</dt><dd><span class="pcard-metric">' + esc(d.metric) + '<svg class="pcard-goal" viewBox="0 0 32 32" fill="none" stroke="#14215C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="18" r="10"/><circle cx="14" cy="18" r="5.5"/><circle cx="14" cy="18" r="1.3" fill="#315CFF" stroke="#315CFF"/><path d="M14 18 26 6M21 5l1 5 5 1" stroke="#315CFF"/></svg></span><span class="pcard-cap">' + esc(d.cap) + '</span></dd></div>' +
+          '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4.5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg>Mi rol</dt><dd>' + esc(d.role) + '</dd></div>' +
+          '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 7.400L22 11l-7.400 2.600L12 21l-2.600-7.400L2 11l7.400-2.600z"/></svg>¿Cómo lo hice?</dt><dd><ol class="pcard-how">' + d.how.map(function (h, k) { var I=['<path d="M10.5 3a7.500 7.500 0 015.900 12.100l4.300 4.300-1.400 1.400-4.300-4.300A7.500 7.500 0 1110.500 3zm0 2.200a5.300 5.300 0 100 10.600 5.300 5.300 0 000-10.600z"/>','<path d="M12 2a7 7 0 00-4 12.700V17h8v-2.300A7 7 0 0012 2zM9 19h6v1.500a1.500 1.500 0 01-1.500 1.500h-3A1.500 1.500 0 019 20.500z"/>','<path d="M6 2h8l5 5v13a2 2 0 01-2 2H6a2 2 0 01-2-2V4a2 2 0 012-2zm7 1.500V8h4.500zM7 12h10v1.800H7zm0 3.500h7v1.800H7z"/>','<path d="M3 17.300V21h3.700L18.500 9.200l-3.700-3.700zM20.700 7.100a1 1 0 000-1.400l-2.300-2.300a1 1 0 00-1.400 0l-1.800 1.800 3.700 3.700z"/>']; return '<li>' + esc(h) + '<svg class="pcard-si" viewBox="0 0 24 24" aria-hidden="true">' + I[k % 4] + '</svg></li>'; }).join('') + '</ol></dd></div>' +
         '</dl>' +
       '</div>' +
       '<div class="pcard-foot"><a class="pcard-cta" href="pages/' + d.file + '">Ver caso de estudio <i aria-hidden="true">→</i></a></div>';
@@ -120,7 +124,7 @@
     img.classList.add('is-swap');
     setTimeout(function () { swap(img, m); img.classList.remove('is-swap'); }, 200);
   }
-  function swap(img, m) { img.src = m.s; img.alt = m.a; img.width = m.w; img.height = m.h; }
+  function swap(img, m) { if (img.parentNode) img.parentNode.style.setProperty('--bg', 'url(' + m.s + ')'); img.src = m.s; img.alt = m.a; img.width = m.w; img.height = m.h; }
 
   // Mientras la ficha está abierta, nada de detrás recibe foco ni clics
   function lockBehind(on) {

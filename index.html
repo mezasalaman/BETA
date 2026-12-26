@@ -16,19 +16,21 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Caveat:wght@700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
 
     <!-- Tailwind via CDN + configuración y estilos compartidos -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/tw-config.js"></script>
     <link rel="stylesheet" href="assets/portfolio.css?v=4" />
     <link rel="stylesheet" href="assets/notebook.css?v=7" />
+    <link rel="stylesheet" href="assets/case-art.css" />
+    <link rel="stylesheet" href="assets/site-art.css?v=18" />
     <link rel="stylesheet" href="assets/project-card.css?v=3" />
     <link rel="stylesheet" href="assets/project-card-blue.css?v=3" />
     <script defer src="assets/analytics.js"></script>
 </head>
 
-<body class="nb nb-home bg-ink font-sans text-[#101828] antialiased">
+<body class="fd-site nb nb-home bg-ink font-sans text-[#101828] antialiased">
     <a href="#main" class="skip-link">Saltar al contenido</a>
 
     <!-- ================= NAVBAR ================= -->
@@ -91,7 +93,7 @@
                 </h1>
 
                 <p class="hc-desc">
-                    <strong class="font-semibold text-[#101828]">Product Design Semi Senior.</strong> Diseño experiencias de producto con research, estrategia y datos.
+                    <strong class="hc-lead">Product Design <span class="fd-accent fd-accent--sm">Semi Senior.</span></strong> <span class="fd-cap">Diseño</span> experiencias de producto con <em class="fd-em">research</em>, <em class="fd-em">estrategia</em> y <em class="fd-em">datos</em>.
                 </p>
 
                 <img class="hc-char" src="assets/hero-character.png" width="1200" height="368" fetchpriority="high" alt="Ilustración de un diseñador de producto con su laptop, una taza de café, libros y una planta" />
@@ -112,16 +114,10 @@
         </section>
 
         <!-- ================= MÉTRICAS ================= -->
-        <section class="nb-host mx-auto max-w-shell px-5 pb-4 pt-2">
+        <section class="nb-host mx-auto max-w-shell px-5 pb-4 pt-2"><span class="fd-ghost" aria-hidden="true">01</span>
             <span class="nbp nbp-ui" style="top:14px;left:22px" aria-hidden="true"></span>
             <span class="nbp nbp-symbols" style="top:18px;left:52%" aria-hidden="true"></span>
-            <div class="nbm-head">
-                <div>
-                    <span class="nb-sticker nb-sticker--sun nbm-st"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/></svg>En números</span>
-                    <h2 class="nbm-h">Mi experiencia, en <span class="nbm-mark">impacto</span></h2>
-                </div>
-                <p class="nbm-p">Un resumen de mi trayectoria diseñando, validando y escalando productos digitales.</p>
-            </div>
+            <div class="nbm-head fd-head"><h2 class="fd-pill">Mi experiencia, en <em class="fd-em">impacto</em></h2><p class="fd-sub">Un resumen de mi trayectoria diseñando, validando y escalando productos digitales.</p></div>
             <div class="nbm-grid">
                 <div class="nbm-card">
                     <span class="nbm-ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#101828" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="30" rx="5" fill="#fff"/><path d="M7 19h34" /><path d="M15 6v8M33 6v8"/><rect x="7" y="10" width="34" height="9" rx="5" fill="#DCE6FF" stroke="none"/><path d="M7 19h34"/><path d="M16 30l5 5 11-11" stroke="#315CFF" stroke-width="2.2"/><circle cx="36" cy="12" r="0"/></svg></span>
@@ -156,13 +152,10 @@
 
 
         <!-- ================= PROYECTOS ================= -->
-        <section id="proyectos" class="nb-host mx-auto max-w-shell px-5 py-8">
+        <section id="proyectos" class="nb-host mx-auto max-w-shell px-5 py-8"><span class="fd-ghost" aria-hidden="true">02</span>
             <span class="nbp nbp-bars" style="top:124px;right:26px" aria-hidden="true"></span>
             <div class="nb-tabrow"><span class="nb-tab nb-tab--sun">01</span><span class="nbp nbp-cursor" style="right:112px;bottom:8px;width:34px;height:36px" aria-hidden="true"></span><span class="nb-pn">p. 02</span></div>
-            <div class="mb-[48px]">
-                <h2 class="mb-2.5 text-[28px] font-semibold sm:text-[32px]">Proyectos Destacados</h2>
-                <p class="text-[14px] text-dim">Cuatro casos, del research a las métricas.</p>
-            </div>
+            <div class="mb-[48px] fd-head"><h2 class="fd-pill">Proyectos Destacados</h2><p class="fd-sub"><span class="fd-cap">Cuatro</span> casos, del research a las <em class="fd-em">métricas</em>.</p></div>
 
             <div class="grid grid-cols-1 gap-6 md:grid-cols-2 reveal-img">
                 <!-- FoodDelivery -->
@@ -244,13 +237,10 @@
         </section>
 
         <!-- ================= EXPERIENCIA ================= -->
-        <section class="nb-host mx-auto max-w-shell px-5 py-8">
+        <section class="nb-host mx-auto max-w-shell px-5 py-8"><span class="fd-ghost" aria-hidden="true">03</span>
             <span class="nbp nbp-wire" style="top:122px;right:26px;width:70px;height:54px" aria-hidden="true"></span>
             <div class="nb-tabrow"><span class="nb-tab nb-tab--pink">02</span><span class="nbp nbp-shapes" style="right:112px;bottom:6px;width:60px;height:28px" aria-hidden="true"></span><span class="nb-pn">p. 03</span></div>
-            <div class="mb-6">
-                <h2 class="mb-2.5 text-[28px] font-semibold sm:text-[32px]">Experiencia Profesional</h2>
-                <p class="text-[14px] text-dim">Cinco roles diseñando y optimizando productos digitales.</p>
-            </div>
+            <div class="mb-6 fd-head"><h2 class="fd-pill">Experiencia Profesional</h2><p class="fd-sub"><span class="fd-cap">Cinco</span> roles diseñando y optimizando <em class="fd-em">productos digitales</em>.</p></div>
 
             <div class="relative mx-auto max-w-[1050px] pl-[35px] md:pl-[50px]">
                 <!-- Línea vertical -->
@@ -374,7 +364,7 @@
     <script>
 (function(){var n=document.querySelector('nav');function f(){if(n)document.documentElement.style.setProperty('--nav-h',n.offsetHeight+'px')}f();addEventListener('resize',f);addEventListener('load',f)})();
 </script>
-<script src="assets/project-card.js?v=3"></script>
+<script src="assets/project-card.js?v=8"></script>
     <script>
     /* Al elegir un proyecto se abre la ficha de preview; sin JS el enlace va al resumen del proyecto. */
     (function () {
