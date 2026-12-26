@@ -3,9 +3,9 @@
   var dlg = document.querySelector('.dk-viewer'); if (!dlg) return;
   var LANGS = {
     es: { pdf: '../assets/CV-Jose-Carlos-Meza-Gonzales-ES.pdf', pre: '../assets/cv/cv-p', alt: 'CV de José Carlos Meza, página ', of: ' de 2', open: 'Abrir página ', openEnd: ' de 2 del CV a pantalla completa',
-          dl: 'Descargar CV · PDF', full: 'Ver en pantalla completa', quick: ['Product Designer Semi Senior', 'Lima, Perú', '4+ años de experiencia'] },
+          dl: 'Descargar CV · PDF', full: 'Ver en pantalla completa', quick: ['Product Designer Semi Senior', 'Lima, Perú', '3+ años de experiencia'] },
     en: { pdf: '../assets/CV-Jose-Carlos-Meza-Gonzales-EN.pdf', pre: '../assets/cv/cv-en-p', alt: 'CV of José Carlos Meza, page ', of: ' of 2', open: 'Open page ', openEnd: ' of 2 of the CV in full screen',
-          dl: 'Download CV · PDF', full: 'View full screen', quick: ['Semi-Senior Product Designer', 'Lima, Peru', '4+ years of experience'] }
+          dl: 'Download CV · PDF', full: 'View full screen', quick: ['Semi-Senior Product Designer', 'Lima, Peru', '3+ years of experience'] }
   };
   var lang = 'es';
   try { lang = sessionStorage.getItem('dk-cv-lang') || (/^en/i.test(navigator.language) ? 'en' : 'es'); } catch (_) {}
