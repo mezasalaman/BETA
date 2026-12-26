@@ -9,7 +9,7 @@
     var NAV_PROJECTS = [
         { num: "01", name: "FoodDelivery", desc: "Data-Driven Product Design", file: "food-delivery.html", current: "food-delivery" },
         { num: "02", name: "Satelock", desc: "Product Design · Research & Operations", file: "satelock.html", current: "satelock" },
-        { num: "03", name: "Seller Center", desc: "Marketplace · Product Design", file: "sellercenter.html", current: "seller" },
+        { num: "03", name: "Rutas de Lima", desc: "Monitoreo · Product Design", file: "rutas-lima-case.html", current: "rutas-lima" },
         { num: "04", name: "ConDuzko", desc: "Product Management · IA", file: "conduzko.html", current: "conduzko" }
     ];
     var ARROW_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';

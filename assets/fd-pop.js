@@ -53,7 +53,7 @@
         var th = t.closest('.fdp__th'); if (th) return go(+th.dataset.i);
         if (t.closest('.fdp__zoom') || t.classList.contains('fdp__img')) { zoom = !zoom; root.classList.toggle('is-zoom', zoom); }
       });
-      if (multi) go(0);
+      if (multi) go(c.start || 0);
       root.querySelector('.fdp__x').focus({ preventScroll: true });
     }
   };

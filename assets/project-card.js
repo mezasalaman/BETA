@@ -45,18 +45,17 @@
         { s: C + 'hero-asistente-duzko.webp', w: 1690, h: 1198, a: 'Asistente con IA' },
         { s: C + 'dashboard.webp', w: 1766, h: 1050, a: 'Panel de administración' }]
     },
-    'Seller-case.html': {
-      gal: '#galeria', cta: ['#3FA06A', '#2F8A57', '#fff'], num: '04', name: 'Seller Center', cat: 'Marketplace · Mobile App',
-      lead: 'Diseñé un marketplace que conecta conductores con talleres y vendedores: servicios por contrato y productos con comisión.',
-      ctx: 'Diseñé el flujo para encontrar y reservar talleres con facilidad (+22% de conversión estimada).',
-      metric: '+22%', cap: 'Conversión búsqueda → reserva. Estimado en el case study; no es una validación en producción.',
-      role: 'Product Designer (estrategia, research, UX y datos), 10 semanas. Diseñé el flujo de búsqueda y reserva de talleres.',
-      how: ['Paseo cognitivo de búsqueda y reserva', 'Recorrido y escenarios alternativos documentados', 'Filtros y detalle de taller para decidir con contexto', 'Prototipo de la reserva en Figma'],
+    'rutas-lima-case.html': {
+      gal: '#galeria', cta: ['#315CFF', '#1f45d6', '#fff'], num: '04', name: 'Rutas de Lima', cat: 'Logística · Monitoreo',
+      lead: 'Plataforma de monitoreo con geolocalización en tiempo real, trazabilidad de rutas y gestión de candados electrónicos.',
+      ctx: 'Ayudé a reducir 28% el tiempo de atención de incidencias con un registro más simple y claro.',
+      metric: '−28%', cap: 'Tiempo de atención de incidencias, medido en la plataforma de monitoreo.',
+      role: 'Product Designer (research, priorización, diseño de la solución y Design System). Rediseñé el flujo de registro de incidencias.',
+      how: ['Conversaciones con usuarios y análisis de métricas', 'Priorización de oportunidades con RICE', 'Rediseño del flujo de registro de incidencias', 'Design System e interfaces web y móvil'],
       imgs: [
-        { s: A + 'seller-hero-geo.jpg', w: 1536, h: 1024, a: 'Seller Center: app móvil y panel' },
-        { s: A + 'seller/sol-01-detalle-taller.webp', w: 1616, h: 840, a: 'Detalle de un taller' },
-        { s: A + 'seller/sol-02-filtros.webp', w: 2000, h: 1044, a: 'Filtros de búsqueda' },
-        { s: A + 'seller/sol-04-agendar-cita.webp', w: 2000, h: 1042, a: 'Agendar una cita' }]
+        { s: 'assets/rutas-lima/hero-ilustracion.png', w: 1596, h: 638, a: 'Rutas de Lima: plataforma de monitoreo con mapa y ruta' },
+        { s: 'assets/rutas-lima/m-solicitud-laptop.png', w: 1536, h: 1024, a: 'Detalle de una solicitud en la plataforma web' },
+        { s: 'assets/rutas-lima/m-app-tres.png', w: 1536, h: 1024, a: 'App móvil: inicio, geocercas y crear geocerca' }]
     }
   };
 
@@ -86,7 +85,7 @@
       var i = k + 1;
       return '<button type="button" class="pcard-thumb" data-i="' + i + '" style="--i:' + k + '" aria-pressed="false" aria-label="Ver imagen ' + (i + 1) + ' de ' + d.imgs.length + ': ' + esc(m.a) + '"><span><img src="' + m.s + '" alt="" width="' + m.w + '" height="' + m.h + '" decoding="async"></span></button>';
     }).join('');
-    thumbs += '<a class="pcard-thumb pcard-more" style="--i:' + Math.min(d.imgs.length - 1, 2) + '" href="pages/' + d.file + d.gal + '"><span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><b>Ver más fotos</b></span></a>';
+    if (d.gal) thumbs += '<a class="pcard-thumb pcard-more" style="--i:' + Math.min(d.imgs.length - 1, 2) + '" href="pages/' + d.file + d.gal + '"><span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><b>Ver más fotos</b></span></a>';
     var m0 = d.imgs[0];
     card.style.setProperty('--pc', color);
     card.style.setProperty('--cta', d.cta[0]); card.style.setProperty('--cta-h', d.cta[1]); card.style.setProperty('--cta-ink', d.cta[2]);
@@ -106,9 +105,9 @@
           '<div class="pcard-thumbs" role="group" aria-label="Pantallas del proyecto">' + thumbs + '</div></div>' +
         '<dl class="pcard-info">' +
           '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l6-3v15zM11 21V4l10 4v13z"/></svg>Contexto del negocio</dt><dd>' + esc(d.ctx) + '</dd></div>' +
-          '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18v2H3zM4 11h4v8H4zM10 6h4v13h-4zM16 2h4v17h-4z"/></svg>Impacto</dt><dd><span class="pcard-metric">' + esc(d.metric) + '<svg class="pcard-goal" viewBox="0 0 32 32" fill="none" stroke="#14215C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="18" r="10"/><circle cx="14" cy="18" r="5.5"/><circle cx="14" cy="18" r="1.3" fill="#315CFF" stroke="#315CFF"/><path d="M14 18 26 6M21 5l1 5 5 1" stroke="#315CFF"/></svg></span><span class="pcard-cap">' + esc(d.cap) + '</span></dd></div>' +
-          '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4.5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg>Mi rol</dt><dd>' + esc(d.role) + '</dd></div>' +
-          '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 7.400L22 11l-7.400 2.600L12 21l-2.600-7.400L2 11l7.400-2.600z"/></svg>¿Cómo lo hice?</dt><dd><ol class="pcard-how">' + d.how.map(function (h, k) { var I=['<path d="M10.5 3a7.500 7.500 0 015.900 12.100l4.300 4.300-1.400 1.400-4.300-4.300A7.500 7.500 0 1110.500 3zm0 2.200a5.300 5.300 0 100 10.600 5.300 5.300 0 000-10.600z"/>','<path d="M12 2a7 7 0 00-4 12.700V17h8v-2.300A7 7 0 0012 2zM9 19h6v1.500a1.500 1.500 0 01-1.500 1.500h-3A1.500 1.500 0 019 20.500z"/>','<path d="M6 2h8l5 5v13a2 2 0 01-2 2H6a2 2 0 01-2-2V4a2 2 0 012-2zm7 1.500V8h4.500zM7 12h10v1.800H7zm0 3.500h7v1.800H7z"/>','<path d="M3 17.300V21h3.700L18.500 9.200l-3.700-3.700zM20.700 7.100a1 1 0 000-1.400l-2.300-2.300a1 1 0 00-1.400 0l-1.800 1.800 3.700 3.700z"/>']; return '<li>' + esc(h) + '<svg class="pcard-si" viewBox="0 0 24 24" aria-hidden="true">' + I[k % 4] + '</svg></li>'; }).join('') + '</ol></dd></div>' +
+          (d.metric ? '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18v2H3zM4 11h4v8H4zM10 6h4v13h-4zM16 2h4v17h-4z"/></svg>Impacto</dt><dd><span class="pcard-metric">' + esc(d.metric) + '<svg class="pcard-goal" viewBox="0 0 32 32" fill="none" stroke="#14215C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="18" r="10"/><circle cx="14" cy="18" r="5.5"/><circle cx="14" cy="18" r="1.3" fill="#315CFF" stroke="#315CFF"/><path d="M14 18 26 6M21 5l1 5 5 1" stroke="#315CFF"/></svg></span><span class="pcard-cap">' + esc(d.cap) + '</span></dd></div>' : '') +
+          (d.role ? '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4.5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg>Mi rol</dt><dd>' + esc(d.role) + '</dd></div>' : '') +
+          ((d.how && d.how.length) ? '<div class="pcard-blk"><dt><svg class="pcard-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 7.400L22 11l-7.400 2.600L12 21l-2.600-7.400L2 11l7.400-2.600z"/></svg>¿Cómo lo hice?</dt><dd><ol class="pcard-how">' + d.how.map(function (h, k) { var I=['<path d="M10.5 3a7.500 7.500 0 015.900 12.100l4.300 4.300-1.400 1.400-4.300-4.300A7.500 7.500 0 1110.500 3zm0 2.200a5.300 5.300 0 100 10.600 5.300 5.300 0 000-10.600z"/>','<path d="M12 2a7 7 0 00-4 12.700V17h8v-2.300A7 7 0 0012 2zM9 19h6v1.500a1.500 1.500 0 01-1.500 1.500h-3A1.500 1.500 0 019 20.500z"/>','<path d="M6 2h8l5 5v13a2 2 0 01-2 2H6a2 2 0 01-2-2V4a2 2 0 012-2zm7 1.500V8h4.500zM7 12h10v1.800H7zm0 3.500h7v1.800H7z"/>','<path d="M3 17.300V21h3.700L18.500 9.200l-3.700-3.700zM20.700 7.100a1 1 0 000-1.400l-2.300-2.300a1 1 0 00-1.400 0l-1.800 1.800 3.700 3.700z"/>']; return '<li>' + esc(h) + '<svg class="pcard-si" viewBox="0 0 24 24" aria-hidden="true">' + I[k % 4] + '</svg></li>'; }).join('') + '</ol></dd></div>' : '') +
         '</dl>' +
       '</div>' +
       '<div class="pcard-foot"><a class="pcard-cta" href="pages/' + d.file + '">Ver caso de estudio <i aria-hidden="true">→</i></a></div>';

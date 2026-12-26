@@ -743,3 +743,37 @@ body.fd-art .fd-hero h1 { max-width: 900px; margin-left: auto; margin-right: aut
     .fdp__th { width: 68px; height: 48px; } .fdp__zoom { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .fdp, .fdp__panel { transition: none; } }
+
+/* Zonas clicables sobre los botones dibujados en la ilustración (Rutas de Lima 05) */
+.fd-hot { position: absolute; top: 85.5%; height: 11%; border: 0; background: transparent; border-radius: 999px; cursor: pointer; padding: 0; }
+.fd-hot:hover { background: rgba(49, 92, 255, .06); }
+.fd-hot:focus-visible { outline: 2px solid var(--fd-blue, #315CFF); outline-offset: 2px; }
+
+/* Galería de imágenes (Rutas de Lima): cada fila reparte el ancho según la proporción de sus imágenes, así todas quedan a la misma altura */
+.fd-gal { max-width: 1050px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+.fd-gal__row { display: flex; gap: 14px; align-items: center; justify-content: center; }
+.fd-gal__row--solo { max-width: 640px; margin: 0 auto; width: 100%; }
+.fd-gal__it { flex: var(--ar) 1 0; min-width: 0; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 12px; transition: transform .25s, filter .25s; }
+.fd-gal__it:hover { transform: translateY(-3px) scale(1.01); filter: drop-shadow(0 14px 22px rgba(16,24,40,.16)); }
+.fd-gal__it:focus-visible { outline: 2px solid var(--fd-blue, #315CFF); outline-offset: 3px; }
+.fd-gal__it img { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) {
+  .fd-gal { gap: 12px; }
+  .fd-gal__row { gap: 8px; }
+}
+
+/* La ilustración del DS de Rutas de Lima no lleva recorte lateral */
+.fd-scene[src*="07-ds-rutas"] { clip-path: none !important; }
+
+/* Rutas de Lima: ilustraciones de DS y estrategia más contenidas en escritorio */
+@media (min-width: 641px) {
+  .fd-scene[src*="07-ds-rutas"] { --sw: min(760px, 90vw); }
+  .fd-scene[src*="rutas-lima/02-estrategia"], .fd-scene[src*="rutas-lima/01-contexto"] { max-width: 760px !important; }
+}
+
+/* Rutas de Lima: ilustración de cabecera un poco más pequeña en escritorio */
+@media (min-width: 641px) { .fd-hero-img:has(img[src*="rutas-lima/hero"]) { max-width: 780px; } }
+
+/* Tapa el botón "Ver interfaces completas" dibujado en la ilustración (aún sin pantallas) */
+.fd-cover { position: absolute; left: 28.6%; width: 21.6%; top: 85.1%; height: 13.6%; pointer-events: none;
+  background: linear-gradient(to bottom, #c3dbfc 0, #c7ddfc 14%, #c7ddfc 50%, #fefefe 50.6%, #fefefe 100%); }
