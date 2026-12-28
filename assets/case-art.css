@@ -757,9 +757,13 @@ body.fd-art .fd-hero h1 { max-width: 900px; margin-left: auto; margin-right: aut
 .fd-gal__it:hover { transform: translateY(-3px) scale(1.01); filter: drop-shadow(0 14px 22px rgba(16,24,40,.16)); }
 .fd-gal__it:focus-visible { outline: 2px solid var(--fd-blue, #315CFF); outline-offset: 3px; }
 .fd-gal__it img { display: block; width: 100%; height: auto; }
-@media (max-width: 640px) {
-  .fd-gal { gap: 12px; }
-  .fd-gal__row { gap: 8px; }
+@media (max-width: 900px) {
+  /* En pantallas pequeñas las imágenes van una debajo de otra, cada una al ancho de la sección (como en la galería de Food) */
+  .fd-gal { gap: 22px; }
+  .fd-gal__row { flex-direction: column; gap: 22px; align-items: center; }
+  .fd-gal__it { flex: none; width: 100%; }
+  .fd-gal__it[style*="--ar:0."] { width: min(62%, 320px); }
+  .fd-gal__it:hover { transform: none; filter: none; }
 }
 
 /* La ilustración del DS de Rutas de Lima no lleva recorte lateral */
